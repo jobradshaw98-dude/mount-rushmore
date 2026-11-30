@@ -2,6 +2,15 @@
 
 Notable changes to Mount Rushmore Daily.
 
+## 2026-11-30: Movie Directors, Farm Animals, Tech Companies, Islands and Broadway Musicals; Breakfast Cereals and Condiments re-ranked
+
+### Added
+- Five new topics: Movie Directors (all-time), Farm Animals, Tech Companies, Islands (to visit) and Broadway Musicals (all-time). They show up in bonus rounds from game #66 (Dec 2) and join the daily rotation when the next cycle starts.
+
+### Changed
+- From game #66, Breakfast Cereals has data behind every spot: Cheerios moves to #1 and Cinnamon Toast Crunch to #2. Cap'n Crunch jumps from #17 to #8, Fruity Pebbles from #14 to #7 and Trix from #22 to #17, while Cocoa Puffs drops from #9 to #13, Honey Nut Cheerios from #6 to #10, Special K from #10 to #15 and Reese's Puffs from #16 to #22. Chex, Wheaties, Grape-Nuts and Golden Crisp join; Golden Grahams, Cocoa Pebbles, Crispix and Corn Pops leave.
+- From game #66, Condiments follows YouGov's full 2026 condiment poll and search data down the whole board: Ketchup, Mayonnaise, Mustard and Ranch stay on top, BBQ Sauce rises from #7 to #5 and Relish holds near the top at #7. Peanut Butter (#10), Honey (#11), Jam, Steak Sauce, Maple Syrup, Italian Dressing, Worcestershire Sauce and Thousand Island join. Pickles drops from #9 to #14 and Guacamole from #14 to #23. Buffalo Sauce, Chick-fil-A Sauce, Aioli, Tzatziki, Chimichurri, Pesto, Sweet Chili and Gochujang leave.
+
 ## 2026-11-23: Historical Figures, Colleges, Hotel Chains, Ocean Animals and Video Game Consoles; Fast Food Chains and Candy re-ranked
 
 ### Added

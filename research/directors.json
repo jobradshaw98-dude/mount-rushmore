@@ -1,0 +1,46 @@
+{
+  "topic": {
+    "name": "Movie Directors",
+    "note": "All-time",
+    "cat": "people",
+    "from": 66
+  },
+  "sources": [
+    {"name": "YouGov Ratings 'Most Popular Directors' Q4 2022 (1,200+ US adults), % positive opinion, via 24/7 Wall St (top 31): Spielberg 73, Hitchcock 71, Ron Howard 68, Walt Disney 67, George Lucas 66, Mel Brooks 62, Jim Henson 59, Scorsese 58, Orson Welles 58, Tarantino 57, Tim Burton 56, Penny Marshall 56, James Cameron 55, Rob Reiner 55, Coppola 54, Wes Craven 53, Spike Lee 51, Oliver Stone 50, ... Ridley Scott 47, Kubrick 46, Shyamalan 45, J.J. Abrams 44, John Hughes 42 (Nolan, Eastwood, Peter Jackson not in top 31; Disney, Henson, Allen Funt left out as not film directors)", "url": "https://247wallst.com/special-report/2023/04/04/the-most-popular-movie-directors-in-america/", "method": "representative online panel, popularity = share with a positive opinion", "year": 2022, "kind": "people"},
+    {"name": "YouGov Ratings article, positive opinion: Walt Disney 78, Spielberg 75, Hitchcock 71, Ron Howard 63, George Lucas 62; fame: Woody Allen 92 (popularity 29), Spike Lee 84 (39), Tarantino 84 (48). Confirmation only, not in the average", "url": "https://yougov.com/en-us/articles/20785-walt-disney-americas-most-famous-and-popular-direc", "method": "YouGov Ratings popularity and fame", "year": 2018, "kind": "people"},
+    {"name": "Morning Consult National Tracking Poll #2301077 (2,204 US adults), favorability of 92 living directors, favorable % / heard of %: Spielberg 77/94, Clint Eastwood 70/91, Ron Howard 59/76, Tim Burton 59/79, Scorsese 55/74, Cameron 53/77, Tarantino 53/77, Coppola 46/69, Spike Lee 46/84, Woody Allen 46/90, J.J. Abrams 39/60, Shyamalan 38/57, Peele 36/56, del Toro 36/55, Coen Brothers 36/56, Ridley Scott 33/55, Nolan 32/53, De Palma 32/52, Peter Jackson 32/50, Michael Bay 32/49, Lynch 30/50, Wes Anderson 22/43, Fincher 17/35 (Hitchcock, Kubrick, Welles, Lucas not asked)", "url": "https://assets.morningconsult.com/wp-uploads/2023/01/23105341/2301077_crosstabs_MC_ENTERTAINMENT_FAVORITE_DIRECTORS_Adults.pdf", "method": "representative online poll, ranked by favorable %", "year": 2023, "kind": "people"},
+    {"name": "English Wikipedia pageviews Nov 2024-Oct 2025 (user agent): David Lynch 6.29M (death spike), Eastwood 5.64M, Tarantino 3.52M, Spielberg 3.47M, P.T. Anderson 3.43M, Nolan 3.40M, James Gunn 3.35M, Woody Allen 2.85M, Scorsese 2.79M, Hitchcock 2.70M, Chaplin 2.67M, Polanski 2.60M, Coppola 2.51M, Tyler Perry 2.43M, Ron Howard 2.34M, Wes Anderson 2.34M, Tim Burton 2.33M, Mel Brooks 2.33M, Ridley Scott 2.29M, Kubrick 2.13M, Cameron 2.00M, Shyamalan 1.97M, Peele 1.92M, Spike Lee 1.67M, Fincher 1.62M, Coens 1.62M, Lucas 1.59M, Welles 1.52M, del Toro 1.42M, Peter Jackson 1.00M, Michael Bay 0.91M", "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Steven_Spielberg/monthly/2024110100/2025103100", "method": "fame signal from Wikimedia REST API, 12-month sum", "year": 2025, "kind": "people"},
+    {"name": "Google Books Ngram en-US 2010-2019 mean per billion: Woody Allen 386, Orson Welles 345, Hitchcock 340, Chaplin 325, Spielberg 315, John Ford 292, Eastwood 274, Lucas 216, Kubrick 194, Spike Lee 174, Scorsese 164, Oliver Stone 135, Cameron 134, Coppola 129, Lynch 118, Tarantino 115, Peter Jackson 103, Ridley Scott 92, Mel Brooks 91, Burton 91, Nolan 58, Ron Howard 50, Wes Anderson 42, Fincher 37, del Toro 35", "url": "https://books.google.com/ngrams/json?content=Steven%20Spielberg,Alfred%20Hitchcock&year_start=2010&year_end=2019&corpus=en-US-2019&case_insensitive=true", "method": "word-frequency fame signal (American English books)", "year": 2019, "kind": "people"},
+    {"name": "JoBlo reader poll, all-time favorite director (2,270 votes): Spielberg 17.4%, Cameron 14.0%, Nolan 10.7%, Tarantino 10.0%, John Carpenter 6.1%, Kubrick 5.5%, Fincher 5.3%, Scorsese 4.9%, Hitchcock 2.4%, Coens 2.3%, Ridley Scott 1.9%, Woody Allen 1.5%, Wes Anderson 1.2%, del Toro 1.2%, Lynch 1.2%, Burton 1.0%, Peter Jackson 0.9%, Eastwood 0.8%, Coppola 0.4%", "url": "https://www.joblo.com/who-is-your-all-time-favorite-director/", "method": "self-selected audience vote (fan-leaning)", "year": 2021, "kind": "people"}
+  ],
+  "gut_check": ["Steven Spielberg", "Alfred Hitchcock", "Martin Scorsese", "Quentin Tarantino", "Christopher Nolan", "Stanley Kubrick", "James Cameron", "George Lucas", "Francis Ford Coppola", "Tim Burton", "Clint Eastwood", "Ron Howard"],
+  "list": [
+    "Steven Spielberg|Spielberg|Spielburg|Steven Spielburg|Steve Spielberg",
+    "Alfred Hitchcock|Hitchcock|Hitch|Hitchcok",
+    "Martin Scorsese|Scorsese|Scorcese|Martin Scorcese|Marty Scorsese",
+    "Quentin Tarantino|Tarantino|Tarentino|Quentin Tarentino|QT",
+    "James Cameron|Cameron|Jim Cameron",
+    "George Lucas|Lucas",
+    "Christopher Nolan|Nolan|Chris Nolan",
+    "Stanley Kubrick|Kubrick|Kubric|Stanley Kubric",
+    "Clint Eastwood|Eastwood",
+    "Tim Burton|Burton",
+    "Francis Ford Coppola|Coppola|Francis Coppola|Copolla|Francis Ford Copolla",
+    "Ron Howard|Howard",
+    "Woody Allen|Allen",
+    "Spike Lee|Lee",
+    "Ridley Scott|Scott",
+    "Peter Jackson|Jackson",
+    "M. Night Shyamalan|Shyamalan|M Night Shyamalan|M Night|Night Shyamalan|Shamalan",
+    "Orson Welles|Welles|Orson Wells",
+    "Mel Brooks|Brooks",
+    "David Lynch|Lynch",
+    "Wes Anderson|Anderson",
+    "Guillermo del Toro|del Toro|Guillermo",
+    "David Fincher|Fincher",
+    "Coen Brothers|Coens|Coen|The Coen Brothers|Joel Coen|Ethan Coen|Joel and Ethan Coen"
+  ],
+  "changes_vs_current": "New topic. Raw order by average position across 5 people sources (missing = list length + 5): Spielberg 2.4, Scorsese 7.8, Tarantino 8.0, Cameron 11.0, Eastwood 12.8, Woody Allen 12.8, Burton 14.4, Coppola 14.6, Lynch 17.2, Ron Howard 17.4, Nolan 17.6, Ridley Scott 18.0, Spike Lee 18.8, Hitchcock 24.0, Wes Anderson 26.4, Coens 27.0, Peter Jackson 27.2, del Toro 27.4, Shyamalan 28.0, Fincher 30.8, P.T. Anderson 30.8, Peele 31.0, Kubrick 31.2, Welles 33.0, Lucas 34.4, Mel Brooks 35.2. Gut-check moves: Hitchcock 14 to 2 (YouGov #2, Ngram #3; only penalized because Morning Consult asked living directors only); Lucas 25 to 6 (YouGov #4, Ngram #8; not asked by Morning Consult); Kubrick 23 to 8 (Ngram #9, JoBlo #6; same structural penalty); Nolan 11 to 7 (pageviews #6, JoBlo #3, gut). Demotions: Eastwood 5 to 9 (fame partly as an actor); Woody Allen 6 to 13 (very famous but low positive opinion); David Lynch 9 to 20 (pageviews spiked by his 2025 death; #21 in Morning Consult). Out: P.T. Anderson and James Gunn (pageviews only, low awareness in Morning Consult). Welles 24 to 18 and Mel Brooks 26 to 19 on YouGov plus Ngram. Routine review: all 12 of my own first answers are in the top 12.",
+  "confidence": "Medium-high for the top 6 (Spielberg #1 everywhere; Hitchcock, Scorsese, Tarantino, Cameron consistent; Lucas on YouGov and Ngram). Medium for 7-15: Nolan vs Kubrick vs Eastwood is a judgment call because the polls cover different groups. Low for 16-24, where several names score about the same. Newest general-public polls are 2022-2023. Near misses: Jordan Peele, Michael Bay, Charlie Chaplin, Tyler Perry, John Carpenter, Paul Thomas Anderson, J.J. Abrams, Rob Reiner, John Hughes, Robert Zemeckis, Oliver Stone, Wes Craven, Hayao Miyazaki; Walt Disney left out as not a film director in the ordinary sense.",
+  "no_data_positions": []
+}
