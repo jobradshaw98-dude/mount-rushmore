@@ -1,0 +1,49 @@
+{
+  "topic": {
+    "name": "Islands",
+    "note": "To visit",
+    "cat": "places",
+    "from": 66
+  },
+  "sources": [
+    {"name": "Gallup, open-ended 'If money were no object, where would you go on your dream vacation?': island answers Hawaii 17%, Fiji 2%, Bahamas 2%, Tahiti 1%, Jamaica 1% (Caribbean 1% as a region)", "url": "https://news.gallup.com/poll/23194/hawaii-tops-list-dream-vacation-destinations.aspx", "method": "open-ended national poll of US adults", "year": 2006, "kind": "people"},
+    {"name": "Talker Research for Funjet Vacations, most romantic destinations, 2,000 US adults: island answers Maui 34% (#1 overall), British Virgin Islands 12%, St. Lucia 11%, Santorini 11%, Turks and Caicos 9%", "url": "https://talkerresearch.com/paris-dethroned-as-top-romantic-travel-destination-new-survey/", "method": "US general-population poll, multi-select", "year": 2024, "kind": "people"},
+    {"name": "OnePoll for Virgin Red, 'trip of a lifetime' destinations, 2,000 US adults: Hawaii #1, ahead of Rome, Paris, Venice and Tokyo (the only island in the top 10)", "url": "https://stacker.com/stories/travel/average-american-has-enjoyed-three-vacations-lifetime-survey-finds", "method": "US general-population poll, ranked", "year": 2025, "kind": "people"},
+    {"name": "MMGY Global Portrait of American Travelers, Caribbean destinations planned: Bahamas 26%, USVI #2, Cayman Islands 20%, St. Maarten 20%, Aruba 19%, Jamaica 18%, Cuba 12% (about 3,000 US leisure travelers)", "url": "https://eturbonews.com/caribbean-country-most-americans-want-travel-year/", "method": "US traveler survey (Caribbean only)", "year": 2016, "kind": "people"},
+    {"name": "Resonance Consultancy / Luxury Institute, most-visited islands (1,200+ affluent US households): Bahamas, Puerto Rico, Jamaica, Virgin Islands, St. Maarten, Cayman, Bermuda, Aruba, Barbados, Dominican Republic", "url": "https://www.broadwayworld.com/bwwtravel/article/Bahamas-Most-Popular-Island-Destination-while-Turks-Caicos-is-the-Island-Most-Would-Like-to-Visit-According-to-New-Survey-by-Resonance-Consultancy-20130430", "method": "US affluent-traveler survey, ranked", "year": 2013, "kind": "people"},
+    {"name": "Resonance Consultancy, islands people most want to visit (same survey): Turks & Caicos (>25%), Aruba, Virgin Islands, Cayman, Bermuda, St. Lucia, St. Barts, St. Kitts & Nevis, Barbados, St. Maarten/Bahamas tied", "url": "https://www.broadwayworld.com/bwwtravel/article/Bahamas-Most-Popular-Island-Destination-while-Turks-Caicos-is-the-Island-Most-Would-Like-to-Visit-According-to-New-Survey-by-Resonance-Consultancy-20130430", "method": "US affluent-traveler survey, ranked", "year": 2013, "kind": "people"},
+    {"name": "Caribbean Tourism Organization 2024 performance review via Jamaica Gleaner: Dominican Republic 8.5M stopovers, Jamaica 2.9M (#2); Cuba, Bahamas, Aruba and Puerto Rico complete the top 6", "url": "https://past.jamaica-gleaner.com/article/news/20250502/jamaica-second-most-visited-destination-caribbean-2024", "method": "visitor arrival statistics (US is the dominant source market)", "year": 2024, "kind": "people"},
+    {"name": "English Wikipedia pageviews Nov 2024-Oct 2025 (user agent): Mauritius 3.27M, Hawaii 3.20M, Puerto Rico 2.84M, Malta 2.65M, Maldives 2.60M, Cuba 2.03M, Dominican Republic 1.86M, Jamaica 1.80M, Capri 1.75M, Seychelles 1.64M, Bahamas 1.57M, Bali 1.57M, Aruba 1.51M, Curacao 1.47M, Fiji 1.42M, Barbados 1.35M, Bermuda 1.31M, St. Lucia 997K, Cayman 995K, USVI 951K, Turks and Caicos 875K, Santorini 686K, Tahiti 669K, BVI 574K, Bora Bora 514K, St. Martin 465K, Maui 354K, Oahu 347K, Key West 328K, Kauai 298K", "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Hawaii/monthly/2024110100/2025103100", "method": "fame signal from Wikimedia REST API (global English audience)", "year": 2025, "kind": "people"},
+    {"name": "Google Books Ngram en-US 2010-2019, per million: Cuba 12.35, Hawaii 8.01, Puerto Rico 4.74, Jamaica 4.58, Sicily 2.99, Dominican Republic 1.87, Bermuda 1.75, Bahamas 1.55, Barbados 1.55, Fiji 1.53, Virgin Islands 1.43, Bali 1.26, Key West 1.01, Maui 0.96, Tahiti 0.67, Maldives 0.54, Aruba 0.51, Oahu 0.47, Cayman Islands 0.42, Kauai 0.32, St. Lucia 0.32, Santorini 0.19, Turks and Caicos 0.15, Bora Bora 0.06", "url": "https://books.google.com/ngrams/json?content=Hawaii,Bahamas,Jamaica,Bali,Maui&year_start=2010&year_end=2019&corpus=en-US-2019&case_insensitive=true", "method": "word-frequency fame signal (American English books)", "year": 2019, "kind": "people"}
+  ],
+  "gut_check": ["Hawaii", "Bahamas", "Jamaica", "Maui", "Bali", "Puerto Rico", "Aruba", "Fiji", "Bora Bora", "Tahiti", "Santorini", "Turks and Caicos"],
+  "list": [
+    "Hawaii|Hawaiian Islands|Hawai'i|Hawai|Hawii",
+    "Bahamas|The Bahamas|Nassau|Bahama|Bahama Islands|Paradise Island",
+    "Jamaica|Montego Bay|Negril|Ocho Rios|Jamacia",
+    "Maui|Lahaina|Kaanapali|Wailea",
+    "Puerto Rico|PR|San Juan|Porto Rico|Vieques",
+    "Aruba",
+    "Bali|Bali Indonesia|Ubud",
+    "Fiji|Fiji Islands|Fijian Islands",
+    "US Virgin Islands|USVI|U.S. Virgin Islands|Virgin Islands|St. Thomas|Saint Thomas|St Thomas|St. John|St. Croix",
+    "Cayman Islands|Grand Cayman|Caymans|Cayman|Cayman Island",
+    "Turks and Caicos|Turks & Caicos|Turks and Caicos Islands|Providenciales|Turks|Turks and Cacos",
+    "Bora Bora|Borabora|Bora-Bora",
+    "Tahiti|French Polynesia|Papeete|Moorea",
+    "Santorini|Thira|Santorini Greece|Oia",
+    "Dominican Republic|DR|Punta Cana|Dominican|Hispaniola",
+    "Bermuda|Bermuda Island",
+    "St. Lucia|Saint Lucia|St Lucia",
+    "Barbados|Bajan",
+    "Oahu|O'ahu|Honolulu|Waikiki",
+    "Maldives|The Maldives|Maldive Islands|Maldive",
+    "Key West|Florida Keys|The Keys|Keys",
+    "Cuba|Havana",
+    "St. Martin|Saint Martin|St Martin|St. Maarten|St Maarten|Sint Maarten|Saint-Martin",
+    "Kauai|Kaua'i|Garden Isle"
+  ],
+  "changes_vs_current": "New topic. Raw order by average position across 9 people sources (missing = list length + 5): Bahamas 6.28, Jamaica 6.50, Puerto Rico 7.28, Hawaii 7.67, Cuba 8.28, Dominican Republic 8.67, USVI 9.00, Aruba 9.39, Bermuda 9.56, Malta 9.89, Barbados 10.44, Mauritius 10.67, Fiji 10.94, Cayman 11.06, Sicily 11.33, Bali 11.67, Maldives 12.00, Crete 12.44, Seychelles 12.44, Capri 12.56, St. Lucia 12.67, Grenada 13.00, Antigua 13.50, Turks and Caicos 13.56, Tahiti 13.72, Sardinia 13.78, Maui 14.11, ... Santorini 15.11, St. Martin 15.78, Oahu 16.33, Kauai, Bora Bora 17.44. Three of six polls cover only the Caribbean, which penalizes Pacific islands and Bali. Gut-check moves: Hawaii 4 to 1 (#1 in every general US poll: Gallup 17% vs next island 2%, OnePoll 2025 #1); Maui 27 to 4 (34%, #1 overall in Talker/Funjet 2024); Bali 16 to 7 and Fiji 13 to 8 (Fiji #2 island in Gallup; Bali pageviews and Ngram above Aruba); Turks and Caicos 24 to 11 (#1 want-to-visit in Resonance, in Funjet); Bora Bora 42 to 12, Tahiti 25 to 13, Santorini 31 to 14 (gut-check picks; Tahiti in Gallup, Santorini 11% in Funjet); Oahu 36 to 19 and Kauai 39 to 24 (named separately by people). Demotions: Cuba 5 to 22 (fame from politics and history; US travel restrictions); Dominican Republic 6 to 15 (people say 'Punta Cana', which is an alias). Out: Malta, Mauritius, Sicily, Crete, Seychelles, Capri, Grenada, Sardinia, Antigua (global-English pageviews only, in no US poll). 'hawaii' appears only on the Hawaii line; Big Island left out to avoid that clash. Routine review: of my own first 12 answers, all are in the top 14 except Cuba (#22, reason above).",
+  "confidence": "Medium-low. Top 3 (Hawaii, Bahamas, Jamaica) solid; Maui at #4 rests on one strong 2024 poll plus Ngram. Positions 5-14 are a reasonable cluster with soft order. Polls are thin: Gallup is 2006, two are affluent-only (Resonance 2013), three are Caribbean-only; fame metrics skew to countries in the news. Near misses: British Virgin Islands, Curacao, Mykonos, Capri, Sicily, Nantucket, Martha's Vineyard, Cozumel, Galapagos, Big Island, Antigua, Phuket, St. Barts, Mackinac Island.",
+  "no_data_positions": []
+}

@@ -1,0 +1,45 @@
+{
+  "topic": {
+    "name": "Tech Companies",
+    "cat": "brands",
+    "from": 66
+  },
+  "sources": [
+    {"name": "English Wikipedia pageviews Nov 2024-Oct 2025 (user), company/brand article: Google 8.23M, Facebook 7.12M, TikTok 5.16M, Twitter 4.21M, Netflix 4.05M, Snapchat 3.81M, OpenAI 3.43M, Amazon 3.22M, Apple Inc. 3.11M, Nvidia 2.83M, Microsoft 2.81M, Tesla 2.73M, Oracle 1.74M, Spotify 1.65M, SpaceX 1.63M, Nintendo 1.52M, PayPal 1.49M, Yahoo 1.15M, Samsung 1.10M, IBM 1.09M, eBay 1.08M, Sony 1.04M, BlackBerry 0.99M, Intel 0.94M, Uber 0.76M, Adobe 0.46M, Cisco 0.42M, Dell 0.40M, HP Inc. 0.37M (ChatGPT 39.5M for reference)", "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Google/monthly/2024110100/2025103100", "method": "fame signal from Wikimedia REST API, 12-month sums", "year": 2025, "kind": "people"},
+    {"name": "YouGov Ratings US tech brands, fame%/popularity%: Samsung 99/79, Google 99/73, Netflix 99/72, Apple 99/69, Facebook 99/57, TikTok 99/46, Sony 98/77, Amazon 98/75, Nintendo 98/73, eBay 98/67, Microsoft 98/65, PayPal 98/65, Spotify 98/61, HP 97/69, Yahoo 97/57, Meta 97/39, Uber 96/57, Tesla 96/42, Dell 95/61, Motorola 95/58, Adobe 94/61, LG 94/69, X 94/35, ChatGPT 94/49, Intel 90/57, BlackBerry 88/42, OpenAI 85/42, SpaceX 85/43, IBM 82/52, Cisco 82/42, Oracle 72/35, Nvidia 67/40, Qualcomm 62/35, AMD 52/32", "url": "https://yougov.com/en-us/ratings/tech-brands?sortBy=fame", "method": "YouGov Ratings US fame, ties by popularity", "year": 2026, "kind": "people"},
+    {"name": "Interbrand Best Global Brands 2026, tech brands in order: Apple $514.6B, Microsoft $443.7B, Google $389.3B, Amazon $351.8B, Samsung $105.2B, NVIDIA $74.0B, Instagram (Meta) $65.5B, Cisco $57.0B, Oracle $45.5B, Facebook $45.3B, IBM $43.8B, Adobe $41.7B, Netflix $34.1B, Sony $21.2B, Qualcomm, Salesforce, Spotify, Dell, Airbnb, PayPal, Tesla $18.3B, Uber, Nintendo, eBay, HP, Intel $10.6B", "url": "https://interbrand.com/best-global-brands/global/", "method": "brand value ranking (market/fame data)", "year": 2026, "kind": "people"},
+    {"name": "Kantar BrandZ Most Valuable Global Brands 2026 top 10: Google $1.48T, Apple $1.38T, Microsoft $1.11T, Amazon $1.02T, NVIDIA $815B, Facebook $367B, Instagram $286B, Tencent $252B, Oracle $236B", "url": "https://www.kantar.com/Inspiration/Brands/most-valuable-global-brands-2026", "method": "brand value ranking built partly from consumer surveys", "year": 2026, "kind": "people"},
+    {"name": "MarketCast Brand Fandom 50, US adults, fandom score: Amazon 807 (#1), Google 792, YouTube 772, Apple 764, Netflix 752, Samsung 740, PayPal 737, Sony 733, Microsoft 722, Spotify 719, HP 705, PlayStation 702, Pinterest 701, Nintendo 691, Logitech 690", "url": "https://marketcast.com/brand-fandom-2025", "method": "survey of US adults (YouTube counted as Google, PlayStation as Sony)", "year": 2025, "kind": "people"},
+    {"name": "Caltech LCSSP / YouGov awareness survey, 2,187 US registered voters: heard of Amazon 96%, Google 96%, Microsoft/Apple/Meta 92%+, OpenAI 74%, NVIDIA 54% (used for moves only, not averaged)", "url": "https://lcssp.caltech.edu/more/lcssp-blog/what-do-americans-know-about-big-tech-and-ai-companies", "method": "US awareness poll, 7 companies", "year": 2026, "kind": "people"}
+  ],
+  "gut_check": ["Apple", "Google", "Microsoft", "Amazon", "Facebook/Meta", "Tesla", "Samsung", "Netflix", "IBM", "Intel", "Dell", "Nvidia"],
+  "list": [
+    "Google|Alphabet|Alphabet Inc|Google LLC|Googel",
+    "Apple|Apple Inc|Apple Computer|Aple",
+    "Amazon|Amazon.com|AWS|Amazon Web Services",
+    "Microsoft|Microsoft Corp|MSFT|Micro soft|Microsft",
+    "Meta|Facebook|Meta Platforms|FB|Face book",
+    "Samsung|Samsung Electronics|Samsong",
+    "Netflix|Net flix",
+    "Tesla|Tesla Motors|Tesla Inc",
+    "Nvidia|NVIDIA Corporation|Nvida|Envidia",
+    "Sony|Sony Corporation",
+    "IBM|International Business Machines|Big Blue",
+    "Intel|Intel Corporation",
+    "OpenAI|Open AI|ChatGPT",
+    "Dell|Dell Technologies|Dell Computers",
+    "HP|Hewlett-Packard|Hewlett Packard|HP Inc",
+    "TikTok|Tik Tok|ByteDance",
+    "X|Twitter|X Corp",
+    "Oracle|Oracle Corporation",
+    "Spotify",
+    "PayPal|Pay Pal",
+    "eBay|E-bay",
+    "Nintendo",
+    "Uber|Uber Technologies",
+    "Yahoo|Yahoo!"
+  ],
+  "changes_vs_current": "New topic. Raw order by average position across 5 sources (missing = list length + 5): Google 1.8, Apple 3.8, Amazon 5.0, Microsoft 7.0, Netflix 7.4, Meta 7.6, Samsung 8.4, Sony 12.4, Spotify 13.0, PayPal 13.4, Nintendo 14.4, Nvidia 14.4, TikTok 14.6, Oracle 15.8, Tesla 16.2, eBay 17.0, Snap 17.2, IBM 18.2, X 18.2, Uber 19.0, HP 19.4, Adobe 19.4, Yahoo 19.4, OpenAI 19.8, Dell 20.4, Cisco 20.6, Intel 21.2. Moves: Meta 6 to 5 and Samsung 7 to 6 above Netflix (gut; Netflix is often filed as entertainment); Tesla 15 to 8 (gut; 96% YouGov fame; low Interbrand value is not low fame); IBM 18 to 11, Intel 27 to 12, Dell 25 to 14, HP 21 to 15 (classic tech-company answers on the gut list, 82-97% YouGov fame; consumer-app fame sources undercount them); OpenAI 24 to 13 (ChatGPT alias; ChatGPT 94% YouGov fame, most pageviews of any candidate); Nvidia 12 to 9. Demoted for category fit: Spotify 9 to 19, PayPal 10 to 20, Nintendo 11 to 22 (very famous, but people file them under streaming, payments, games). Cut: Snap, Adobe, Cisco for Yahoo and Uber (higher everyday fame). Routine review: all 12 of my own first answers are in the top 14.",
+  "confidence": "High for the top 5 (Google, Apple, Amazon, Microsoft, Meta); Apple vs Google for #1 is a toss-up (Interbrand has Apple first; Kantar, MarketCast and pageviews have Google). Medium for 6-15, where order is a judgment call and the category-fit adjustments are by hand. Low for 16-24. No open-ended 'name a tech company' poll was found; Axios Harris Poll 100 and Morning Consult could not be read. Near misses: Snapchat, Adobe, Cisco, SpaceX, Motorola, LG, Lenovo, BlackBerry, Qualcomm, Salesforce, AMD, Zoom, Airbnb; YouTube and Instagram left out as products of Google and Meta.",
+  "no_data_positions": []
+}

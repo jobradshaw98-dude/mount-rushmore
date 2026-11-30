@@ -1,0 +1,45 @@
+{
+  "topic": {
+    "name": "Broadway Musicals",
+    "note": "All-time",
+    "cat": "music",
+    "from": 66
+  },
+  "sources": [
+    {"name": "YouGov Ratings, most popular musicals in America (first 20 shown), popularity/fame: The Lion King 68/91, The Sound of Music 67/89, Mary Poppins 66/89, Beauty and the Beast 64/90, Annie 60/88, Shrek 60/87, Frozen 60/91, The Phantom of the Opera 59/86, West Side Story 58/83, Aladdin 57/86, Wicked 57/87, To Kill a Mockingbird (play, excluded), Beetlejuice 56/83, Dirty Dancing (no Broadway run, excluded), Les Miserables 53/80, School of Rock 53/78, Chicago 53/78, Hamilton 52/83, Mamma Mia! 51/83, Legally Blonde 50/79", "url": "https://yougov.com/en-us/ratings/musicals", "method": "YouGov Ratings US popularity (share with a positive opinion)", "year": 2026, "kind": "people"},
+    {"name": "All-time Broadway grosses since 1982 (Broadway League figures via Wikipedia): Lion King $2.21B, Wicked $1.88B, Phantom $1.36B, Hamilton $1.20B, Book of Mormon $907M, Chicago $874M, Aladdin $806M, Mamma Mia! $670M, Jersey Boys $558M, Les Mis $515M, Beauty and the Beast $429M, Cats $421M, Moulin Rouge! $384M, MJ $361M, Miss Saigon $322M, Kinky Boots $319M, Mary Poppins $295M, The Producers $288M, Hadestown $282M, Rent $274M, Beautiful $271M, Dear Evan Hansen $270M, Cabaret $258M, Hairspray $252M, Six $238M", "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_musicals", "method": "Broadway gross as an attendance signal", "year": 2026, "kind": "people"},
+    {"name": "Longest-running Broadway musicals: Phantom 13,981 performances, Chicago 11,848, Lion King 11,473, Wicked 9,011, Cats 7,485, Les Mis 6,680, A Chorus Line 6,137, Book of Mormon 5,835, Mamma Mia! 5,758, Beauty and the Beast 5,462, Rent 5,123, Jersey Boys 4,642, Aladdin 4,637, Miss Saigon 4,092, Hamilton 4,077, 42nd Street 3,486, Grease 3,388, Fiddler 3,242, Hello Dolly 2,844, My Fair Lady 2,717, Hairspray 2,642, Mary Poppins 2,619, Hadestown 2,548, Annie 2,377, Cabaret 2,377, Oklahoma! 2,212, Six 2,137", "url": "https://en.wikipedia.org/wiki/List_of_the_longest-running_Broadway_shows", "method": "performance count, plays and revues removed", "year": 2026, "kind": "people"},
+    {"name": "English Wikipedia pageviews for stage-musical articles Nov 2024-Oct 2025 (user): Wicked 8.64M, Hamilton 2.56M, Hadestown 1.66M, Cabaret 1.37M, Book of Mormon 1.16M, Phantom 1.05M, Les Mis 1.03M, Jesus Christ Superstar 1.02M, Six 883K, Evita 860K, Dear Evan Hansen 773K, Sunset Boulevard 768K, Fiddler 765K, Rent 701K, West Side Story 670K, Chicago 633K, Cats 558K, Sweeney Todd 513K, Sound of Music 493K, Into the Woods 487K, Mamma Mia! 405K, Miss Saigon 393K, Annie 382K, Grease 313K, Hairspray 274K, Lion King 265K, Beauty and the Beast 134K, Mary Poppins 90K", "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Hamilton_(musical)/monthly/2024110100/2025103100", "method": "fame signal from Wikimedia REST API, 12-month sum", "year": 2025, "kind": "people"},
+    {"name": "WhatsOnStage top 100 musicals, UK audience vote: 1 Les Mis, 2 Phantom, 3 Wicked, 4 Hamilton, 5 West Side Story, 6 Blood Brothers, 7 Rent, 8 Cabaret, 9 Come From Away, 10 Jesus Christ Superstar ... 16 Sound of Music, 25 Mamma Mia!, 27 Lion King, 37 Cats, 39 Chicago", "url": "https://whatsonstage.com/news/top-100-musicals-of-all-time-revealed_58876", "method": "UK theatre-fan vote; tiebreak only", "year": 2023, "kind": "critic"}
+  ],
+  "gut_check": ["Hamilton", "The Phantom of the Opera", "Wicked", "The Lion King", "Les Misérables", "Cats", "Chicago", "Grease", "Rent", "Mamma Mia!", "The Sound of Music", "West Side Story"],
+  "list": [
+    "Wicked",
+    "The Phantom of the Opera|Phantom of the Opera|Phantom|Phantom of the Opra",
+    "Hamilton|Hamilton the Musical|Hamilton: An American Musical",
+    "The Lion King|Lion King",
+    "Les Misérables|Les Miserables|Les Mis|Les Miz",
+    "Chicago|Chicago the Musical",
+    "The Book of Mormon|Book of Mormon|Mormon",
+    "Cats",
+    "Mamma Mia!|Mamma Mia|Mama Mia",
+    "The Sound of Music|Sound of Music",
+    "Rent",
+    "Grease|Grease the Musical",
+    "West Side Story|WSS",
+    "Beauty and the Beast|Beauty & the Beast",
+    "Aladdin",
+    "Hadestown|Hades Town",
+    "Cabaret",
+    "Miss Saigon",
+    "Fiddler on the Roof|Fiddler",
+    "Mary Poppins",
+    "Jersey Boys",
+    "Six|Six the Musical",
+    "Annie",
+    "Dear Evan Hansen|DEH"
+  ],
+  "changes_vs_current": "New topic. Raw order by average position across 4 people sources (missing = list length + 5): Wicked 4.50, Phantom 4.75, Hamilton 9.25, Les Mis 9.25, Chicago 10.0, Book of Mormon 10.5, Lion King 12.5, Cats 14.5, Mamma Mia 14.75, Hadestown 17.0, Rent 17.25, Beauty and the Beast 17.5, Aladdin 18.75, Cabaret 19.75, Miss Saigon 19.75, Fiddler 21.25, Mary Poppins 21.75, Jersey Boys 22.25, Sound of Music 22.75, Six 23.0, Annie 23.5, West Side Story 23.5, Dear Evan Hansen 24.0, then Jesus Christ Superstar, Evita, Moulin Rouge!, A Chorus Line ... Grease about 37. Gut-check moves: Sound of Music 19 to 10 (YouGov #2; grosses and long-run lists only cover modern shows); West Side Story 22 to 13 (YouGov #9, tiebreak #5; same era bias); Lion King 7 to 4 (YouGov #1, grosses #1, long-run #3; low only on pageviews); Grease about 37 to 12 (researcher placed it 15; routine review moved it to 12 because it is on every gut list, #17 longest-running, and no source puts it low, only missing from YouGov's visible top 20, likely filed as a film). Hadestown 10 to 16 (lifted by recent buzz in pageviews; lower name recognition). Excluded: Epic: The Musical (never staged), To Kill a Mockingbird and Harry Potter and the Cursed Child (plays), Dirty Dancing (no Broadway run). Routine review: all 12 of my first answers are in the top 13.",
+  "confidence": "High for the top 6 (Wicked, Phantom, Hamilton, Lion King, Les Mis, Chicago), near the top of nearly every source. Medium for 7-15: Book of Mormon is lifted by grosses more than everyday recognition; Grease rests on the gut check. No US poll asks for a favorite musical; YouGov Ratings is the closest and only its first 20 entries were readable. Film fame inflates Beauty and the Beast, Mary Poppins, Annie and Aladdin, but all ran on Broadway for years. Near misses: Jesus Christ Superstar, Evita, Moulin Rouge!, A Chorus Line, Hairspray, Shrek the Musical, Frozen, Sunset Boulevard, Kinky Boots, Sweeney Todd, Into the Woods, Oklahoma!, My Fair Lady, Beetlejuice, The Producers.",
+  "no_data_positions": []
+}
