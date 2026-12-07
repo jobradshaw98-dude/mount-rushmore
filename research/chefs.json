@@ -1,0 +1,109 @@
+{
+ "topic": {
+  "name": "Celebrity Chefs",
+  "note": "TV and famous cooks",
+  "cat": "people",
+  "from": 74
+ },
+ "sources": [
+  {
+   "name": "YouGov Q3 2024 via Stacker, top 20 cooking/food TV hosts by fame+positive opinion: Ramsay 94/59, Martha Stewart 95/56, Rachael Ray 90/49, Julia Child 81/53, Guy Fieri 84/49, Bourdain 81/49, Paula Deen 86/39, Emeril 74/48, Bobby Flay 78/43, Wolfgang Puck 79/40, Jamie Oliver 66/38, Tia Mowry 62/37, Ina Garten 58/35, Sandra Lee 60/33, Alton Brown 56/35, James Beard 59/32, Andrew Zimmern 55/35, Padma Lakshmi 57/33, Ree Drummond 56/31, Anne Burrell 54/31",
+   "url": "https://stacker.com/stories/celebrities/most-popular-cooking-tv-show-hosts",
+   "method": "YouGov Ratings nationally representative US fame (% heard of) + popularity (% positive), ranked by sum",
+   "year": 2024,
+   "kind": "people"
+  },
+  {
+   "name": "Talker Research for KaTom, 2,000 US adults, favorite celebrity chef: Ramsay 40%, Rachael Ray 31%, Bobby Flay 28%, Martha Stewart 26%, Emeril Lagasse 26% (only top 5 published)",
+   "url": "https://talkerresearch.com/who-is-americas-favorite-celebrity-chef/",
+   "method": "Online general-population poll, Sept 25-27 2024",
+   "year": 2024,
+   "kind": "people"
+  },
+  {
+   "name": "English Wikipedia pageviews Nov 2025-Oct 2026 (user agents): Bourdain 4.22M, Ramsay 2.79M, Nigella Lawson 1.82M, Martha Stewart 1.32M, Padma Lakshmi 1.09M, Marco Pierre White 1.01M, Julia Child 855k, Guy Fieri 811k, Bobby Flay 765k, Paul Hollywood 724k, Anne Burrell 634k, Tia Mowry 583k, Jamie Oliver 557k, Ina Garten 475k, Giada 473k, Emeril 435k, Alton Brown 399k, Rachael Ray 353k, Mario Batali 328k, Jose Andres 312k, Salt Bae 309k, Sandra Lee 302k, Jacques Pepin 291k, Paula Deen 265k, Ree Drummond 248k, Wolfgang Puck 223k, David Chang 217k, Andrew Zimmern 210k (37 candidates queried)",
+   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Gordon_Ramsay/monthly/2025110100/2026103100",
+   "method": "Wikimedia REST pageviews API, 12-month sums; global English audience so UK chefs and Bourdain inflated",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "Tellwut 'America's favorite celebrity chef' (13 options, respondents): Ramsay 480, Rachael Ray 174, Guy Fieri 154, Martha Stewart 126, Julia Child 119, Emeril 118, Jamie Oliver 102, Bobby Flay 100, Bourdain 86, Ina Garten 78, Wolfgang Puck 41, Nigella 29, David Chang 13",
+   "url": "https://www.tellwut.com/surveys/entertainment/celebrities/183727-america-s-favorite-celebrity-chef.html",
+   "method": "Large online audience vote, fixed option list",
+   "year": 2024,
+   "kind": "people"
+  },
+  {
+   "name": "Mashed survey, which celebrity chef would you most want to meet (612 US): Ramsay 28.4%, Guy Fieri 22.4%, Rachael Ray 18.6%, Ina Garten 8.8%, Bobby Flay 8.5%, Jamie Oliver 6.7%, Wolfgang Puck 6.5%",
+   "url": "https://www.mashed.com/618888/22-of-people-would-most-want-to-meet-this-celebrity-chef-in-person",
+   "method": "Audience poll, fixed 7 options",
+   "year": 2021,
+   "kind": "people"
+  },
+  {
+   "name": "Mashed survey, celebrity chef with best TV programs (599): Ramsay 43.1%, Guy Fieri 23.4%, Rachael Ray 13.2%, Bobby Flay 9.2%, Ina Garten 5.8%, Giada De Laurentiis 5.3%",
+   "url": "https://www.mashed.com/976998/43-of-people-surveyed-say-this-celebrity-chef-has-the-best-tv-programs",
+   "method": "Audience poll, fixed 6 options",
+   "year": 2022,
+   "kind": "people"
+  },
+  {
+   "name": "Mashed reader survey favorite Food Network celebrity (14,000+): Ramsay 44%, Fieri 31%, Ina Garten 10%, Giada 9%, Ree Drummond 6% (corroboration only, not averaged: network-limited options)",
+   "url": "https://www.mashed.com/1302911/masheds-exclusive-survey-uncovered-fans-favorite-food-network-celebrity",
+   "method": "Audience poll, fixed 5 options",
+   "year": 2023,
+   "kind": "people"
+  },
+  {
+   "name": "Mental Floss / USDirect Google Trends top chef by state: Bourdain top in 10 states, Alton Brown 8 (corroboration only, not averaged)",
+   "url": "https://www.mentalfloss.com/article/560561/favorite-celebrity-chef-by-state-map",
+   "method": "Google Trends regional share",
+   "year": 2019,
+   "kind": "people"
+  }
+ ],
+ "gut_check": [
+  "Gordon Ramsay",
+  "Julia Child",
+  "Guy Fieri",
+  "Rachael Ray",
+  "Bobby Flay",
+  "Emeril Lagasse",
+  "Anthony Bourdain",
+  "Martha Stewart",
+  "Wolfgang Puck",
+  "Ina Garten",
+  "Paula Deen",
+  "Jamie Oliver"
+ ],
+ "list": [
+  "Gordon Ramsay|ramsay|gordon ramsey|ramsey|gordon",
+  "Guy Fieri|fieri|guy fiery|guy",
+  "Rachael Ray|rachel ray|ray|rachael rae|rachel rae",
+  "Martha Stewart|martha|stewart",
+  "Bobby Flay|flay|bobby",
+  "Julia Child|child|julia|julia childs",
+  "Anthony Bourdain|bourdain|anthony bourdaine|bourdaine",
+  "Ina Garten|garten|ina|barefoot contessa|ina garden",
+  "Emeril Lagasse|emeril|lagasse|emeril lagase|emeril legasse",
+  "Wolfgang Puck|puck|wolfgang",
+  "Paula Deen|deen|paula dean|paula",
+  "Jamie Oliver|oliver|jamie|jamie olivier",
+  "Nigella Lawson|nigella|lawson",
+  "Padma Lakshmi|padma|lakshmi|padma laxmi",
+  "Anne Burrell|burrell|ann burrell|anne burrel",
+  "Marco Pierre White|marco pierre|mpw",
+  "Alton Brown|alton|alton browne",
+  "Giada De Laurentiis|giada|de laurentiis|giada delaurentiis|giada de laurentis",
+  "Paul Hollywood|hollywood",
+  "Sandra Lee|sandra",
+  "Ree Drummond|ree|drummond|pioneer woman|the pioneer woman",
+  "Mario Batali|batali|mario",
+  "Andrew Zimmern|zimmern|andrew zimmerman|zimmerman",
+  "José Andrés|jose andres|andres|andrés"
+ ],
+ "changes_vs_current": "New topic, no prior board. Averaged 6 people sources (YouGov/Stacker top20, Talker top5, Wikipedia pageviews over 37 candidates, Tellwut 13 options, Mashed meet 7 options, Mashed TV 6 options; missing = list length + 5). Raw average order: Ramsay 1.17, Fieri 5.00, Rachael Ray 5.17, Martha Stewart 6.25, Bobby Flay 6.33, Bourdain 8.17, Julia Child 8.17, Ina Garten 9.33, Emeril 9.58, Jamie Oliver 9.67, Nigella 12.17, Padma 12.33, Puck 12.5, Tia Mowry 12.5, Burrell 13.67, Paula Deen 13.67, Marco Pierre White 13.67, Alton Brown 13.83, Giada 14.33, Paul Hollywood 14.33, Sandra Lee 14.5, Ree Drummond 15.83, Batali 15.83, Zimmern 16.0, Jose Andres 16.0, Salt Bae 16.17, David Chang 16.33, Jacques Pepin 16.5. Gut-check moves: Julia Child placed ahead of Bourdain at their raw tie (gut #2; YouGov #4 vs #6, Tellwut #5 vs #9). Wolfgang Puck 13 -> 10 (gut check; YouGov fame 79% #10, Mashed and Tellwut rank him above Nigella/Padma; his raw slot was pulled down only by low Wikipedia views, a global measure). Paula Deen 16 -> 11 (gut check; YouGov fame 86%, #7, higher than Emeril/Flay; no source ranks her fame low apart from Wikipedia views). Nigella and Padma (raw 11-12) moved below them to 13-14: their raw slots come from global Wikipedia traffic (UK audience, Padma's modeling/hosting), and US polls put them low or leave them out. Exclusions: Tia Mowry (raw 14, YouGov #12) left out because she is mainly an actress; most people would not name her as a chef. James Beard (YouGov #16) has almost no Wikipedia views and is better known as an award name. Salt Bae, David Chang, Pepin and others fell just outside 24 on raw average. Kept Marco Pierre White and Paul Hollywood on Wikipedia views alone (one source each, tail only); UK-skewed.",
+ "confidence": "High for #1 (Ramsay unanimous) and for the top 12 group as a set: every top-12 item has 3-6 sources. Medium on order within 2-12: fame (YouGov, Wikipedia) favors Martha, Julia and Bourdain, while favorite polls favor Fieri, Rachael and Flay. Low-medium for 13-24: they lean on YouGov plus global Wikipedia views, which inflate UK chefs (Nigella, MPW, Hollywood). The YouGov ratings pages could not be fully loaded, so the Stacker summary of YouGov Q3 2024 data stands in. Talker published only its top 5.",
+ "no_data_positions": []
+}

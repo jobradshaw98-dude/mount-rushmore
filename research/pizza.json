@@ -1,82 +1,111 @@
 {
+ "from": 73,
  "sources": [
   {
-   "name": "YouGov most-liked toppings. The page itself shows only the top 5 (pepperoni 64, sausage 56, mushrooms 54, extra cheese 52, onions 48). Ranks 6-10 (bacon, peppers, black olives, ham, tomato) come from Pequod's page reproducing the YouGov numbers, so they are second-hand",
-   "url": "https://yougov.com/en-us/articles/34075-most-liked-disliked-pizza-toppings-poll-data",
-   "method": "poll of 6,168 US adults, 'like' share",
-   "year": 2021
+   "name": "YouGov 2023, 'Which of these is your favorite pizza topping?', full 22-topping topline from the poll PDF (pepperoni 24, sausage 13, extra cheese 11, mushrooms 9, chicken 6, bacon 4, peppers 4, pineapple 4, meatball 3, onions/garlic/olives/tomato/basil/ham/jalapenos/salami 2, spinach/artichokes/broccoli/anchovies/eggplant 1). Ties broken by 'love it' share",
+   "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/Pizza_poll_results.pdf",
+   "method": "poll of 1,000 US adult citizens (Apr 11-13 2023), single choice among people who eat pizza",
+   "year": 2023,
+   "kind": "people"
   },
   {
-   "name": "Grubhub order ranking (pepperoni, mushrooms, sausage, black olives, bacon, onions, pineapple, peppers, spinach, ham) as reproduced by Pequod's. The top 5 also matched a separate search summary of Grubhub data",
-   "url": "https://pequodspizza.com/blog/most-popular-pizza-toppings-of-2022/",
-   "method": "sales/order data",
-   "year": 2022
-  },
-  {
-   "name": "BLACK+DECKER Pizza Pulse survey (pepperoni 67, sausage 44, bacon 39, mushrooms 32, onions 26), via Fox13. Top 5 only, sample size not stated",
-   "url": "https://www.fox13news.com/news/most-popular-pizza-topping",
-   "method": "poll of US adults 18+ who eat pizza several times a month",
-   "year": 2024
-  },
-  {
-   "name": "YouGov single favorite topping (pepperoni 24, sausage 13, extra cheese 11, mushrooms 9, chicken 6). Top 5 only",
+   "name": "YouGov 2023, 'love it' share for 22 toppings, full table from the article's Datawrapper dataset (extra cheese 51.1, pepperoni 50.5, sausage 44.5, mushrooms 41.5, peppers 33.9, onions 32.9, bacon 32.8, fresh garlic 31.7, olives 31.3, fresh tomato 30.7, fresh basil 28.7, ham 26.8, meatball 25.3, chicken 24.7, spinach 22.4, pineapple 21.5, jalapenos 18.6, salami 17.4, artichokes 12.9, broccoli 11.4, anchovies 10.1, eggplant 8.6)",
    "url": "https://yougov.com/en-us/articles/45715-americans-favorite-pizza-topping-pepperoni-poll",
-   "method": "poll of 1,000 US adults",
-   "year": 2023
+   "method": "same poll, love/like/dislike/hate grid, ranked by 'love it'",
+   "year": 2023,
+   "kind": "people"
+  },
+  {
+   "name": "YouGov Omnibus 2019, 'Which THREE are your MOST favorite toppings', full crosstab (pepperoni 52, sausage 34, mushrooms 31, bacon 20, plain/mozzarella cheese 20, onions 18, olives 14, ham/Canadian bacon 13, pineapple 12, sweet peppers 11, chicken 8, spinach 7, tomato 7, hot peppers 5, artichokes 3, broccoli 3, salami 2, anchovies 2, prosciutto 2, eggplant 2)",
+   "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/Results_for_YouGov_Omnibus_Pizza_020_23.1.2019.xlsx__Group.pdf",
+   "method": "poll of 1,178 US adults who eat pizza (Jan 22-23 2019), pick up to three",
+   "year": 2019,
+   "kind": "people"
+  },
+  {
+   "name": "YouGov 2021 most-liked toppings (pepperoni 64, sausage 56, mushrooms 54, extra cheese 52, onions 48 first-hand from the YouGov chart; peppers 42, bacon 42, black olives 39, ham 35, tomato 33, chicken 28, pineapple 26, spinach 26, salami 16, artichoke 13, broccoli 12 as reproduced by Pequod's)",
+   "url": "https://yougov.com/en-us/articles/34075-most-liked-disliked-pizza-toppings-poll-data",
+   "method": "poll of 6,168 US adults (Feb 3-4 2021), select all you like; ranks 6-16 second-hand via https://pequodspizza.com/blog/most-popular-pizza-toppings-of-2022/",
+   "year": 2021,
+   "kind": "people"
+  },
+  {
+   "name": "Grubhub most-ordered toppings, as reproduced by Pequod's (pepperoni, mushrooms, sausage, black olives, bacon, onions, pineapple, green peppers, spinach, ham; extra cheese not tracked, so treated as N/A)",
+   "url": "https://pequodspizza.com/blog/most-popular-pizza-toppings-of-2022/",
+   "method": "delivery order data",
+   "year": 2022,
+   "kind": "people"
+  },
+  {
+   "name": "Harris Poll favorite toppings top 10 (pepperoni, sausage, mushrooms, cheese, onions, olives, bacon, ham/Canadian bacon = pineapple, peppers)",
+   "url": "https://www.supermarketnews.com/harris-poll-reveals-pepperoni-americans-no-1-favorite-pizza-topping",
+   "method": "online poll of 2,193 US adults, Jan 13-18 (article dated 2018; poll year not stated on page)",
+   "year": 2016,
+   "kind": "people"
+  },
+  {
+   "name": "BLACK+DECKER Pizza Pulse survey via Fox13 (pepperoni 67, sausage 44, bacon 39, mushrooms 32, onions 26)",
+   "url": "https://www.fox13news.com/news/most-popular-pizza-topping",
+   "method": "poll of US adults 18+ who eat pizza a few times a month or more; top 5 only, n not stated",
+   "year": 2024,
+   "kind": "people"
+  },
+  {
+   "name": "Caviar delivery toppings, 20+ US cities (pepperoni, sausage, garlic, olives, mushrooms, onions, chicken, oregano; cheese and tomato excluded as N/A) and Foodler 2013 delivery ranking (pepperoni, mushrooms, onions, sausage, bacon, extra cheese, black olives, green peppers, pineapple, spinach), both via HuffPost. Counted as two separate sources",
+   "url": "https://huffingtonpost.co.uk/entry/most-popular-pizza-toppings_n_5ad8edfbe4b0e4d0715e88c3",
+   "method": "delivery order data (Caviar, 4 months before Apr 2018; Foodler 2013)",
+   "year": 2018,
+   "kind": "people"
+  },
+  {
+   "name": "The Takeout, America's 11 favorite toppings (editorial, built mostly on YouGov 2023): pepperoni, sausage, extra cheese, mushrooms, chicken, pineapple, bacon, peppers, onions, meatballs, olives. Not used for ranking (no ties needed it)",
+   "url": "https://www.thetakeout.com/1905565/america-favorite-pizza-toppings/",
+   "method": "editorial list",
+   "year": 2023,
+   "kind": "critic"
   }
  ],
- "list": [
+ "gut_check": [
   "Pepperoni",
-  "Sausage|italian sausage",
+  "Sausage",
   "Mushrooms",
-  "Bacon",
+  "Extra Cheese",
   "Onions",
-  "Extra Cheese|cheese",
-  "Black Olives|olives",
-  "Green Peppers|peppers|bell peppers",
+  "Green Peppers",
+  "Bacon",
+  "Black Olives",
   "Ham",
   "Pineapple",
-  "Spinach",
   "Chicken",
-  "Tomatoes|tomato",
-  "Meatballs",
-  "Jalapeños|jalapenos|jalapeno",
-  "Hot Honey",
-  "Garlic",
+  "Jalapeños"
+ ],
+ "list": [
+  "Pepperoni|peperoni|pepparoni|pepperonis",
+  "Sausage|italian sausage|sausages|sausuage",
+  "Mushrooms|mushroom|shrooms|mushroms",
+  "Extra Cheese|cheese|double cheese|mozzarella",
+  "Onions|onion|red onion|red onions",
+  "Bacon|bacon bits",
+  "Black Olives|olives|olive|black olive",
+  "Green Peppers|peppers|bell peppers|green pepper|bell pepper",
+  "Pineapple|pineapples|hawaiian",
+  "Ham|canadian bacon",
+  "Chicken|grilled chicken|bbq chicken",
+  "Tomatoes|tomato|fresh tomato|tomatos",
+  "Spinach",
+  "Garlic|fresh garlic|roasted garlic",
+  "Salami|genoa salami|salame",
+  "Artichokes|artichoke|artichoke hearts",
+  "Jalapeños|jalapenos|jalapeno|jalapeño|jalepeno|hot peppers",
+  "Meatballs|meatball",
   "Basil|fresh basil",
-  "Banana Peppers",
-  "Ricotta",
-  "Prosciutto",
-  "Arugula",
-  "Artichokes|artichoke",
-  "Anchovies"
+  "Broccoli|brocolli|brocoli",
+  "Anchovies|anchovy|anchovie",
+  "Eggplant|aubergine|egg plant",
+  "Prosciutto|proscuitto|prosciuto",
+  "Oregano"
  ],
- "avg_rank": [
-  1,
-  2.2,
-  3.2,
-  6,
-  6.5,
-  8,
-  8,
-  8.8,
-  9.8,
-  10.5,
-  11,
-  11.2,
-  11.2,
-  null,
-  null,
-  null,
-  null,
-  null,
-  null,
-  null,
-  null,
-  null,
-  null,
-  null
- ],
- "changes_vs_current": "Top 3 unchanged. Bacon moves up (6 to 4) and Onions (5 to 5); Extra Cheese falls from 4 to 6. Ham, Pineapple, Spinach and Tomatoes are placed by data. Chicken is placed at 12 (it is 5th in one YouGov poll). Ranks 14-24 are NOT data-ranked: no source I could read covers them. The Ranker pizza-topping list (13.3K voters, 215K votes) exists but returned 401 and could not be read, and I'm not citing it. Ranks 14-24 are the current list's tail with Meatballs moved up (3% favorite in YouGov 2023, per The Takeout) and Anchovies and Artichokes moved to the bottom (most disliked in YouGov 2021).",
- "confidence": "medium-low. Only the top ~13 are evidence-based. Four sources, but each shows only the top 5-10, and two of those 10-deep lists are second-hand reproductions. Ranks 14-24 are unverified filler. A Datassential/PMQ 2025 menu-penetration report (onions on 77% of pizzeria menus) was found but measures what is on menus, not preference, so it is excluded."
+ "changes_vs_current": "Ranked by average position across 9 people sources (missing = list length + 5; extra cheese treated as N/A in Grubhub, and cheese/tomato as N/A in Caviar, because those sources left them out). Averages: Pepperoni 1.1, Sausage 2.4, Mushrooms 3.3, Extra Cheese 4.7, Onions 5.8, Bacon 6.4, Black Olives 7.4, Green Peppers 8.5, Pineapple 10.3, Ham 11.2, Chicken 11.4, Tomatoes 12.6, Spinach 12.7, Garlic 13.7, Salami 14.9, Artichokes/Jalapeños/Meatballs 15.1 (tie broken by source count 4/3/2), Basil 15.4, Broccoli 15.6, Anchovies 16.6, Eggplant 17.0, Prosciutto 18.0, Oregano 18.1. MOVES: Extra Cheese 6->4 (3rd single favorite and #1 'love it' in YouGov 2023, #4 in YouGov 2021 and Harris). Bacon 4->6 (only BLACK+DECKER puts it above 4; 7th in both YouGov 2023 measures). Pineapple 10->9 and Ham 9->10 (pineapple beats ham on single favorite, Grubhub and Foodler). Chicken 12->11, Tomatoes 13->12, Spinach 11->13 (spinach is 1% favorite and 15th on 'love it'). Garlic 17->14 (#3 Caviar orders, 8th on YouGov 'love it'). Artichokes 23->16 (in 4 lists: YouGov 2019/2021/2023 x2). Jalapeños 15->17. Meatballs 14->18 (only in the two YouGov 2023 measures). Basil 18->19. Anchovies 24->21. Prosciutto 21->23 (only YouGov 2019, 2%). INS: Salami (15; in 4 YouGov lists), Broccoli (20; 4 YouGov lists), Eggplant (22; 3 YouGov lists), Oregano (24; #8 in Caviar orders). OUTS: Hot Honey, Banana Peppers, Ricotta, Arugula. No poll or order list I could read ranks them as toppings (hot honey shows up only as an 8% dip-or-drizzle sauce in YouGov 2023, and in Datassential menu-growth figures I did not open). GUT CHECK: 11 of my 12 gut answers land in the top 11. Jalapeños is the exception at 17. It stays there because sources put it lower: 16th of 22 on YouGov 2023 favorite, 17th of 22 on 'love it', 14th of 20 as 'hot peppers' in YouGov 2019, and it is the 2nd most-named least favorite topping (8%). Existing labels and aliases are kept for every item that stays. New aliases are added, and none of them collide across items.",
+ "confidence": "medium-high for the top 13. Every top-10 item has 6-9 people sources, including two full YouGov tables (2023: 22 toppings; 2019: 20 toppings). Medium for 14-23: these rest on 2-4 YouGov measures plus one order source for garlic. Spots 23-24 (Prosciutto, Oregano) each rest on one source, YouGov 2019 and Caviar. Caveats: the two YouGov 2023 measures come from the same respondents. Order-data sources (Grubhub, Caviar, Foodler) are second-hand reproductions, and Foodler and Harris are old. The Ranker list returned 401 and is not cited. No Slice, DoorDash or Talker Research topping ranking could be found.",
+ "no_data_positions": []
 }

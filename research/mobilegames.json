@@ -1,0 +1,158 @@
+{
+ "topic": {
+  "name": "Mobile Games",
+  "note": "Phone and tablet games",
+  "cat": "play",
+  "from": 73
+ },
+ "sources": [
+  {
+   "name": "YouGov Ratings, US video games sorted by fame (Q4 2026), plus per-game YouGov topic pages: Candy Crush Saga 91% fame, Angry Birds 90, Pokémon GO 83, Roblox 76, Monopoly Go 76, Super Mario Run 74, Call of Duty: Mobile 74, Clash of Clans 66, Plants vs. Zombies 65, Among Us 58, Clash Royale 58, Cut the Rope 49, Hay Day 46 (excluded multi-platform: Minecraft 90, Fortnite 84; variant Candy Crush Soda 85). Words With Friends, Fruit Ninja, Temple Run, Subway Surfers, Flappy Bird and Wordle are not tracked.",
+   "url": "https://yougov.com/en-us/ratings/video-games?sortBy=fame",
+   "method": "Quarterly nationally representative US adult panel; fame = % who have heard of it",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "Morning Consult National Tracking Poll #2201054 (n=2,210 US adults): heard anything about Candy Crush 79%, Words With Friends 57%, HQ Trivia 26%, Wordle 21%, 2048 20%; play Candy Crush 52%, Words With Friends 37%, Wordle 14%",
+   "url": "https://assets.morningconsult.com/wp-uploads/2022/01/18121925/2201054_crosstabs_MC_ENTERTAINMENT_WORDLE_SURVEY_Adults_v1.pdf",
+   "method": "US adult general-population poll, Jan 12-14 2022 (crosstabs; summary at intel.morningconsult.com wordle-millennials)",
+   "year": 2022,
+   "kind": "people"
+  },
+  {
+   "name": "Apple all-time top iPhone apps (US App Store, 50B-download countdown). Games by best rank: Angry Birds (paid #1), Fruit Ninja (paid #2), Doodle Jump (#3), Cut the Rope (#4), Words With Friends (free #6, paid #8), Temple Run (free #9), Tiny Wings (#9), Plants vs Zombies (#12), Draw Something (free #14)",
+   "url": "https://www.macstories.net/news/apple-reveals-new-all-time-top-apps-following-countdown-to-50-billion-downloads/",
+   "method": "Apple's official all-time download/sales charts, May 2013",
+   "year": 2013,
+   "kind": "people"
+  },
+  {
+   "name": "App Annie decade report, most-downloaded games 2010-2019 (worldwide iOS+Google Play): 1 Subway Surfers, 2 Candy Crush Saga, 3 Temple Run 2, 4 My Talking Tom, 5 Clash of Clans, 6 Pou, 7 Hill Climb Racing, 8 Minion Rush, 9 Fruit Ninja, 10 8 Ball Pool",
+   "url": "https://9to5mac.com/2019/12/16/apps-and-games-of-the-decade/",
+   "method": "Download estimates (App Annie / data.ai)",
+   "year": 2019,
+   "kind": "people"
+  },
+  {
+   "name": "AppMagic all-time mobile game downloads (worldwide): Subway Surfers 2.22B, Free Fire 1.97B, Roblox 1.48B, Candy Crush Saga 1.44B, 8 Ball Pool 1.29B, Temple Run 2 920M, Hill Climb Racing 912M, Among Us 887M, Clash of Clans 804M, Temple Run 775M, Block Blast 746M, Clash Royale 710M, Pokémon GO 704M, Geometry Dash Lite 609M, Plants vs. Zombies 591M, Fruit Ninja 490M, Angry Birds 2 456M, Call of Duty: Mobile 443M, Minecraft 432M, Coin Master 430M, Royal Match 407M, Super Mario Run 377M, Hay Day 362M",
+   "url": "https://www.blog.udonis.co/mobile-marketing/mobile-games/most-downloaded-mobile-games",
+   "method": "Download estimates (AppMagic), compiled by Udonis, July 2026",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "English Wikipedia article pageviews 2016-2025 (Wikimedia API): Wordle 25.1M, Pokémon Go 14.8M, Among Us 10.9M, Geometry Dash 5.3M, Flappy Bird 4.9M, Clash of Clans 4.3M, Candy Crush Saga 3.7M, Subway Surfers 3.5M, Plants vs. Zombies 3.1M, CoD Mobile 2.3M, Temple Run 1.9M, Angry Birds 1.7M, Coin Master 0.84M, Words with Friends 0.65M, Hay Day 0.59M, Fruit Ninja 0.54M, Cut the Rope 0.48M, Doodle Jump 0.42M, Trivia Crack 0.36M, Monopoly Go 0.29M, Draw Something 0.28M, Hill Climb Racing 0.19M, Royal Match 0.19M",
+   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Pok%C3%A9mon_Go/monthly/20160101/20251231",
+   "method": "Public search/attention proxy (window starts 2016, so it undercounts 2009-2013 hits)",
+   "year": 2025,
+   "kind": "people"
+  },
+  {
+   "name": "Google Year in Search: Wordle #1 trending search globally in 2022",
+   "url": "https://blog.google/products/search/year-in-search-2022-see-the-top-trending-searches-of-the-year/",
+   "method": "Google search trend data",
+   "year": 2022,
+   "kind": "people"
+  },
+  {
+   "name": "Google Year in Search 2016: Pokémon Go #1 global trending search",
+   "url": "https://www.cnbc.com/2016/12/14/pokemon-go-donald-trump-and-iphone-7-lead-googles-top-global-searches-in-2016.html",
+   "method": "Google search trend data",
+   "year": 2016,
+   "kind": "people"
+  },
+  {
+   "name": "Google Year in Search 2014: Flappy Bird #6 global trending search",
+   "url": "https://thenextweb.com/news/flappy-bird-alibaba-iphone-6-tech-stars-googles-top-searches-2014",
+   "method": "Google search trend data",
+   "year": 2014,
+   "kind": "people"
+  },
+  {
+   "name": "Pubity 'best nostalgic mobile game' 16-game bracket: Subway Surfers beat Temple Run 56-44 in the final; semifinalists Flappy Bird, Jetpack Joyride; QF losers incl. Angry Birds, Fruit Ninja; early exits Candy Crush, Clash of Clans, Geometry Dash, Doodle Jump, Hill Climb Racing",
+   "url": "https://pubity.com/subway-surfers-named-best-nostalgic-mobile-game-in-poll/",
+   "method": "Audience vote (social media, skews young)",
+   "year": 2024,
+   "kind": "people"
+  },
+  {
+   "name": "AYTM mobile games survey: Candy Crush most popular favorite; also named Angry Birds, Words With Friends, Solitaire, Bejeweled, Tetris, Trivia Crack (no ranks)",
+   "url": "https://aytm.com/post/mobile-games-survey",
+   "method": "Online consumer survey, March 2016",
+   "year": 2016,
+   "kind": "people"
+  },
+  {
+   "name": "Solitaired survey of 1,003 Americans: top gaming apps named were Candy Crush, Pokémon Go, Wordle, Wordscapes, Call of Duty (no ranks)",
+   "url": "https://solitaired.com/top-smartphone-apps-2022",
+   "method": "Online US survey, Dec 2022",
+   "year": 2022,
+   "kind": "people"
+  },
+  {
+   "name": "Wikipedia list of most-played mobile games by player count: Pokémon Go 1B players, Super Mario Run 300M, Angry Birds 2 230M, Subway Surfers 100M MAU, Clash Royale 50M daily, Flappy Bird 50M",
+   "url": "https://en.wikipedia.org/wiki/List_of_most-played_mobile_games_by_player_count",
+   "method": "Compiled player counts (mixed metrics)",
+   "year": 2025,
+   "kind": "people"
+  },
+  {
+   "name": "Microsoft/Nokia: Snake installed on over 400 million mobile phones",
+   "url": "https://blogs.windows.com/devices/2012/02/02/snake-charmed-10-fascinating-facts-about-the-worlds-most-popular-game/",
+   "method": "Install base / player reach",
+   "year": 2012,
+   "kind": "people"
+  },
+  {
+   "name": "Wikipedia list of mobile games listed among the best (Angry Birds, Candy Crush, Clash of Clans, Clash Royale, Cut the Rope, Flappy Bird, Fruit Ninja, Pokémon Go, Snake, Subway Surfers, Temple Run, Words with Friends, Among Us, PvZ, CoD Mobile, Jetpack Joyride, Draw Something...)",
+   "url": "https://en.wikipedia.org/wiki/List_of_mobile_games_listed_among_the_best",
+   "method": "Critic list aggregation, used only to break ties",
+   "year": 2025,
+   "kind": "critic"
+  }
+ ],
+ "gut_check": [
+  "Candy Crush Saga",
+  "Angry Birds",
+  "Pokémon GO",
+  "Words With Friends",
+  "Fruit Ninja",
+  "Temple Run",
+  "Clash of Clans",
+  "Subway Surfers",
+  "Flappy Bird",
+  "Wordle",
+  "Among Us",
+  "Snake"
+ ],
+ "list": [
+  "Candy Crush Saga|candy crush|candycrush|candy crash",
+  "Angry Birds|angry bird|angrybirds|angry birds 2",
+  "Pokémon GO|pokemon go|pokemon|pokémon|pokemongo|pokeman go",
+  "Subway Surfers|subway surfer|subway surf|subway surfers game",
+  "Temple Run|temple run 2|templerun",
+  "Clash of Clans|clash of clan|coc|clash of clans game",
+  "Fruit Ninja|fruitninja|fruit ninjas",
+  "Words With Friends|words with friend|wwf|words w friends|words with friends 2",
+  "Flappy Bird|flappybird|flappy|flappy birds",
+  "Among Us|amongus|among us game",
+  "Wordle|wordle game|nyt wordle|wordl",
+  "Snake|nokia snake|snake game|snake ii",
+  "Geometry Dash|geo dash|geometry dash lite|geometrydash",
+  "Plants vs. Zombies|plants vs zombies|plants versus zombies|pvz|plants v zombies",
+  "Call of Duty: Mobile|call of duty mobile|cod mobile|codm|call of duty",
+  "Hill Climb Racing|hill climb|hill climb racing 2",
+  "Roblox|roblux|roblox mobile",
+  "Doodle Jump|doodlejump|doodle jumps",
+  "Clash Royale|clash royal|clashroyale",
+  "Cut the Rope|cut rope|cut the rope game",
+  "Super Mario Run|mario run|super mario run game",
+  "Hay Day|hayday|hay day game",
+  "Coin Master|coinmaster|coin masters",
+  "Monopoly Go|monopoly go!|monopoly|monopolygo"
+ ],
+ "changes_vs_current": "New topic, no prior board. Raw average-position order across 13 people sources (re-ranked within the candidate set, missing = list length + 5): 1 Candy Crush 5.77, 2 Angry Birds 7.73, 3 Subway Surfers 8.00, 4 Pokémon GO 8.23, 5 Temple Run 8.82, 6 Clash of Clans 9.41, 7 Fruit Ninja 10.41, 8 Flappy Bird 10.86, 9 Among Us 10.86, 10 Wordle 11.23, 11 Geometry Dash 11.23, 12 Plants vs. Zombies 11.27, 13 CoD Mobile 11.32, 14 Hill Climb Racing 11.68, 15 Words With Friends 11.95, 16 Roblox 12.14, 17 Doodle Jump 12.68, 18 Clash Royale 12.86, 19 Cut the Rope 13.00, 20 Super Mario Run 13.05, 21 8 Ball Pool 13.09, 22 Hay Day 13.36, 23 Coin Master 13.36, 24 Monopoly Go 13.50, then Jetpack Joyride, Trivia Crack, Block Blast, Draw Something, Royal Match, Snake 14.55, HQ Trivia, Tiny Wings, 2048. Changes: (a) Pokémon GO and Subway Surfers are effectively tied (8.23 vs 8.00). Pokémon GO goes to #3 because it has more sources (6 vs 5) and the US-specific sources favor it (YouGov 83% fame, #1 Google trending search 2016, 1B players). Subway Surfers' lead comes from worldwide downloads driven by India and Brazil. (b) Gut-check move: Words With Friends goes from #15 to #8. The best general-adult US poll (Morning Consult 2022) has it at 57% awareness and 37% play, second only to Candy Crush, and Apple's US all-time chart has it at #5 among games. Its only low marks come from YouGov not tracking it and from 2016+ pageviews, which miss its 2009-2012 peak. (c) Gut-check move: Snake goes from #30 to #12. Its only data says it is huge (installed on 400M+ phones, critic-list staple), and it is low only because modern app-store and YouGov data cannot cover a pre-app-store game. No source ranks it lower, so it goes to the gut-check spot. The rest of the gut check (Candy Crush, Angry Birds, Pokémon GO, Fruit Ninja, Temple Run, Clash of Clans, Subway Surfers, Flappy Bird, Wordle, Among Us) was already in the top 11. Exclusions: Minecraft (YouGov fame 90) and Fortnite (84) are mainly console/PC games, and Fortnite was off the app stores from 2020 to 2024. Roblox (1.48B mobile downloads, #3 all-time) and Among Us (887M mobile downloads, a mobile-led 2020 boom) are kept because they have big mobile play. Candy Crush Soda Saga is left out as a spin-off that would crowd the board and clash with the 'candy crush' alias. 8 Ball Pool (raw #21) is left out because its only evidence is worldwide download counts (App Annie, AppMagic) with no US fame data. Its slot goes to Monopoly Go (YouGov 76% fame). Wordle is included: it began on the web, but it is now mostly played on phones and in the NYT Games app, Morning Consult asked about it as an 'online or mobile game', and it was Google's #1 trending search of 2022. Temple Run combines Temple Run and Temple Run 2. Angry Birds includes Angry Birds 2 data.",
+ "confidence": "Medium. The top 7 (Candy Crush, Angry Birds, Pokémon GO, Subway Surfers, Temple Run, Clash of Clans, Fruit Ninja) are solid, each backed by 5-8 people sources, and Candy Crush at #1 is consistent across every source. Positions 8-12 (Words With Friends, Flappy Bird, Among Us, Wordle, Snake) are well known but rely on mixed era-specific data. There is no single US poll that ranks mobile games by name. YouGov tracks only some titles, and download data is worldwide, which over-weights titles like Hill Climb Racing and Geometry Dash. The tail (13-24) is lower confidence, and its order is driven by downloads and pageviews. Flappy Bird's pageview total was summed by the fetch tool rather than by script.",
+ "no_data_positions": []
+}
