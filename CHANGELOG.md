@@ -2,6 +2,15 @@
 
 Notable changes to Mount Rushmore Daily.
 
+## 2026-12-07: Sports, Mobile Games, Dinosaurs, Country Singers and Celebrity Chefs; Pizza Toppings and TV Dramas re-ranked
+
+### Added
+- Five new topics: Sports (most popular to watch), Mobile Games (phone and tablet games) and Country Singers (all-time) show up in bonus rounds from game #73 (Dec 9), and Dinosaurs (including pterodactyls and sea reptiles) and Celebrity Chefs (TV and famous cooks) from game #74 (Dec 10). All five join the daily rotation when the next cycle starts.
+
+### Changed
+- From game #73, Pizza Toppings has data behind every spot, built on two full YouGov topping polls: Pepperoni, Sausage and Mushrooms stay on top, Extra Cheese rises from #6 to #4 and Bacon drops from #4 to #6. Garlic rises from #17 to #14 and Artichokes from #23 to #16, while Meatballs drops from #14 to #18. Salami, Broccoli, Eggplant and Oregano join; Hot Honey, Banana Peppers, Ricotta and Arugula leave.
+- From game #73, TV Dramas leans on shows Americans actually watch, not just IMDb voters: Game of Thrones, Breaking Bad and Stranger Things stay on top, The Walking Dead jumps from #18 to #4, Law & Order from #20 to #6 and Dexter from #17 to #8. Sherlock drops from #5 to #11, The Pitt from #6 to #17, Better Call Saul from #7 to #19 and The Wire from #8 to #23. Yellowstone (#9), NCIS, Downton Abbey, House, Criminal Minds, Law & Order: SVU, The X-Files, Lost and ER join; True Detective, Twin Peaks, The Twilight Zone, Chernobyl, Battlestar Galactica, Fargo, Bridgerton, Band of Brothers and Dark leave.
+
 ## 2026-11-30: Movie Directors, Farm Animals, Tech Companies, Islands and Broadway Musicals; Breakfast Cereals and Condiments re-ranked
 
 ### Added

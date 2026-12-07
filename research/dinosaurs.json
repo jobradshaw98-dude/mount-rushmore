@@ -1,0 +1,81 @@
+{
+ "topic": {
+  "name": "Dinosaurs",
+  "note": "Including pterodactyls and sea reptiles",
+  "cat": "life",
+  "from": 74
+ },
+ "sources": [
+  {
+   "name": "YouGov US favorite dinosaur, Nov 26-Dec 3 2024, n=1,122 US adult citizens (full dataset: T-Rex 19.1, Velociraptor 5.9, Brontosaurus 5.6, Triceratops 5.2, Pterodactyl 3.9, Stegosaurus 3.7, Brachiosaurus 2.5, Spinosaurus 1.9, Ankylosaurus 1.7, Pachycephalosaurus 0.9, Dilophosaurus 0.8, Allosaurus 0.8, Diplodocus 0.6, Plesiosaur 0.4, Iguanodon 0.4, Archaeopteryx 0.3, Parasaurolophus 0.2; no favorite 40.6)",
+   "url": "https://datawrapper.dwcdn.net/jQjDW/1/dataset.csv",
+   "method": "poll",
+   "year": 2024,
+   "kind": "people"
+  },
+  {
+   "name": "YouGov US favorite dinosaur, Apr 2-5 2026, n=1,115 US adult citizens (T-Rex 23.7, Brontosaurus 6.6, Triceratops 6.5, Pterodactyl 5.1, Velociraptor 4.8, Stegosaurus 3.7, Brachiosaurus 1.7; other 6.3; no favorite 39.1)",
+   "url": "https://datawrapper.dwcdn.net/BTexP/1/dataset.csv",
+   "method": "poll",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "YouGov GB favourite dinosaur, Oct 8-9 2024, n=1,009 dinosaur fans of 2,139 adults (T-Rex 30, Stegosaurus 12, Triceratops 11, Diplodocus 10, Velociraptor 7, Brontosaurus 4, Pterodactyl 3, Brachiosaurus 2, Ankylosaurus 2, Spinosaurus 2, Plesiosaur 1, Parasaurolophus 1, Pachycephalosaurus 1, Allosaurus 1, Dilophosaurus 1, Iguanodon 0, Archaeopteryx 0)",
+   "url": "https://ygo-assets-websites-editorial-emea.yougov.net/documents/YouGov_-_favourite_dinosaur.pdf",
+   "method": "poll",
+   "year": 2024,
+   "kind": "people"
+  },
+  {
+   "name": "Wikipedia en pageviews 2025 full year, user agent (Tyrannosaurus 1.25M, Spinosaurus 762k, Quetzalcoatlus 556k, Velociraptor 549k, Mosasaurus 487k, Triceratops 443k, Brontosaurus+Apatosaurus 435k, Stegosaurus 429k, Giganotosaurus 417k, Pterodactylus+Pteranodon 402k, Archaeopteryx 354k, Dilophosaurus 353k, Allosaurus 345k, Brachiosaurus 321k, Therizinosaurus 318k, Ankylosaurus 299k, Deinonychus 297k, Utahraptor 289k, Carnotaurus 274k, Argentinosaurus 258k, Parasaurolophus 250k, Diplodocus 237k, Pachycephalosaurus 197k, Iguanodon 173k, Plesiosaurus+Plesiosauria 147k)",
+   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Tyrannosaurus/monthly/20250101/20251231",
+   "method": "pageviews",
+   "year": 2025,
+   "kind": "people"
+  }
+ ],
+ "gut_check": [
+  "Tyrannosaurus Rex",
+  "Triceratops",
+  "Stegosaurus",
+  "Velociraptor",
+  "Brachiosaurus",
+  "Brontosaurus",
+  "Pterodactyl",
+  "Spinosaurus",
+  "Ankylosaurus",
+  "Diplodocus",
+  "Allosaurus",
+  "Parasaurolophus"
+ ],
+ "list": [
+  "Tyrannosaurus Rex|t-rex|t rex|trex|t. rex|tyrannosaurus|tyranosaurus rex|tyrannosaurus-rex",
+  "Triceratops|tricerotops|triceratop|trike|triceratopses",
+  "Velociraptor|raptor|raptors|velociraptors|velocoraptor|velociraptur",
+  "Brontosaurus|apatosaurus|brontosaur|bronto|brontosaurous|brontasaurus",
+  "Stegosaurus|stegosaur|stegasaurus|stego|stegosaurous",
+  "Pterodactyl|pteranodon|pterodactylus|pterosaur|pterodactyle|terodactyl|pterodactal",
+  "Spinosaurus|spinosaur|spino|spinosaurous",
+  "Brachiosaurus|brachiosaur|brachiasaurus|brachio|brachiosaurous",
+  "Ankylosaurus|ankylosaur|ankylo|ankylosaurous|ankylasaurus",
+  "Dilophosaurus|dilophosaur|dilo|spitter|dilophasaurus",
+  "Allosaurus|allosaur|alosaurus|allosaurous",
+  "Diplodocus|diplodicus|diplodocous|diplo",
+  "Archaeopteryx|archeopteryx|archaeopterix|archeopterix",
+  "Pachycephalosaurus|pachycephalosaur|pachy|pachycephalasaurus",
+  "Mosasaurus|mosasaur|mososaurus|mosasaurs",
+  "Quetzalcoatlus|quetzalcoatl|quetzal|quetzalcoatlas",
+  "Parasaurolophus|parasaurolophos|parasaur|parasaurlophus",
+  "Plesiosaur|plesiosaurus|plesiosaurs|plesiosaurian",
+  "Giganotosaurus|giganotosaur|giga|gigantosaurus",
+  "Iguanodon|iguanadon|iguanodont",
+  "Therizinosaurus|therizinosaur|therizino|therazinosaurus",
+  "Deinonychus|deinonychos|dinonychus",
+  "Utahraptor|utah raptor|utahraptors",
+  "Carnotaurus|carnotaur|carnotarus"
+ ],
+ "changes_vs_current": "New topic, no current board. Raw average-position order (4 people sources: YouGov US 2024 [17 named, missing=22], YouGov US 2026 [7 named, missing=12], YouGov GB 2024 [17 named, missing=22], Wikipedia 2025 pageviews [39 measured, missing=44]): 1 T-Rex 1.0, 2 Triceratops 4.0, 3 Velociraptor 4.0 (tie, both 4 sources; Triceratops kept ahead per gut check), 4 Brontosaurus 4.5, 5 Stegosaurus 5.5, 6 Pterodactyl 6.5, 7 Spinosaurus 8.0, 8 Brachiosaurus 9.0, 9 Ankylosaurus 11.5, 10 Dilophosaurus 12.5, 11 Allosaurus 12.75, 12 Diplodocus 12.75, 13 Archaeopteryx 14.0, 14 Pachycephalosaurus 14.5, 15 Quetzalcoatlus 14.75, 16 Mosasaurus 15.25, 17 Parasaurolophus 15.5, 18 Plesiosaur 16.25, 19 Giganotosaurus 16.25, 20 Iguanodon 17.0, 21 Therizinosaurus 17.75, 22 Deinonychus 18.25, 23 Utahraptor 18.5, 24 Carnotaurus 18.75; next out: Argentinosaurus 19.0, Megalosaurus 20.0, Baryonyx 20.5, Compsognathus 20.75. Gut-check moves: Mosasaurus swapped above Quetzalcoatlus (15.25 vs 14.75, both pageview-only; Mosasaurus is the Jurassic World sea monster with broad mainstream recognition while Quetzalcoatlus pageviews skew enthusiast). Parasaurolophus (gut #12) sits at #17, but all three polls rank it at or near the bottom of their named lists (US 0.2%, GB 1%) and pageviews put it #21, so it is not moved up. All other gut-check picks land in the top 12. Merges: Brontosaurus and Apatosaurus are one item (apatosaurus an alias; pageviews summed) to avoid alias collision; Pterodactyl absorbs Pteranodon/Pterosaur (pageviews of Pterodactylus+Pteranodon summed); Plesiosaur = Plesiosaurus+Plesiosauria. Exclusions: Dimetrodon (synapsid, not in any poll), Megalodon (shark), Ichthyosaur (low), Indominus rex (fictional). Pterosaurs (Pterodactyl, Quetzalcoatlus) and marine reptiles (Mosasaurus, Plesiosaur) included since they appear in polls and pageviews.",
+ "confidence": "High for top 8 (three national YouGov polls plus pageviews agree closely: T-Rex runaway #1, then Triceratops/Velociraptor/Brontosaurus/Stegosaurus/Pterodactyl, Spinosaurus, Brachiosaurus). Medium for 9-14 (small poll shares under 2%, ordering within noise). Lower for 15-24, which lean mainly on Wikipedia pageviews (enthusiast/Jurassic World-skewed) and the bottom of the poll option lists. No open-ended US recall data with per-dinosaur shares was found (YouGov 2026 ran a naming test but did not publish per-name results).",
+ "no_data_positions": []
+}

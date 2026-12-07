@@ -1,0 +1,130 @@
+{
+ "topic": {
+  "name": "Sports",
+  "note": "Most popular to watch",
+  "cat": "sports",
+  "from": 73
+ },
+ "sources": [
+  {
+   "name": "Gallup favorite sport to watch, Aug 3-24 2026: Football 31, Basketball 11, Baseball 10, Soccer 9; Hockey/Volleyball/Auto racing/MMA tier 2-4% (treated as tied 5-8)",
+   "url": "https://news.gallup.com/poll/714281/football-top-sport-soccer-inching.aspx",
+   "method": "US adult phone/web poll, single favorite",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "Gallup favorite sport to watch, Dec 2023: Football 41, Baseball 10, Basketball 9, Soccer 5, Ice hockey 4, Auto racing 3, Figure skating 2",
+   "url": "https://news.gallup.com/poll/610046/football-retains-dominant-position-favorite-sport.aspx",
+   "method": "US adult poll, single favorite",
+   "year": 2024,
+   "kind": "people"
+  },
+  {
+   "name": "Ipsos Sports Poll topline Feb 14-16 2025, fan of (all adults): NFL 45 (+College FB 32), MLB 34, Men's basketball 29, Hockey 19, Motor racing 15, Boxing 14, Golf 14, Tennis 13, US/Intl soccer 12, MMA 10, Pickleball 7",
+   "url": "https://www.ipsos.com/sites/default/files/ct/news/documents/2025-03/Sports%20Poll%20Topline%203.10.2025.pdf",
+   "method": "KnowledgePanel US adults n=1026, select fan of each sport",
+   "year": 2025,
+   "kind": "people"
+  },
+  {
+   "name": "YouGov Sports Organizations poll Aug 5-7 2025, sports you follow: Football 48, Baseball 29, Basketball 29, Soccer 12, Ice hockey 12, Golf 11, Auto racing 10, Tennis 9, MMA 8, Wrestling 8",
+   "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/Sports_Organizations_poll_results.pdf",
+   "method": "YouGov US adult citizens n=1055, select all that apply",
+   "year": 2025,
+   "kind": "people"
+  },
+  {
+   "name": "Economist poll via Sports Illustrated, favorite sport among US sports fans: Football 36, Basketball 17, Soccer 10, Baseball 9, Hockey 4, Boxing/MMA 3, Golf 2",
+   "url": "https://www.si.com/soccer/soccer-passes-baseball-race-america-favorite-sport",
+   "method": "Economist/YouGov-style poll of US sports fans, single favorite (secondary report)",
+   "year": 2025,
+   "kind": "people"
+  },
+  {
+   "name": "Morning Consult 2026 Sports Marketing Guide, most-watched sport (all adults, aggregated by sport): Football 42 (NFL 36+NCAA 6), Basketball 19 (NBA 13+NCAAM 3+WNBA 2+NCAAW 1), Baseball 13, Auto racing 8 (NASCAR 6+F1 2), MMA 6, Hockey 4, Soccer 3, Tennis 3, Golf 1",
+   "url": "https://s3.amazonaws.com/media.mediapost.com/uploads/MORNING_CONSULT_Sports_Marketing_Guide_2026.pdf",
+   "method": "Morning Consult Intelligence daily US adult tracking Apr 2025-Apr 2026, single most-watched",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "CEOWORLD/COSMOS Analytica favorite spectator sport 2025: Football 36, Baseball 12, Basketball 11, Soccer 4, Ice hockey 3, Auto racing 3, Figure skating 2, then 1% each in listed order: Tennis, Golf, MMA, Volleyball, Gymnastics, Boxing, Wrestling, Track and field, Fishing, Swimming, Motocross, Rodeo, Bowling",
+   "url": "https://ceoworld.biz/2025/05/13/most-popular-sports-in-the-united-states-2025/",
+   "method": "Large online survey of US adults (reported n=240,000), single favorite",
+   "year": 2025,
+   "kind": "people"
+  },
+  {
+   "name": "YouGov head-to-head favorite sport Jul 7-9 2026: Football beats Basketball 65, Baseball 69, Soccer 71, Hockey 76; Basketball 52-48 over Baseball; Soccer 54-46 over Hockey",
+   "url": "https://yougov.com/en-us/articles/55199-soccer-football-baseball-basketball-hockey-americans-choose-favorite-sports",
+   "method": "YouGov US adult citizens n=1099, pairwise choice of 5 sports",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "YouGov Ratings sport events popularity Q3 2026, mapped to sport (Olympics/Paralympics excluded): Super Bowl 66, MLB 56, NBA Finals 55, FIFA World Cup 55, Kentucky Derby 52, NHL 48, US Open/Wimbledon 46, X Games 43, Indy 500 43, UFC 41, The Masters 41, Tour de France 40",
+   "url": "https://yougov.com/en-us/ratings/sport-events",
+   "method": "YouGov Ratings rolling US public popularity (% positive opinion)",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "YouGov Paris 2024 Olympic sports interest (US): Swimming 23, Artistic gymnastics 20, Basketball 14 (used only to sanity-check tail order of Olympic sports, not averaged)",
+   "url": "https://yougov.com/en-us/articles/49915-olympic-games-paris-2024-top-sports-in-north-and-south-america",
+   "method": "YouGov US Olympic interest survey",
+   "year": 2024,
+   "kind": "critic"
+  },
+  {
+   "name": "Navigator Research Jul 11-14 2024 favorite Olympic sport to watch: Gymnastics, Swimming, Track and field, Basketball (order only; tiebreak only, not averaged)",
+   "url": "https://navigatorresearch.org/two-in-three-americans-say-they-will-watch-the-olympics/",
+   "method": "US registered voter poll, Olympic-only frame",
+   "year": 2024,
+   "kind": "critic"
+  }
+ ],
+ "gut_check": [
+  "Football",
+  "Basketball",
+  "Baseball",
+  "Soccer",
+  "Hockey",
+  "Golf",
+  "Tennis",
+  "Boxing",
+  "MMA",
+  "Auto Racing",
+  "Wrestling",
+  "Volleyball"
+ ],
+ "list": [
+  "Football|American football|NFL|College football|Pro football|Gridiron|Footbal",
+  "Basketball|NBA|Hoops|WNBA|March Madness|Basketbal",
+  "Baseball|MLB|America's pastime|Base ball|Baseabll",
+  "Soccer|Futbol|Fútbol|MLS|Association football|Socer",
+  "Hockey|Ice hockey|NHL|Hocky",
+  "Auto Racing|NASCAR|Formula 1|F1|IndyCar|Indy 500|Car racing|Racing|Motorsports|Motor racing",
+  "MMA|UFC|Mixed martial arts|Cage fighting",
+  "Golf|PGA|PGA Tour|LPGA",
+  "Tennis|ATP|WTA|Tenis",
+  "Boxing|Prizefighting|Boxe",
+  "Figure Skating|Ice skating|Skating|Figure skate",
+  "Volleyball|Beach volleyball|Volley ball|Voleyball",
+  "Wrestling|WWE|Pro wrestling|Professional wrestling|Amateur wrestling",
+  "Gymnastics|Gymnastic|Gymnastix",
+  "Horse Racing|Kentucky Derby|Thoroughbred racing|Horseracing",
+  "Track and Field|Track|Athletics|Track & field",
+  "Fishing|Bass fishing|Sport fishing|Angling",
+  "Extreme Sports|X Games|Action sports|Skateboarding|Snowboarding",
+  "Swimming|Swim|Swimmimg",
+  "Motocross|Supercross|Dirt bike racing|MX",
+  "Rodeo|Bull riding|PBR",
+  "Bowling|PBA|Ten-pin bowling",
+  "Cycling|Tour de France|Bike racing|Bicycling",
+  "Pickleball|Pickle ball"
+ ],
+ "changes_vs_current": "New topic, no current board. Raw average order across 9 people sources (missing = list length + 5): Football 1.00, Basketball 2.56, Baseball 2.61, Soccer 4.83, Hockey 5.22, Auto racing 7.22, MMA 8.83, Golf 9.22, Tennis 9.50, Boxing 11.83, Figure skating 12.33, Volleyball 12.61, Wrestling 13.06, Gymnastics 13.44, Horse racing 13.56, Track and field 13.78, Fishing 13.89, Extreme sports 13.94, Swimming 14.00, Motocross 14.11, Rodeo 14.22, Bowling 14.33, Cycling 14.33, Pickleball 14.33 (last three tied at one source each; kept in raw sort order). Final list = raw order, no moves. Gut check: all 12 gut answers land in the top 13. Wrestling (gut #11) sits at #13, but CEOWORLD/COSMOS puts it below Figure skating, Volleyball, Gymnastics and Boxing, and Gallup 2023 lists Figure skating while omitting Wrestling, so it stays at #13. Golf (gut #6) is #8 because Morning Consult and Gallup put Auto racing and MMA above it; still within 12. Mappings: College football folded into Football; NBA/WNBA/NCAA basketball into Basketball; NASCAR/F1/IndyCar into Auto Racing; MLS/EPL/World Cup into Soccer; Kentucky Derby to Horse Racing, X Games to Extreme Sports, Indy 500 to Auto Racing, Tour de France to Cycling, The Masters to Golf. Economist's combined Boxing/MMA bucket credited to both. Exclusions: Olympics/Paralympics (multi-sport events), Pool/Billiards/Bowling-as-activity and other participation-only rankings (YouGov physical activities, Ipsos participation) since the topic is watching/following; Softball, Lacrosse, Cricket, Rugby, Esports, Cheerleading, Darts left out for lack of any opened US people source placing them. Olympic-only polls (YouGov Paris 2024, Navigator) used only as tiebreak context, not averaged, because their frame would push Swimming/Gymnastics above Basketball.",
+ "confidence": "High for #1-#9 (Football runaway #1 in every source; Basketball and Baseball nearly tied for #2-3, Basketball edges ahead on recent Gallup 2026, YouGov 2026 head-to-head, Morning Consult and Economist; Soccer clearly #4 after the 2026 World Cup bump; Hockey #5). Medium for #6-#13 (Auto racing, MMA, Golf, Tennis, Boxing, Figure skating, Volleyball, Wrestling all cluster at 1-4% favorite / 8-15% follow and swap places by source). Low for #14-#24, which mostly rest on one large source each (CEOWORLD/COSMOS 1% tier, YouGov Ratings events, Ipsos for Pickleball), so the tail order is soft.",
+ "no_data_positions": []
+}

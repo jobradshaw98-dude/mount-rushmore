@@ -1,0 +1,95 @@
+{
+ "topic": {
+  "name": "Country Singers",
+  "note": "All-time",
+  "cat": "music",
+  "from": 73
+ },
+ "sources": [
+  {
+   "name": "YouGov Ratings US, most popular country music artists, Q3 2026, top 20 by popularity (Dolly 80%, Cash 73, Willie 63, Reba 62, K.Rogers 61, Carrie 59, J.Denver 57, Shania 57, Patsy 55, Faith Hill 55, Hank 52, Loretta 52, Garth 52, McGraw 52, Kristofferson 51, Strait 50, Blake 49); extended with YouGov artist topic pages (Urban 49, Paisley 49, Toby 48, Waylon 48, Glen Campbell 48, R.Travis 47, A.Jackson 46, Haggard 46, Stapleton 45, Lambert 45, Billy Ray 44, Chesney 44, Luke Bryan 43, Combs 41, G.Jones 41, Aldean 39, Wallen 34, Zach Bryan 32)",
+   "url": "https://yougov.com/en-us/ratings/country-music-artists",
+   "method": "Quarterly US panel ratings, % positive opinion; topic pages at yougov.com/en-us/topics/music_artist/<Name>",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "YouGov Ratings US, most famous country music artists, Q3 2026 (Dolly 96% fame, Carrie 93, Cash 92, Billy Ray 91, Reba 86, Shania 86, Garth 85, Willie 85, Urban 85, K.Rogers 85, McGraw 83, Blake 82, Toby 82, Faith 81, Denver 81, Paisley 79, Chesney 78; topic pages: Lambert 77, Strait 76, L.Bryan 74, A.Jackson 73, Combs 71, Stapleton 70, Aldean 69, Wallen 64, Z.Bryan 58)",
+   "url": "https://yougov.com/en-us/ratings/country-music-artists/?sortBy=fame",
+   "method": "Quarterly US panel, % who have heard of the artist",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "RIAA certified album units via Wikipedia best-selling US artists list (solo country: Garth 200M, Strait 69.5M, Shania 48M, K.Rogers 47.5M, A.Jackson 44.5M, Reba 41M, McGraw 40M, Chesney 35M, Willie 31.5M, Faith Hill 25.5M, Toby 25M; Taylor Swift 110M treated as pop)",
+   "url": "https://en.wikipedia.org/wiki/List_of_best-selling_music_artists_in_the_United_States",
+   "method": "RIAA certified album units",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "Spotify all-time total streams, kworb (country solo order: Wallen 33.4B, Z.Bryan 21.3B, Combs 20.2B, Stapleton 12.5B, L.Bryan 9.6B, Aldean 7.8B, Cash 7.7B, T.Rhett 7.6B, Jelly Roll, Musgraves, Blake 5.7B, E.Church, McGraw 5.6B, Strait 5.5B, Dolly 5.4B ... Shania 5.0B, Carrie 4.9B, Willie 4.2B; Garth absent - not on Spotify; Reba below cutoff)",
+   "url": "https://kworb.net/spotify/artists.html",
+   "method": "Cumulative Spotify streams per artist",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "Harris Poll favorite music artist 2014 (2,306 US adults): George Strait #5 overall, top country; Garth Brooks #7 tied, only other country act in top 10",
+   "url": "https://theboot.com/americas-favorite-country-musicianss/",
+   "method": "Online poll of US adults, favorite artist (partial results reported)",
+   "year": 2014,
+   "kind": "people"
+  },
+  {
+   "name": "Harris Poll favorite music artist 2010: Tim McGraw #5, George Strait #7, Rascal Flatts #8, Alan Jackson #9",
+   "url": "https://theboot.com/harris-poll-music-results-2010/",
+   "method": "Online poll of US adults, favorite artist (top 10 reported); used as support only",
+   "year": 2010,
+   "kind": "people"
+  }
+ ],
+ "gut_check": [
+  "Dolly Parton",
+  "Johnny Cash",
+  "Garth Brooks",
+  "Willie Nelson",
+  "Carrie Underwood",
+  "Reba McEntire",
+  "Luke Bryan",
+  "Blake Shelton",
+  "Shania Twain",
+  "George Strait",
+  "Morgan Wallen",
+  "Tim McGraw"
+ ],
+ "list": [
+  "Dolly Parton|dolly|parton|dolly partin",
+  "Johnny Cash|cash|johnny|man in black",
+  "Garth Brooks|garth|brooks",
+  "Willie Nelson|willie|nelson",
+  "Shania Twain|shania|twain|shania twaine",
+  "Reba McEntire|reba|mcentire|reba mcintyre|reba mcentyre|reba mcintire",
+  "Carrie Underwood|carrie|underwood",
+  "Tim McGraw|mcgraw|tim magraw",
+  "George Strait|strait|george straight|king george",
+  "Kenny Rogers|rogers|kenny rodgers",
+  "Blake Shelton|blake|shelton",
+  "Keith Urban|urban",
+  "Faith Hill|faith|hill",
+  "John Denver|denver",
+  "Toby Keith|toby|tobey keith",
+  "Kenny Chesney|chesney|kenny chesny",
+  "Luke Bryan|bryan|luke bryant",
+  "Morgan Wallen|wallen|morgan wallin|morgan walen",
+  "Alan Jackson|jackson|allan jackson",
+  "Chris Stapleton|stapleton",
+  "Luke Combs|combs|luke coombs",
+  "Billy Ray Cyrus|billy ray|cyrus|billy ray cirus",
+  "Brad Paisley|paisley|brad paisly",
+  "Patsy Cline|patsy|cline|patsy kline"
+ ],
+ "changes_vs_current": "New topic (no current board). Scope: solo artists only; duos/groups (Rascal Flatts, Florida Georgia Line, The Chicks, Alabama, Brooks & Dunn, The Judds/Naomi Judd) excluded. Kid Rock, Huey Lewis, Linda Ronstadt dropped despite YouGov tagging them country (read as rock/pop by most people). Taylor Swift excluded: she is absent from YouGov's country artist rankings and is a pop act in RIAA/streaming terms now. Raw average order over 4 people sources (YouGov popularity, YouGov fame, RIAA album units, Spotify streams; missing = length+5): 1 Cash 7.0, 2 Dolly 8.25, 3 Shania 8.75, 4 McGraw 10.5, 5 Willie 10.75, 6 Carrie 11.25, 7 K.Rogers 11.5, 8 Strait 13.0, 9 Blake 14.0, 10 Reba 14.25, 11 Garth 15.25, 12 Urban 16.25, 13 Denver 17.25, 14 Faith Hill 17.5, 15 Toby 18.0, 16 Chesney 18.25, 17 A.Jackson 18.75, 18 L.Bryan 18.75, 19 Stapleton 19.5, 20 Combs 19.75, 21 Billy Ray 20.75, 22 Paisley 21.0, 23 Wallen 21.75, 24 Patsy 21.75 (next: Aldean, Hank Williams, Lambert, Zach Bryan, Loretta Lynn). Moves: Dolly to #1 over Cash (she leads both YouGov popularity and fame; Cash's edge comes only from Spotify, where Dolly's catalog streams less; gut check #1). Garth 11 to 3 (his low score is an artifact: he is not on Spotify, so he gets the missing-value penalty; RIAA #1 with 200M, YouGov fame 85%, Harris 2014 #2 country act, gut check #3). Reba 10 to 6 (also scored as missing on Spotify; YouGov popularity #4, fame #5, gut check). Morgan Wallen 23 to 18 (gut check; Spotify #1 among country acts; kept below 12 because YouGov fame 64% and popularity 34% put him lower among all adults). Luke Bryan stays at 17 (in gut check, but YouGov fame 74% and popularity 43% put him below #12). All other items keep their raw average order; McGraw, Willie, Shania, Carrie and Kenny Rogers each shift 1 to 4 places only because of the moves above.",
+ "confidence": "Medium. The top 10 is solid (Dolly, Cash, Garth, Willie, Shania, Reba, Carrie, McGraw, Strait, Kenny Rogers each backed by both YouGov measures plus RIAA and/or Spotify). The tail (Denver, Billy Ray Cyrus, Paisley, Patsy Cline versus Hank Williams, Loretta Lynn, Jason Aldean, Miranda Lambert) is close and could swap. No US poll asking for a favorite country singer by name exists; the Harris polls are old and only partly reported. Wikipedia pageviews could not be used because the Wikimedia API rate-limited this client.",
+ "no_data_positions": []
+}
