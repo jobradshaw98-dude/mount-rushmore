@@ -1,0 +1,123 @@
+{
+ "topic": {
+  "name": "Talk Show Hosts",
+  "note": "all-time, day and night",
+  "cat": "people",
+  "from": 81
+ },
+ "sources": [
+  {
+   "name": "YouGov Ratings individual pages, US, 2026 (fame % / popularity %): Oprah 97/49, Ellen 96/38, Dr. Phil 96/35, Whoopi 96/52, Fallon 95/56, Steve Harvey 95/68, Kimmel 94/54, Springer 93/47, Kelly Clarkson 91/60, Drew Barrymore 91/66, Leno 90/55, Larry King 90/48, Letterman 89/56, Conan 89/55, Barbara Walters 88/55, Joan Rivers 87/52, Rosie 86/44, Seth Meyers 86/50, Bill Maher 86/40, Carson 85/64, Tyra 85/43, Rachael Ray 85/51, Jon Stewart 84/54, Colbert 83/53, Kelly Ripa 83/46, Maury 81/39, Regis 81/49, Arsenio 80/49, KLG 79/41, Corden 78/42, Donahue 78/46, Montel 78/42 ... (46 candidates). Ranked by FAME.",
+   "url": "https://yougov.com/en-us/topics/public_figure/Oprah_Winfrey",
+   "method": "YouGov Ratings fame (% heard of) from each host's public page; also cross-checked against the all-time and contemporary TV personalities fame lists (top-20 pages)",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "YouGov Ratings popularity (% positive), same pages: Harvey 68, Barrymore 66, Carson 64, Clarkson 60, Fallon 56, Letterman 56, Leno 55, Conan 55, Walters 55, Kimmel 54, Stewart 54, Colbert 53, Joan Rivers 52, Whoopi 52, Rachael Ray 51, Meyers 50 ... Oprah 49, Ellen 38, Dr. Phil 35. Ranked by POPULARITY.",
+   "url": "https://yougov.com/en-us/ratings/all-time-tv-personalities",
+   "method": "YouGov Ratings popularity from host pages; all-time TV personalities popularity top 20 shows Harvey #1, Carson #3, Fallon #11, Letterman #12, Conan #14, Leno #15, Kimmel #17",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "Wikipedia pageviews Dec 2025-Nov 2026 (en, user): Barrymore 2.57M, Colbert 1.83M, Conan 1.74M, Clarkson 1.64M, Ellen 1.61M, Whoopi 1.54M, Oprah 1.45M, Fallon 1.36M, Kimmel 1.36M, Harvey 1.35M, Stewart 1.32M, Rosie 1.32M, Chelsea Handler 1.27M, Noah 1.26M, Tyra 1.25M, Carson 1.15M, Maher 1.14M, Letterman 0.97M, Dr. Oz 0.96M, Andy Cohen 0.85M, Joan Rivers 0.79M, Corden 0.79M, Leno 0.76M, Springer 0.74M, Oliver 0.70M, Meyers 0.70M, Ferguson 0.68M, Strahan 0.66M, Walters 0.65M, Ripa 0.64M, KLG 0.64M, Regis 0.63M, Phil McGraw 0.61M, Larry King 0.59M, Maury 0.52M, Wendy 0.51M, Arsenio 0.50M ... (49 candidates)",
+   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Oprah_Winfrey/monthly/2025120100/2026113000",
+   "method": "Wikimedia REST API monthly per-article sums for 49 candidate hosts",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "Quinnipiac national poll, favorite late-night host of all time (open-ended, 2,105 adults): Carson 25%, Letterman 13, Leno 7, Fallon 6, Kimmel 3, Conan 3, Stewart 2, Colbert 1, Ferguson 1, Arsenio 1, Steve Allen/Paar <1",
+   "url": "https://poll.qu.edu/images/polling/us/us06022015_U47p29.pdf",
+   "method": "Open-ended favorite question, US adults, May 2015",
+   "year": 2015,
+   "kind": "people"
+  },
+  {
+   "name": "Gallup, favorite late-night talk show host of all time: Carson 39%, Letterman 20, Leno 16, Steve Allen 6, Jack Paar 2, Dick Cavett 1",
+   "url": "https://news.gallup.com/poll/6025/johnny-carson-still-king-latenight.aspx",
+   "method": "National poll, May 2002",
+   "year": 2002,
+   "kind": "people"
+  },
+  {
+   "name": "Yahoo/YouGov, favorite late-night hosts (pick up to 3, 1,729 adults): Colbert 25%, Fallon 25, Kimmel 22, Stewart 19, John Oliver 11, Seth Meyers 7, Bill Maher 7, Andy Cohen 3",
+   "url": "https://www.yahoo.com/news/politics/article/poll-americans-think-paramount-is-cancelling-the-late-show-with-stephen-colbert-because-of-politics--and-they-dont-approve-222212312.html",
+   "method": "Online national poll, July 24-28 2025",
+   "year": 2025,
+   "kind": "people"
+  },
+  {
+   "name": "Harris Poll favorite TV personality (Dec 2014), talk hosts in top 10: Ellen #1, Fallon #3, Steve Harvey #4, Jon Stewart #6, Colbert #7, Letterman #10",
+   "url": "https://prnewswire.com/news-releases/ellen-degeneres-is-americas-favorite-tv-personality-for-the-third-year-running-300019650.html",
+   "method": "Open-ended favorite TV personality, 2,255 US adults; non-talk-show names removed",
+   "year": 2015,
+   "kind": "people"
+  },
+  {
+   "name": "Harris Poll favorite TV personality (Dec 2015), talk hosts in top 10: Ellen #2, Fallon #3, Harvey #4, Colbert #5, Jon Stewart #8, Oprah #10",
+   "url": "https://prnewswire.com/news-releases/mark-harmon-is-americas-favorite-tv-personality-followed-by-ellen-degeneres-and-jimmy-fallon-300207695.html",
+   "method": "Open-ended favorite TV personality, 2,252 US adults; non-talk-show names removed",
+   "year": 2016,
+   "kind": "people"
+  },
+  {
+   "name": "Morning Consult talk show host favorability (2,211 adults): net fav Leno +48, Letterman +40, Fallon +39 (Barrymore and Clarkson rated above every other active host), Corden +16, Ellen +7, Wendy Williams -9",
+   "url": "https://intel.morningconsult.com/mc-content/instant-intel/favorite-talk-show-hosts-fallon-barrymore",
+   "method": "Net favorability, Nov 29-Dec 1 2022",
+   "year": 2022,
+   "kind": "people"
+  },
+  {
+   "name": "Gallup TV news/talk personality ratings (tie-break context only): Regis Philbin 65% favorable, 96% recognition; Barbara Walters 66/99; Larry King 57/98; Rosie O'Donnell 32/99",
+   "url": "https://news.gallup.com/poll/24031/Americans-Rate-Television-News-Talk-Personalities.aspx",
+   "method": "Favorability poll July 2006, used only to support Regis's placement",
+   "year": 2006,
+   "kind": "critic"
+  }
+ ],
+ "gut_check": [
+  "Oprah Winfrey",
+  "Johnny Carson",
+  "David Letterman",
+  "Jay Leno",
+  "Ellen DeGeneres",
+  "Jimmy Fallon",
+  "Jimmy Kimmel",
+  "Conan O'Brien",
+  "Stephen Colbert",
+  "Jerry Springer",
+  "Dr. Phil",
+  "Regis Philbin"
+ ],
+ "list": [
+  "Oprah Winfrey|Oprah|Opra|Oprah Winfry|Winfrey",
+  "Johnny Carson|Carson|Johnny|Jonny Carson",
+  "David Letterman|Letterman|Dave Letterman|Dave|David Leterman",
+  "Jay Leno|Leno|Jay",
+  "Jimmy Fallon|Fallon|Jimmy Falon",
+  "Ellen DeGeneres|Ellen|DeGeneres|Ellen Degenerous|Ellen Degeneris",
+  "Jimmy Kimmel|Kimmel|Jimmy Kimmell",
+  "Conan O'Brien|Conan|O'Brien|Conan Obrian",
+  "Stephen Colbert|Colbert|Steven Colbert|Stephen Colbear",
+  "Jon Stewart|Stewart|John Stewart|Jon Stuart",
+  "Jerry Springer|Springer|Jerry",
+  "Dr. Phil|Phil McGraw|McGraw|Doctor Phil|Phil",
+  "Steve Harvey|Harvey",
+  "Kelly Clarkson|Clarkson|Kelly Clarkston",
+  "Drew Barrymore|Barrymore|Drew|Drew Barrimore",
+  "Whoopi Goldberg|Whoopi|Goldberg|Whoopie Goldberg|Whoopie",
+  "Regis Philbin|Regis|Philbin|Regis and Kelly",
+  "Rosie O'Donnell|Rosie|O'Donnell|Rosie Odonell",
+  "Seth Meyers|Meyers|Seth Myers|Seth",
+  "Joan Rivers|Rivers|Joan",
+  "Barbara Walters|Walters|Barbara",
+  "Larry King|King|Larry",
+  "Bill Maher|Maher|Bill Mahr",
+  "Arsenio Hall|Arsenio|Arsenio Hal"
+ ],
+ "changes_vs_current": "New topic, no current list. Raw averages across 9 people sources (missing = list length + 5): Fallon 4.89, Letterman 8.11, Steve Harvey 8.44, Barrymore 8.67, Colbert 8.89, Kimmel 8.89, Leno 9.22, Clarkson 9.33, Stewart 9.89, Carson 9.89, Conan 9.89, Ellen 10.56, Oprah 10.67, Whoopi 10.78, Joan Rivers 14.11, Seth Meyers 14.22, Barbara Walters 14.33, Springer 14.44, Rosie 14.89, Maher 15.56, Tyra Banks 15.78, Larry King 15.89, Trevor Noah 16.56, Arsenio 16.78, Corden 16.89, Regis 16.89, Ripa 17.11, Dr. Phil 17.22. Five of the nine polls are late-night-only or general-TV-personality polls, so daytime hosts are structurally penalized as 'missing'; the gut check corrects that. Gut-check moves: Oprah 13 -> 1 (YouGov fame #1 at 97%, Harris top 10, 7th in pageviews; no source shows her as less known than any host); Johnny Carson 10 -> 2 (#1 in both all-time favorite polls, Gallup 39% and Quinnipiac 25%, #3 YouGov popularity); Letterman 2 -> 3 and Leno 7 -> 4 (#2/#3 in both all-time polls, #1/#2 Morning Consult); Ellen 12 -> 6 (YouGov fame 96%, #1/#2 Harris favorite TV personality 2014-15; low only on popularity); Jerry Springer 18 -> 11 (YouGov fame 93%, 8th of 46); Dr. Phil 28 -> 12 (YouGov fame 96%, 4th of 46; dragged by low likability and by pageviews split between the Phil McGraw article and the show article); Regis Philbin stays near his data at 17 (gut #12, but YouGov fame #26 and pageviews #32 put him lower; Gallup 2006 shows 96% recognition). Harvey (13), Barrymore (15), Clarkson (14) and Whoopi (16) moved down from raw 3/4/8/14: their scores are inflated by popularity and by game-show, acting and singing fame rather than talk-show recall. Editorial tail swap: Arsenio Hall (raw 24, named in the Quinnipiac open-ended all-time poll) in at 24 over Tyra Banks (raw 21, fame mostly from modeling and Top Model) and Trevor Noah (raw 23). Notable exclusions: Tyra Banks, Trevor Noah, James Corden, Kelly Ripa, Maury Povich, Craig Ferguson, Phil Donahue, Montel Williams, Wendy Williams, Rachael Ray, Michael Strahan, John Oliver, Andy Cohen, Chelsea Handler, Dr. Oz, Ricki Lake, Sally Jessy Raphael, Steve Allen, Jack Paar, Dick Cavett, Merv Griffin.",
+ "confidence": "medium: the top 10 are solid (late-night giants agree across 2002, 2015 and 2025 polls plus YouGov fame and pageviews; Oprah and Ellen are the most famous hosts in YouGov). No single poll covers daytime and late-night together, so the order between the daytime stars (Springer, Dr. Phil, Clarkson, Barrymore, Regis) and the 13-24 tail rests on YouGov fame and pageviews plus judgment.",
+ "no_data_positions": []
+}

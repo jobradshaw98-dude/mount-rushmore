@@ -1,82 +1,111 @@
 {
+ "from": 80,
  "sources": [
   {
-   "name": "Drinks International Cocktail Report 2025, world's best-selling classic cocktails (full 1-50 read)",
-   "url": "https://drinksint.com/news/fullstory.php/aid/12027/The_bestselling_classic_cocktails_at_the_world_s_best_bars_2025.html",
-   "method": "sales poll of 100 top bars in 30+ countries (bartender/world-bar skew, not US-only)",
-   "year": 2025
+   "name": "NielsenIQ/CGA US on-premise cocktail sales 2023, via The Manual (top 10: Margarita, Martini, Moscow Mule, Espresso Martini, Old Fashioned, Mojito, Long Island Iced Tea, Spritz, Mimosa, Bellini)",
+   "url": "https://themanual.com/food-and-drink/most-popular-cocktails",
+   "method": "POS sales data from 10,000+ US bars and restaurants, ranked top 10",
+   "year": 2024,
+   "kind": "people"
   },
   {
-   "name": "VinePair summary of Ranker's best cocktails (top 20)",
+   "name": "The Ice Maker Hub US cocktail search study via Time Out NY (avg monthly US searches: Old Fashioned 414,773; Margarita 362,707; Espresso Martini 301,119; Mojito 205,365; Moscow Mule 162,935; Manhattan 153,624; Piña Colada 152,575; Martini 132,212; White Russian 124,407; Negroni 120,083)",
+   "url": "https://www.timeout.com/newyork/news/this-is-new-yorks-most-popular-cocktail-per-a-new-study-and-no-its-not-a-dirty-martini-090925",
+   "method": "Google Keyword Planner US national search volume, Aug 2024-Jul 2025",
+   "year": 2025,
+   "kind": "people"
+  },
+  {
+   "name": "Nielsen CGA US consumer survey (15,000 adults 21+): Margarita 60%, Daiquiri 44%, Piña Colada 36%, Long Island Iced Tea 33%, Mojito 29% (brunch-goers: Mimosa 45%, Bloody Mary 36% often order)",
+   "url": "https://www.bevindustry.com/articles/89307-margarita-ranks-most-popular-cocktail-in-the-us-nielsen-cga-survey-finds",
+   "method": "online survey of US on-premise visitors, Mar-Apr 2016; top 5 used",
+   "year": 2016,
+   "kind": "people"
+  },
+  {
+   "name": "Ranker 'best cocktails' crowd vote via VinePair (22,000 votes, ~2,500 voters, 109 choices; top 20: Margarita, Mojito, Long Island Iced Tea, Bloody Mary, Manhattan, White Russian, Martini, Daiquiri, Mai Tai, Caipirinha, Sangria, Rum and Coke, Old Fashioned, Gin & Tonic, Cosmopolitan, Screwdriver, Tequila Sunrise, Whiskey Sour, Piña Colada, Irish Coffee)",
    "url": "https://vinepair.com/booze-news/best-cocktail-list/",
-   "method": "fan vote, ~2,500 voters / 22,000 votes on 109 choices (undated, likely older than 2025)",
-   "year": 2020
+   "method": "large audience vote (US-centric site), page updated Aug 2021",
+   "year": 2021,
+   "kind": "people"
   },
   {
-   "name": "The Ice Maker Hub US cocktail study (national top 10 via Patch; Time Out NYC)",
-   "url": "https://patch.com/georgia/across-ga/amp/33030646/these-are-the-3-most-popular-cocktails-in-ga-and-how-to-make-them",
-   "method": "Google Keyword Planner search volume, Aug 2024-Jul 2025, US national top 10",
-   "year": 2025
+   "name": "Toast US consumer survey (850 US consumers): best summer cocktail Margarita 42%, Piña Colada 17%, Mojito 13% (wine & beer 19% excluded)",
+   "url": "https://pos.toasttab.com/blog/data/summer-cocktail-data",
+   "method": "blind survey of US consumers, June 2025; 3 cocktails named",
+   "year": 2025,
+   "kind": "people"
   },
   {
-   "name": "Make Me a Cocktail Top 100 of 2025 (top 20 named)",
-   "url": "https://makemeacocktail.com/en/level-up/1186/the-top-100-cocktails-of-2025",
-   "method": "site/app usage: 3M+ page views, ~360K app searches, favorites (global user base)",
-   "year": 2025
+   "name": "Wikipedia pageviews Dec 2025-Nov 2026 across 46 candidates (Long Island Iced Tea 474K, Negroni 449K, Piña Colada 409K, Martini 364K, Old Fashioned 361K, Paloma 311K, Pornstar Martini 308K, Margarita 304K, Bloody Mary 294K, Spritz 284K, Moscow Mule 269K, French 75 247K, Mojito 238K, Manhattan 231K, Caipirinha 220K, Mai Tai 213K, Cosmopolitan 208K, Hot Toddy 206K, White Russian 193K, Sex on the Beach 192K, Espresso Martini 187K, Sazerac 182K, Daiquiri 181K, Sangria 170K, Mimosa 162K, Tom Collins 158K, Whiskey Sour 155K, Dark 'n' Stormy 141K, Gin and Tonic 125K, Gimlet 116K, Screwdriver 112K, Bellini 110K, Sidecar 109K, Irish Coffee 97K, Tequila Sunrise 95K, Rum and Coke 92K, Black Russian 92K, Mint Julep 86K, Boulevardier 81K, Zombie 61K, Lemon Drop 55K, Hurricane 50K, Amaretto Sour 49K, Painkiller 44K, Penicillin 37K, Appletini 30K)",
+   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Margarita/monthly/2025120100/2026113000",
+   "method": "Wikimedia REST API, en.wikipedia user views, 12 months (global English readers, not US-only)",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "CGA by NIQ Cocktail Sales Tracker 2024 (Margarita 'by far' #1 with ~4x velocity of next; Mojito #2 by value; Espresso Martini, Spritz, Negroni noteworthy) - not a full ranking, not in math",
+   "url": "https://www.bevindustry.com/articles/97163-these-cocktails-stole-the-spotlight-in-us-on-premise",
+   "method": "US on-premise sales tracker, Q2-Q3 2024",
+   "year": 2024,
+   "kind": "critic"
+  },
+  {
+   "name": "Drinks International 2025 best-selling classics at world's best bars (1 Negroni, 2 Old Fashioned, 3 Margarita, 4 Espresso Martini, 5 Daiquiri, 6 Whiskey Sour, 7 Dry Martini, 8 Aperol Spritz, 9 Paloma, 10 Manhattan, 11 Pornstar Martini, 12 Penicillin, 13 Boulevardier ... 32 Caipirinha, 38 Mai Tai, 40 Piña Colada) - tie-breaks only",
+   "url": "https://drinksint.com/news/fullstory.php/aid/12027/The_bestselling_classic_cocktails_at_the_world_s_best_bars_2025.html",
+   "method": "poll of bartenders at 100 top global bars",
+   "year": 2025,
+   "kind": "critic"
+  },
+  {
+   "name": "Tasting Table reader poll (626 votes, 5 options): Margarita 55.3%, Martini 18.5%, Cosmopolitan 10.5%, Manhattan 10.2%, Aperol Spritz ~6%",
+   "url": "https://www.tastingtable.com/933016/a-whopping-55-of-people-prefer-this-common-cocktail-over-others",
+   "method": "fixed-option reader poll, 2022 - supporting only",
+   "year": 2022,
+   "kind": "critic"
   }
  ],
- "list": [
+ "gut_check": [
   "Margarita",
+  "Martini",
   "Mojito",
+  "Piña Colada",
   "Old Fashioned",
-  "Espresso Martini",
-  "Negroni",
-  "Manhattan",
-  "Martini|dry martini|vodka martini",
-  "Daiquiri",
-  "Moscow Mule|mule",
-  "Paloma",
-  "Cosmopolitan|cosmo",
+  "Cosmopolitan",
+  "Long Island Iced Tea",
   "Bloody Mary",
-  "Whiskey Sour",
-  "Long Island Iced Tea|long island",
-  "Gimlet",
-  "Amaretto Sour|amaretto",
-  "Aperol Spritz|spritz",
-  "Pornstar Martini|porn star martini",
-  "Penicillin",
-  "Boulevardier",
-  "Piña Colada|pina colada",
+  "Daiquiri",
+  "Manhattan",
+  "Moscow Mule",
+  "Mimosa"
+ ],
+ "list": [
+  "Margarita|margaritas|marg",
+  "Mojito|mojitos",
+  "Long Island Iced Tea|long island|long island ice tea|liit",
+  "Martini|dry martini|vodka martini|gin martini|dirty martini|martinis",
+  "Old Fashioned|old fashion|old fashioneds",
+  "Piña Colada|pina colada|pina coladas",
+  "Manhattan",
+  "Bloody Mary|bloody marys|bloody mary cocktail",
+  "Moscow Mule|mule|moscow mules",
   "White Russian",
-  "Mai Tai",
-  "Caipirinha"
+  "Negroni",
+  "Daiquiri|daquiri|strawberry daiquiri|frozen daiquiri",
+  "Espresso Martini|espresso martinis",
+  "Cosmopolitan|cosmo",
+  "Mimosa|mimosas",
+  "Caipirinha",
+  "Mai Tai|maitai",
+  "Aperol Spritz|spritz|aperol",
+  "Paloma",
+  "Sangria",
+  "Gin and Tonic|gin & tonic|g&t|g and t",
+  "Whiskey Sour|whisky sour",
+  "Screwdriver",
+  "Rum and Coke|rum & coke|cuba libre|rum coke"
  ],
- "avg_rank": [
-  2.25,
-  6.5,
-  8.25,
-  8.25,
-  11,
-  11.5,
-  11.75,
-  13.25,
-  15,
-  15.25,
-  15.5,
-  15.75,
-  16,
-  17,
-  18,
-  18.25,
-  18.25,
-  19,
-  19.25,
-  19.5,
-  20,
-  20,
-  20.5,
-  20.5
- ],
- "changes_vs_current": "Margarita to #1 (4/4 sources), Mojito up to #2, Negroni drops from #4 to #5, Old Fashioned/Espresso Martini hold. Added: Amaretto Sour, Pornstar Martini, Penicillin, Boulevardier, White Russian, Caipirinha. Dropped: Gin and Tonic, French 75, Mint Julep, Tom Collins, Sazerac, Dark 'n' Stormy (French 75 just missed at 20.75; Gin and Tonic only in Ranker). Also shifted: Aperol Spritz #8 to #17, Piña Colada #10 to #21. Note: Nielsen CGA US on-premise 2024 sales (https://bevindustry.com/articles/97163-these-cocktails-stole-the-spotlight-in-us-on-premise) lists Margarita, Mojito, Espresso Martini, Negroni, Spritz as top 5 - read but excluded from the math (only 5 items); it supports the top of this list.",
- "confidence": "medium - 4 independent sources agree on the top ~8, but none is a US general-public poll of many cocktails: Drinks International is world-bar sales, Ranker snapshot is undated, Ice Maker Hub is search volume, Make Me a Cocktail is global app usage. Bartender-skewed picks (Penicillin, Boulevardier, Pornstar Martini at 18-20) come from Drinks International alone and may feel unfamiliar to casual US players; short source lists (10/20) inflate the missing-item penalty for mid-ranked items. Ranker's live page was blocked (HTTP 401)."
+ "changes_vs_current": "Raw averages (6 people sources: NIQ 2023 sales, Ice Maker Hub US searches, Nielsen CGA 2016 survey, Ranker vote, Toast 2025 survey, Wikipedia pageviews; missing = list length + 5): Margarita 2.33, Mojito 5.5, Long Island Iced Tea 6.33, Martini 6.5, Old Fashioned 7.0, Piña Colada 8.17, Manhattan 9.67, Bloody Mary 10.17, Moscow Mule 10.33, White Russian 11.17, Negroni 11.67, Daiquiri 11.83, Espresso Martini 11.83, Caipirinha 12.17, Mai Tai 12.17, Aperol Spritz 12.67, Paloma 13.17, Cosmopolitan 13.33, Pornstar Martini 13.33, Sangria 13.83, French 75 14.17, Gin and Tonic 15.17, Hot Toddy 15.17, Mimosa 15.33, Whiskey Sour 15.5, Screwdriver 15.83, Rum and Coke 16.0, Tequila Sunrise 16.67, Mint Julep 18.5, Boulevardier 18.67, Amaretto Sour 19.33, Penicillin 19.67. Caipirinha/Mai Tai tie broken by Drinks International (32 vs 38). Gut-check moves: Cosmopolitan raw #18 -> #14 (gut-check top 6; Ranker #15 and Wikipedia #17 keep it out of top 12, Tasting Table poll had it 3rd of 5); Mimosa raw #24 -> #15 (NIQ US sales #9, 45% of US brunch-goers often order it per Nielsen CGA; only global Wikipedia puts it low). All other gut-check answers already in the top 12. Judgment swaps in the tail: Pornstar Martini (raw #19), French 75 (#21) and Hot Toddy (#23) dropped - each rests on one source, global English Wikipedia, and Pornstar Martini is a UK favourite little known to US adults; replaced by Gin and Tonic, Whiskey Sour, Screwdriver and Rum and Coke, each backed by 2 people sources (US-centric Ranker vote 12-18 plus Wikipedia) and the simple highball being exactly what typical people name as cocktails (Whiskey Sour also DI #6). Moves vs current list (#old -> #new): Margarita 1->1; Mojito 2->2; Old Fashioned 3->5; Espresso Martini 4->13 (big in sales/search but absent from the consumer polls and Ranker); Negroni 5->11 (bartender favourite, high on Wikipedia, absent from US polls/Ranker/NIQ top 10); Manhattan 6->7; Martini 7->4; Daiquiri 8->12; Moscow Mule 9->9; Paloma 10->19; Cosmopolitan 11->14; Bloody Mary 12->8; Whiskey Sour 13->22; Long Island Iced Tea 14->3 (Nielsen CGA survey #4, Ranker #3, Wikipedia #1, NIQ sales #7); Aperol Spritz 17->18; Piña Colada 21->6 (Nielsen CGA survey #3, Toast #2, Wikipedia #3, Ice Maker #7); White Russian 22->10 (Ranker #6, Ice Maker #9); Mai Tai 23->17; Caipirinha 24->16. Added: Mimosa (#15), Sangria (#20), Gin and Tonic (#21), Screwdriver (#23), Rum and Coke (#24). Dropped: Gimlet (old #15, Wikipedia #30 only), Amaretto Sour (old #16, Wikipedia #43), Pornstar Martini (old #18), Penicillin (old #19, Wikipedia #45), Boulevardier (old #20, Wikipedia #39) - the last three were Drinks International bartender picks. Notable exclusions: Tequila Sunrise (Ranker #17, Wikipedia #35, avg 16.67 - first out), Mint Julep (Wikipedia #38 only, Derby-season spike), French 75, Hot Toddy, Sex on the Beach, Tom Collins, Sazerac. Decision: simple mixed drinks (Gin and Tonic, Rum and Coke, Screwdriver, Mimosa) count as cocktails since typical people name them and Ranker voters ranked them among cocktails. No YouGov or Talker Research cocktail-favorite poll was found; FORM Google Trends study skipped because each drink is normalised to its own peak (not comparable).",
+ "confidence": "medium - top 6 (Margarita, Mojito, Long Island Iced Tea, Martini, Old Fashioned, Piña Colada) are well supported across sales, search, survey and vote data; no current US representative favourite-cocktail poll (YouGov/Talker/Harris) exists, the consumer surveys are short (3-5 drinks) or old (Nielsen CGA 2016, Ranker 2021), Wikipedia is global English, and the tail (Caipirinha through Rum and Coke) rests on Ranker plus Wikipedia with judgment swaps for US familiarity.",
+ "no_data_positions": []
 }

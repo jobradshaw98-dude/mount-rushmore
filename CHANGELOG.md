@@ -2,6 +2,15 @@
 
 Notable changes to Mount Rushmore Daily.
 
+## 2026-12-14: Baseball Players, Streaming Services, Talk Show Hosts, Trees and Casino Games; Cocktails and Board Games re-ranked
+
+### Added
+- Five new topics: Baseball Players (all-time MLB), Streaming Services (TV, movies and music), Talk Show Hosts (all-time, day and night), Trees (kinds of trees) and Casino Games. They show up in bonus rounds from game #81 (Dec 17) and join the daily rotation when the next cycle starts.
+
+### Changed
+- From game #80, Cocktails follows what Americans order and search for, not what top bartenders pour: Margarita and Mojito stay on top, Long Island Iced Tea jumps from #14 to #3, Piña Colada from #21 to #6 and White Russian from #22 to #10. Espresso Martini drops from #4 to #13, Negroni from #5 to #11 and Paloma from #10 to #19. Mimosa, Sangria, Gin and Tonic, Screwdriver and Rum and Coke join; Penicillin, Boulevardier, Gimlet, Amaretto Sour and Pornstar Martini leave.
+- From game #80, Board Games puts the family classics back up front: Monopoly stays #1, Scrabble rises to #2 and Clue to #3. The Game of Life jumps from #13 to #7 and Sorry! from #15 to #9, while Battleship drops from #6 to #10, Pictionary from #8 to #16 and Rummikub from #9 to #17. Ticket to Ride joins; Parcheesi leaves. Uno and Jenga stay off as card and stacking games.
+
 ## 2026-12-07: Sports, Mobile Games, Dinosaurs, Country Singers and Celebrity Chefs; Pizza Toppings and TV Dramas re-ranked
 
 ### Added

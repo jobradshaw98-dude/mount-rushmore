@@ -1,0 +1,123 @@
+{
+ "topic": {
+  "name": "Streaming Services",
+  "note": "TV, movies and music",
+  "cat": "brands",
+  "from": 81
+ },
+ "sources": [
+  {
+   "name": "Pew Research Center, US adults who ever watch each streaming service (Apr 2025, n=9,397): Netflix 72%, Prime Video 67%, Hulu 52%, Disney+ 48%, Paramount+ 44%, Peacock 41%, Max 41%, Apple TV+ 25%, ESPN+ 21%",
+   "url": "https://www.pewresearch.org/short-reads/2025/07/01/83-of-us-adults-use-streaming-services-far-fewer-subscribe-to-cable-or-satellite-tv/",
+   "method": "national probability survey, usage",
+   "year": 2025,
+   "kind": "people"
+  },
+  {
+   "name": "YouGov BrandIndex US streaming rankings 2026, % adults who would consider: Netflix 40.5, Prime Video 31.9, Hulu 22.0, Disney+ 21.9, Paramount+ 21.8, HBO Max 21.3, YouTube TV 20.4, Peacock 18.4, Apple TV+ 17.0, Roku Channel 11.8, Tubi 11.5, Pluto TV 8.1",
+   "url": "https://yougov.com/en-us/articles/56112-us-streaming-platform-rankings-2026",
+   "method": "daily tracking poll, 46k+ US adults, consideration",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "YouGov Ratings, TV networks & video streaming services by popularity (streaming services within top 20): Netflix 72% pop/99% fame, Hulu 72/98, Prime Video 67/97, HBO Max 66/97, Paramount+ 65/98, Peacock 64/96, Disney+ 62/98",
+   "url": "https://yougov.com/en-us/ratings/tv-networks-and-video-streaming-services",
+   "method": "YouGov Ratings popularity (% positive opinion), US adults",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "Reviews.org Streaming Fatigue Report 2026, paid subscription rates (n=1,000): Netflix 76%, Prime Video 66%, Hulu 61%, Disney+ 55%, Peacock 45%, HBO Max 45%, Paramount+ 42%, Apple TV 31%, ESPN+ 29%, discovery+ 22%",
+   "url": "https://reviews.org/tv-service/streaming-habits",
+   "method": "online survey of US adults, current subscriptions",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "Reviews.org free streaming survey Jul 2026: YouTube 58%, Tubi 43%, The Roku Channel 32%, Pluto TV 30%",
+   "url": "https://www.reviews.org/tv-service/free-streaming-subscription-fatigue/",
+   "method": "online survey, free/ad-supported usage",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "Nielsen The Gauge July 2026 share of US TV time (via TheWrap): YouTube 14.2%, Netflix 7.8%, Disney streaming (Disney+/Hulu/ESPN+) 4.7%, Prime Video 4.2%, Roku Channel 2.9%, Peacock 2.6%, Paramount+/Pluto 2.2%, Tubi 2.0%, WBD streaming (HBO Max) 1.4%",
+   "url": "https://thewrap.com/media-platforms/streaming/youtube-viewership-july-2026",
+   "method": "Nielsen panel viewing share",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "Edison Research Infinite Dial 2025, online audio brand listened to in last month, US 12+: Spotify 35%, YouTube Music 28%, Pandora 17%, Apple Music 16%, Amazon Music 15%, iHeartRadio 9%, SoundCloud 6% (awareness: Spotify 87, Pandora 84, Apple Music/Amazon Music/YouTube Music 77, iHeart 76, SoundCloud 43)",
+   "url": "https://ssrs.com/wp-content/uploads/The-Infinite-Dial-2025.pdf",
+   "method": "national survey n=5,020, monthly usage",
+   "year": 2025,
+   "kind": "people"
+  },
+  {
+   "name": "English Wikipedia pageviews, ~60 days to mid-Dec 2026 (action API 60-day sums; Oct-Nov 2026 monthly REST for Netflix/YouTube/Hulu/HBO Max/Peacock/Pluto/Sling/YouTube Music): YouTube 2.60M, Netflix 365k, Spotify 140k, Prime Video 109k, Disney+ 97.5k, HBO Max 90k, Hulu 83k, Paramount+ 77k, Peacock 66k, YouTube Music 62k, Tubi 58k, Tidal 50k, Apple TV 49k, SoundCloud 49k, Crunchyroll 41k, Pluto TV 39k, MGM+ 39k, SiriusXM 34k, Apple Music 27k, Starz 27k, YouTube TV 21.5k, iHeartRadio 12.5k, Discovery+ 11k, Sling TV 10.5k, Roku Channel 10k, Pandora 8.5k, ESPN+ 6.7k, Amazon Music 5.9k (Twitch 130k excluded as not TV/movies/music)",
+   "url": "https://en.wikipedia.org/w/api.php?action=query&prop=pageviews&titles=Spotify",
+   "method": "pageview totals",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "Parks Associates Q3 2026 top US vMVPDs by subscribers: YouTube TV (~10.4M), DirecTV, Hulu + Live TV, Sling TV, Philo, Fubo, Frndly TV",
+   "url": "https://www.tvtechnology.com/platform/streaming/parks-monthly-pay-tv-spend-drops-17-percent-since-2022",
+   "method": "subscriber estimates",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "Parks Associates top 10 US FAST services (May 2026): Tubi, The Roku Channel, Pluto TV, Samsung TV+, Xumo Play, LG Channels, ViX, Local Now, WatchFree+, Sling Freestream",
+   "url": "https://www.parksassociates.com/blogs/press-releases/parks-associates-releases-top-ten-us-fast-services-with-tubi-the-roku-channel-and-pluto-tv-leading",
+   "method": "survey of 8,000 US internet households, usage",
+   "year": 2026,
+   "kind": "people"
+  }
+ ],
+ "gut_check": [
+  "Netflix",
+  "Hulu",
+  "Disney+",
+  "Prime Video",
+  "Max",
+  "YouTube",
+  "Spotify",
+  "Peacock",
+  "Paramount+",
+  "Apple TV+",
+  "Apple Music",
+  "YouTube TV"
+ ],
+ "list": [
+  "Netflix",
+  "Prime Video|amazon prime video|amazon prime|prime|amazon video",
+  "Hulu",
+  "Disney+|disney plus|disney",
+  "Max|hbo max|hbo",
+  "YouTube|you tube|yt",
+  "Spotify",
+  "Paramount+|paramount plus|paramount|cbs all access",
+  "Peacock",
+  "Apple TV+|apple tv plus|apple tv",
+  "YouTube TV|you tube tv|yttv",
+  "Apple Music|itunes",
+  "Tubi|tubi tv",
+  "Pluto TV|pluto",
+  "YouTube Music|yt music|you tube music",
+  "Roku Channel|the roku channel|roku",
+  "Pandora|pandora radio",
+  "ESPN+|espn plus|espn",
+  "Amazon Music|amazon prime music",
+  "Crunchyroll|crunchy roll|funimation",
+  "Sling TV|sling",
+  "SiriusXM|sirius xm|sirius",
+  "iHeartRadio|iheart|i heart radio",
+  "SoundCloud|sound cloud"
+ ],
+ "changes_vs_current": "New topic, no current list. Raw average positions over 10 people sources (missing = list length + 5): Netflix 5.6, Prime Video 6.5, Hulu 6.9, Disney+ 7.5, Max 8.5, Paramount+ 8.5, Peacock 8.9, Tubi 9.8, YouTube 10.0, Pluto TV 10.7, Roku Channel 11.4, Apple TV+ 11.4, Spotify 11.4, YouTube Music 12.2, YouTube TV 12.3, SoundCloud 13.1, Apple Music 13.3, Tidal 13.4, Crunchyroll 13.7, MGM+ 13.9, SiriusXM 14.0, Sling TV 14.2, iHeartRadio 14.2, Starz 14.2, Pandora 14.3, Shudder 14.3, ESPN+ 14.4, Discovery+ 14.4, Amazon Music 14.9. Most sources are video-only, so music services and YouTube (not an SVOD, absent from subscription polls) are structurally penalized. Gut-check moves: YouTube 9->6 (No.1 in Nielsen Gauge at 14.2% of TV time, No.1 in Wikipedia views, 58% use it free; only missing from paid-subscription polls). Spotify 13->7 (top music service: 35% monthly use and 87% awareness in Infinite Dial, 3rd most-viewed streaming article on Wikipedia). YouTube TV 15->11 (No.7 in YouGov consideration at 20.4%, largest vMVPD at ~10.4M subs). Apple Music 17->12 (gut check; 16% monthly use, 77% aware; kept just below the video majors). Tubi, Pluto TV and Roku Channel each slide 4-5 spots as a result; they're well sourced but less top-of-mind. Pandora 25->17, ESPN+ 27->18 and Amazon Music 32->19 moved up over pageview-only entries: Pandora has 17% monthly use and 84% awareness, ESPN+ has 21-29% usage in Pew and Reviews.org, Amazon Music has 15% monthly use. Notable exclusions: Tidal, MGM+, Starz and Shudder are backed only by Wikipedia pageviews (enthusiast skew). Discovery+ (22% subs) was the closest cut. Twitch is excluded as game/live-creator streaming, and DirecTV Stream, Philo, Fubo, Samsung TV+ and Xumo are niche single-source entries. Funimation merged into Crunchyroll and is aliased there; Showtime is folded into Paramount+.",
+ "confidence": "medium-high: the top 9 video services and YouTube/Spotify are consistent across Pew, YouGov (2 measures), Reviews.org, Nielsen and Wikipedia. The order within 2-9 (Prime vs Hulu vs Disney+, Max vs Paramount+ vs Peacock) is tight, and mixing video and music makes the placement of Spotify, Apple Music and the other music services judgment-based. The tail (Crunchyroll, Sling, SiriusXM, iHeartRadio, SoundCloud) is thinly sourced. The Wikipedia window is mixed (60-day API vs Oct-Nov monthly) because of rate limits.",
+ "no_data_positions": []
+}
