@@ -1,0 +1,102 @@
+{
+ "topic": {
+  "name": "Baseball Players",
+  "note": "all-time MLB",
+  "cat": "sports",
+  "from": 81
+ },
+ "sources": [
+  {
+   "name": "Wikipedia pageviews, en.wikipedia user agent, Dec 2025-Nov 2026, 48 candidates. Top: Shohei Ohtani 2,140,290; Babe Ruth 1,621,750; Jackie Robinson 1,343,305; Aaron Judge 979,482; Bo Jackson 955,642; Derek Jeter 908,759; Joe DiMaggio 873,794; Lou Gehrig 800,635; Alex Rodriguez 785,616; Barry Bonds 633,384; Mike Trout 628,389; Pete Rose 607,360; Bryce Harper 604,268; Mickey Mantle 585,666; Nolan Ryan 567,904; Rickey Henderson 525,728; Roberto Clemente 520,190; Roger Clemens 506,159; Randy Johnson 499,170; David Ortiz 498,689; Sandy Koufax 467,753; Juan Soto 461,789; Ted Williams 461,546; Ken Griffey Jr. 450,107; Hank Aaron 435,529 ... Ty Cobb 373,906; Cal Ripken Jr. 348,302; Willie Mays 336,476",
+   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Babe_Ruth/monthly/2025120100/2026113000",
+   "method": "12-month pageview totals, ranked 1-48",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "KRC Research for DraftKings, greatest baseball player of all time, 1,009 US adults by phone: Ruth 48%, Jackie Robinson 5%, Mantle 5%, Aaron 4%, Mays 4%, Jeter 4%, DiMaggio 2%, Rose 2%, Griffey Jr. 2%, Gehrig 2%; others (named examples: Ted Williams, Bonds, Ripken) 21.67%",
+   "url": "https://prnewswire.com/news-releases/millennials-and-baby-boomer-baseball-fans-agree--babe-ruth-is-the-goat-300484807.html",
+   "method": "national adult poll, top 10 listed",
+   "year": 2017,
+   "kind": "people"
+  },
+  {
+   "name": "Saint Leo University Polling Institute, favorite all-time player, open-ended, 1,009 US adults: Ruth 29 mentions, Aaron 21, Mantle 17, Mays 15, Jackie Robinson 12, Jeter 11, Ripken 9, Griffey Jr. 8, Nolan Ryan 8, Clemente 8, Ted Williams 7, DiMaggio 7",
+   "url": "https://polls.saintleo.edu/derek-jeter-most-popular-current-baseball-player",
+   "method": "open-ended national poll, players with 5+ mentions",
+   "year": 2014,
+   "kind": "people"
+  },
+  {
+   "name": "Gallup, greatest baseball player of all time, open-ended, Mar 1999 (baseball fans): Ruth 26%, DiMaggio 20%, Mantle 8%, Mays 5%, McGwire 4%, Ted Williams 3%, Cobb 3%, Jackie Robinson 3%, Aaron 2%, Gehrig 2%, Rose 2%, Sosa 2%",
+   "url": "https://news.gallup.com/poll/3517/mcgwire-hits-home-run-baseball-fans.aspx",
+   "method": "open-ended poll, 12 listed",
+   "year": 1999,
+   "kind": "people"
+  },
+  {
+   "name": "YouGov Ratings, all-time sports personalities by fame, Q3 2026: Babe Ruth #8 (fame 90%, popularity 67%), Jackie Robinson #14 (fame 85%, popularity 69%); the only baseball players in the visible top 20",
+   "url": "https://yougov.com/en-us/ratings/all-time-sports-personalities?sortBy=fame",
+   "method": "quarterly US panel fame/popularity ratings; baseball players' order within the top 20",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "YouGov Ratings, contemporary baseball players by fame, Q3 2026: Aaron Judge 58%, Shohei Ohtani 56%, Mookie Betts 54%, Julio Rodriguez 53%, Yamamoto 53%, Mike Trout 53%, ... Bryce Harper 52% (#9), ... Juan Soto 47% (#16)",
+   "url": "https://yougov.com/en-us/ratings/contemporary-baseball-players?sortBy=fame",
+   "method": "quarterly US panel fame ratings; applied to active players only",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "Gallup, greatest home run hitter (sports fans), May 2006: Ruth 43%, Aaron 26%, Bonds 3%, McGwire 2%; Dec 2004: Ruth 35%, Aaron 23%, Bonds 13%, McGwire 6%",
+   "url": "https://news.gallup.com/poll/22894/sports-fans-still-rate-ruth-greatest-home-run-hitter.aspx",
+   "method": "narrow question (home runs only); used only to break ties",
+   "year": 2006,
+   "kind": "critic"
+  }
+ ],
+ "gut_check": [
+  "Babe Ruth",
+  "Jackie Robinson",
+  "Hank Aaron",
+  "Derek Jeter",
+  "Mickey Mantle",
+  "Lou Gehrig",
+  "Willie Mays",
+  "Shohei Ohtani",
+  "Barry Bonds",
+  "Ted Williams",
+  "Pete Rose",
+  "Ken Griffey Jr."
+ ],
+ "list": [
+  "Babe Ruth|Ruth|Babe|The Bambino|Bambino|George Herman Ruth",
+  "Jackie Robinson|Robinson|Jackie|Jackie Robbinson",
+  "Mickey Mantle|Mantle|The Mick|Mickey Mantel",
+  "Hank Aaron|Aaron|Hammerin Hank|Henry Aaron",
+  "Derek Jeter|Jeter|Derek Jetter",
+  "Joe DiMaggio|DiMaggio|Joltin Joe|Joe Dimagio",
+  "Lou Gehrig|Gehrig|Lou Gherig|Gherig",
+  "Willie Mays|Mays|Say Hey Kid|Willie Mayes",
+  "Shohei Ohtani|Ohtani|Shohei|Otani|Shohei Otani",
+  "Aaron Judge|Judge",
+  "Pete Rose|Rose|Charlie Hustle",
+  "Ken Griffey Jr.|Griffey|Ken Griffey|Griffey Jr|Junior|The Kid",
+  "Barry Bonds|Bonds",
+  "Ted Williams|Williams|Teddy Ballgame|The Splendid Splinter",
+  "Mike Trout|Trout",
+  "Nolan Ryan|Ryan|The Ryan Express",
+  "Roberto Clemente|Clemente",
+  "Bo Jackson|Bo|Vincent Jackson",
+  "Alex Rodriguez|A-Rod|Rodriguez|Alex Rodriquez",
+  "Cal Ripken Jr.|Ripken|Cal Ripken|Iron Man|Ripken Jr",
+  "Bryce Harper|Harper",
+  "Ty Cobb|Cobb|The Georgia Peach",
+  "Sandy Koufax|Koufax|Sandy Kofax",
+  "David Ortiz|Ortiz|Big Papi"
+ ],
+ "changes_vs_current": "New topic, no current list. Raw average positions across 6 people sources (missing = list length + 5; the YouGov contemporary source was scored for active players only): Ruth 1.2, J. Robinson 3.6, Mantle 6.0, DiMaggio 6.8, Jeter 8.4, Aaron 9.4, Ohtani 9.83, Judge 10.17, Gehrig 10.2, Rose 10.6, Mays 10.8, Trout 12.17, Bo Jackson 12.2, T. Williams 12.4, N. Ryan 12.4, Clemente 12.8, Griffey 13.0, Harper 13.0, A-Rod 13.0, Bonds 13.2, R. Henderson 14.4, Clemens 14.8, R. Johnson 15.0, Ortiz 15.2, Cobb 15.4, Koufax 15.4, Soto 15.67, Ripken 15.8, McGwire 15.8. Gut-check moves: Hank Aaron 6->4 (#2-4 in all three polls; his Wikipedia rank of 25 reflects low current news, not low name recognition). Willie Mays 11->8 (#4-5 in all three polls; Wikipedia rank 34 is a recency artifact). Ken Griffey Jr. 17->12 (Saint Leo #8 and KRC #9; gut top 12). Barry Bonds 20->13 (Wikipedia #10; the Gallup home-run question had him at 13% in 2004; gut top 12, though KRC put him among 'others' below #10, so he was held at 13 rather than 9). Ted Williams stays at 14 (KRC lists him among 'others' below #10, so he stays below 12). Ripken 28->20 and Cobb 25->22 come in over Rickey Henderson (21), Roger Clemens (22) and Randy Johnson (23): each has a poll mention (Saint Leo #7; Gallup 1999 #6), while those three have Wikipedia data only. Bo Jackson (Wikipedia #5, a multi-sport/pop-culture figure) was kept at 18 because no poll names him. Notable exclusions: Rickey Henderson, Roger Clemens, Randy Johnson, Mark McGwire, Juan Soto, Ichiro Suzuki, Sammy Sosa, Yogi Berra, Mookie Betts.",
+ "confidence": "medium-high: Ruth #1 and Jackie Robinson #2 are solid across every source, and the top 12 matches the gut check. The poll sources are dated (1999, 2014, 2017) and lean toward legends, which balances the current-player tilt in pageviews and YouGov contemporary fame. Spots 13-24 rest mainly on Wikipedia pageviews plus a single poll mention each, so their order is soft.",
+ "no_data_positions": []
+}

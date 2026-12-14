@@ -1,0 +1,88 @@
+{
+ "topic": {
+  "name": "Trees",
+  "note": "kinds of trees",
+  "cat": "life",
+  "from": 81
+ },
+ "sources": [
+  {
+   "name": "Battig & Montague (1969) category norms, 'a tree' free recall, 30 s per category, US college students (Maryland/Illinois); read via WordPools R package data. Response counts: oak 394, maple 314, pine 214, elm 210, apple 163, birch 134, cherry 119, dogwood 84, spruce 74, redwood 71, peach 67, weeping willow 67 (+willow 41, pussy willow 5 = 113 merged), walnut 64, fir 60, hickory 50, pear 49, sycamore 46, ash 45, poplar 45, chestnut 38, cedar 37, evergreen 36, palm 30, beech 29, orange 29, magnolia 20, tulip 18, plum 17, cottonwood 14, ginkgo 13, sequoia 13, christmas 11, holly 11, cypress 10, fig 9, eucalyptus 8, aspen 6, coconut 4, olive 2",
+   "url": "https://cran.r-project.org/src/contrib/Archive/WordPools/WordPools_1.1-1.tar.gz",
+   "method": "free-recall category norm (production frequency)",
+   "year": 1969,
+   "kind": "people"
+  },
+  {
+   "name": "Arbor Day Foundation national tree public vote (about 400,000 participants, 21 candidates plus write-ins). History.com account: oak about one quarter of votes (~100k), redwood nearly 81,000, then dogwood, maple, pine in that order. Only the top 5 order could be read; the full results page is offline",
+   "url": "https://www.history.com/articles/oak-tree-national-tree-of-united-states-of-america",
+   "method": "public vote",
+   "year": 2001,
+   "kind": "people"
+  },
+  {
+   "name": "Google Books Ngram, en-US corpus, mean frequency of 'X tree' 2010-2019 (per billion): oak 954, fig 573, palm 473, pine 435, apple 427, olive 308, willow 205, maple 190, cherry 181, fir 110, pear 105, elm 97, birch 93, chestnut 91, banyan 90, cedar 87, orange 78, sycamore 74, ash 73, beech 73, walnut 71, cottonwood 62, peach 61, plum 60, cypress 59, magnolia 58, lemon 55, coconut 54, yew 53, spruce 46, acacia 40, redwood 40, juniper 35, eucalyptus 34, poplar 30, baobab 30, dogwood 24, hickory 20, holly 14, aspen 14, ginkgo 11, hemlock 11, mahogany 10, sequoia 9",
+   "url": "https://books.google.com/ngrams/json?content=oak+tree,pine+tree,palm+tree&year_start=2012&year_end=2022&corpus=en-US-2019&smoothing=0",
+   "method": "usage frequency in American English books",
+   "year": 2019,
+   "kind": "people"
+  },
+  {
+   "name": "Wikipedia pageviews (en, user agents, Dec 2025-Nov 2026 total, genus/main article): Apple 912,941 (fruit article), Ginkgo biloba 624,937, Coconut 430,343, Cherry blossom 426,457, Oak 366,732, Olive 351,596, Eucalyptus 301,462, Pine 298,234, Peach 292,668, Willow 289,587, Giant sequoia 272,072, Christmas tree 273,341, Magnolia 265,918, Acacia 265,124, Arecaceae (palm) 251,525, Baobab 250,424, Tilia 248,977, Juniper 244,255, Birch 226,765, Chestnut 226,230, Walnut 219,606, Sassafras 214,114, Maple 212,966, Elm 209,495, Coast redwood 208,099, Populus 190,190, Beech 185,725, Spruce 182,089, Banyan 174,626, Fraxinus 163,231, Alder 161,251, Mahogany 161,159, Aspen 160,813, Holly 159,549, Cypress 157,258, Douglas fir 154,298, Cedrus 151,891, Larch 144,804, Fir 129,067, Hickory 122,465, Platanus 120,709, Cornus 98,329, Yew 79,004, Tsuga 70,050",
+   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Oak/monthly/2025120100/2026113000",
+   "method": "pageviews (global English-language fame)",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "US state trees by kind (tie-break only): pine 10 states, oak 6, maple 5, spruce 3, cottonwood 3, tulip tree/poplar 3, dogwood 2, palm 2, elm 2, hemlock 2; one each aspen, bald cypress, birch, Douglas fir, holly, magnolia, pecan, redbud, redwood",
+   "url": "https://en.wikipedia.org/wiki/List_of_U.S._state_trees",
+   "method": "official designations",
+   "year": 2025,
+   "kind": "critic"
+  }
+ ],
+ "gut_check": [
+  "Oak",
+  "Maple",
+  "Pine",
+  "Palm",
+  "Birch",
+  "Willow",
+  "Redwood",
+  "Apple",
+  "Cherry",
+  "Spruce",
+  "Elm",
+  "Cedar"
+ ],
+ "list": [
+  "Oak|oak tree|oaks|live oak|white oak|red oak",
+  "Maple|maple tree|maples|sugar maple|red maple|japanese maple",
+  "Pine|pine tree|pines|evergreen|white pine",
+  "Apple|apple tree|crabapple|crab apple",
+  "Palm|palm tree|palms|coconut|coconut tree|coconut palm|palmetto",
+  "Cherry|cherry tree|cherry blossom|cherry blossoms",
+  "Willow|willow tree|weeping willow|pussy willow",
+  "Birch|birch tree|white birch|silver birch|paper birch",
+  "Redwood|redwood tree|redwoods|coast redwood",
+  "Elm|elm tree|american elm",
+  "Spruce|spruce tree|blue spruce",
+  "Fir|fir tree|christmas tree|douglas fir|fraser fir",
+  "Dogwood|dogwood tree",
+  "Peach|peach tree",
+  "Walnut|walnut tree|black walnut",
+  "Cedar|cedar tree|cedars",
+  "Chestnut|chestnut tree|horse chestnut",
+  "Magnolia|magnolia tree",
+  "Ash|ash tree",
+  "Beech|beech tree",
+  "Sycamore|sycamore tree",
+  "Pear|pear tree",
+  "Poplar|poplar tree|tulip poplar|tulip tree",
+  "Sequoia|giant sequoia|sequoia tree|sequoias"
+ ],
+ "changes_vs_current": "New topic, no current list. Raw average positions (Battig, Arbor Day top 5, Ngram, Wikipedia; missing = list length + 5): oak 2.0, pine 5.0, apple 5.25, cherry 7.5, willow 8.75, maple 9.0, birch 11.75, elm 12.25, palm 12.5, peach 13.5, chestnut 15.75, walnut 16.0, redwood 17.25, olive 17.25, fir 18.0, magnolia 18.75, ash 19.25, spruce 19.25, beech 19.5, cedar 20.75, ginkgo 20.75, coconut 21.0, pear 21.25, sycamore 21.5, poplar 21.75, dogwood 22.5, eucalyptus 22.5, sequoia 24.0, fig 24.0. Gut-check moves: Maple 6 -> 2 (Battig #2 and Arbor Day #4; only the global Wikipedia count pulls it down, and a 2024 Arbor Day/Harris Canopy Report reportedly named maple America's favorite, though I could not open that page). Palm 9 -> 5 (Ngram #3; the 1968 Midwest/Mid-Atlantic student sample under-counts palms for today's US adults). Redwood 13 -> 9 (Arbor Day vote #2, Battig #11). Spruce 18 -> 11 (Battig #10, gut check; Ngram and Wikipedia put it lower, so it stays just outside the top 10). Fir 15 -> 12 ('Christmas tree' added as an alias; Battig #14, Ngram #10). Dogwood 26 -> 13 (Battig #9, Arbor Day #3; low books and Wikipedia numbers reflect a shorter page, not low naming). Cedar 20 -> 16 (gut check; Wikipedia puts it lower, so it stays out of the top 12). Peach 10 -> 14 and Chestnut 11 -> 17 (both helped by fruit/food meanings in Wikipedia and Ngram). Merges: Coconut is folded into Palm as aliases, since coconut trees are palms. Willow combines 'weeping willow', 'willow' and 'pussy willow' in Battig. Redwood and Sequoia stay separate because Battig (71 vs 13) and Wikipedia list them separately. Christmas tree is not a kind of tree, so it is an alias on Fir; 'evergreen' is an alias on Pine. Exclusions: Olive (raw 14; Battig only 2 of ~440 people; book and Wikipedia counts are driven by the fruit and the Bible), Ginkgo (raw 21; Wikipedia only), Eucalyptus, Fig (Ngram #2 from biblical text, Battig 9), Orange, Banyan, Hickory, Cypress, Holly, Juniper, Baobab, Aspen. Pear (raw 23, Battig #16) and Poplar (raw 25) are kept over these.",
+ "confidence": "medium: the top 3 (oak, maple, pine) and the top-12 set are well supported by a large US free-recall norm plus a national public vote. However, the free-recall data is from 1969 college students: I could not open the modern Van Overschelde 2004 or Castro 2021 US norms (paywalled or dead link), nor the 2024 Canopy Report favorite-tree figures. Wikipedia and Ngram counts are mixed with the fruit meanings. Ranks 13-24 are close together and could reasonably be ordered differently.",
+ "no_data_positions": []
+}

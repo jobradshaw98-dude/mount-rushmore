@@ -1,0 +1,101 @@
+{
+ "topic": {
+  "name": "Casino Games",
+  "cat": "play",
+  "from": 81
+ },
+ "sources": [
+  {
+   "name": "Wikipedia pageviews, en.wikipedia user agents, Dec 2025-Nov 2026 (12-mo totals): Texas hold 'em 504,769 + Poker 381,434 (combined 886k, alias), Blackjack 663,175, Baccarat 597,696, Roulette 538,192, Slot machine 311,795, Craps 273,907, Sports betting 256,037, Bingo (American version) 153,096, Faro 120,414, Keno 117,677, Pai gow 56,835 + Pai gow poker 45,814 (combined 102.6k), Omaha hold 'em 82,721, Sic bo 58,520, Pull-tab 58,062, Three Card Poker 49,274, Video poker 48,951, Seven-card stud 47,515, Big Six wheel 20,574, Ultimate Texas Hold'em 16,925, Let It Ride (card game) 15,450, Chuck-a-luck 15,093, Spanish 21 14,051, Caribbean stud poker 11,958, Plinko 11,262, Casino War 10,557, Slingo 10,274, Red dog 10,192, Mississippi Stud 9,104 (Lottery 333,995 and Scratchcard 27,444 read but excluded as non-casino)",
+   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Blackjack/monthly/2025120100/2026113000",
+   "method": "12-month pageview totals per article, ranked; aliased articles summed",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "Nevada Gaming Control Board Monthly Revenue Report Dec 2025, statewide 12-month avg units (games offered = player demand): Slot machines 126,040; Twenty One 1,947; Baccarat 421 + Mini-Baccarat 117 = 538; Card Games (poker rooms) 511; Roulette 424; Craps 319; Pai Gow Poker 203 + Pai Gow 25 = 228; Ultimate Texas Hold'em 211; Sports Pool 181; 3-Card Poker 150; Keno 40; Bingo 29; Let It Ride 29. 12-mo win ($000): Slots 10,713,837; Baccarat 1,439,705; Twenty One 1,198,992; Sports 601,413; Craps 456,271; Roulette 407,706; Card games 225,909; UTH 217,457",
+   "url": "https://www.gaming.nv.gov/siteassets/content/about/gaming-revenue/december-2025-monthly-revenue-report.pdf",
+   "method": "Ranked by number of units (tables/machines) operating statewide, 12-month average",
+   "year": 2025,
+   "kind": "people"
+  },
+  {
+   "name": "2008 survey of US casino gamblers, preferred game (cited by Encyclopedia.com 'Casinos: An Introduction', Fig 3.6): slots/electronic 56%, blackjack 24%, poker 8%, craps 6%, roulette 4%",
+   "url": "https://www.encyclopedia.com/reference/social-sciences-magazines/introduction-casinos",
+   "method": "Share of casino gamblers naming each as preferred game",
+   "year": 2008,
+   "kind": "people"
+  },
+  {
+   "name": "Harrah's Profile of the American Casino Gambler 2006 (via Las Vegas Advisor): favorite game slots/video poker 71%, table games 14%; blackjack men 13%/women 5%, craps 3%/1%, live poker 3%/1%",
+   "url": "https://www.lasvegasadvisor.com/question/2006-08-10/",
+   "method": "National survey of casino gamblers, favorite game",
+   "year": 2006,
+   "kind": "people"
+  },
+  {
+   "name": "YouGov card games survey May 10-12 2023 (1,000 US adults), ever played: Blackjack 70%, Poker 60%, Texas Hold'em 41%, Seven Card Stud 37%, Omaha 11%; love it: Blackjack 26%, Poker 22%, Texas Hold'em 28%",
+   "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/crosstabs_Card_Games.pdf",
+   "method": "Share of US adults who have ever played (casino card games only)",
+   "year": 2023,
+   "kind": "people"
+  },
+  {
+   "name": "Casinos.com survey + Google Trends state favorites (May 2024-May 2025): #1 casino game search by state: Bingo 31, Slots 16, Sic Bo 2, Poker 1, Keno 1 (used only as tiebreak context)",
+   "url": "https://www.casinos.com/news/survey-america-s-favorite-card-and-casino-games",
+   "method": "Google Trends state-level top game; editorial compilation",
+   "year": 2025,
+   "kind": "critic"
+  },
+  {
+   "name": "Willamette Week 'Most Popular Casino Games in the US in 2026' editorial: 1 Slots, 2 Blackjack, 3 Roulette, 4 Craps, 5 Baccarat, 6 Video Poker, 7 Poker; also keno, Pai Gow Poker, Big Six, bingo",
+   "url": "https://www.wweek.com/promotions/2026/06/22/what-are-the-most-popular-casino-games-in-the-us-in-2026/",
+   "method": "Editorial ranking (tiebreak only)",
+   "year": 2026,
+   "kind": "critic"
+  }
+ ],
+ "gut_check": [
+  "Blackjack",
+  "Slots",
+  "Poker",
+  "Roulette",
+  "Craps",
+  "Baccarat",
+  "Keno",
+  "Video Poker",
+  "Bingo",
+  "Pai Gow Poker",
+  "Three Card Poker",
+  "Big Six Wheel"
+ ],
+ "list": [
+  "Blackjack|21|twenty one|twentyone|black jack",
+  "Slots|slot machine|slot machines|slot|one armed bandit|pokies",
+  "Poker|texas holdem|texas hold em|hold em|holdem",
+  "Roulette|roulete",
+  "Craps|dice|crap",
+  "Baccarat|punto banco|mini baccarat|bacarat|baccara",
+  "Pai Gow Poker|pai gow|paigow|pai gow tiles",
+  "Keno",
+  "Bingo",
+  "Video Poker|videopoker|jacks or better",
+  "Three Card Poker|3 card poker|three-card poker|3card poker",
+  "Sports Betting|sportsbook|sports book|sports wagering|sports gambling",
+  "Ultimate Texas Hold'em|uth|ultimate holdem|ultimate texas holdem|ultimate hold em",
+  "Omaha|omaha holdem|omaha hold em|plo",
+  "Seven Card Stud|7 card stud|stud poker|seven-card stud",
+  "Let It Ride",
+  "Big Six Wheel|big six|big 6|wheel of fortune|money wheel|big wheel",
+  "Sic Bo|sicbo|dai siu",
+  "Caribbean Stud|caribbean stud poker",
+  "Spanish 21|spanish twenty one",
+  "Chuck-a-luck|chuck a luck|birdcage",
+  "Casino War|war",
+  "Faro|pharaoh",
+  "Mississippi Stud"
+ ],
+ "changes_vs_current": "New topic, no current list. Raw average positions (5 people sources; missing = list length + 5): Blackjack 1.8, Poker 2.7, Slots 3.4, Craps 5.7, Roulette 6.4, Baccarat 6.8, Sports Betting 8.8, Pai Gow Poker 9.2, Bingo 9.7, Keno 9.8, Omaha 10.6, Three Card Poker 10.6, UTH 11.0, Faro 11.0, Seven Card Stud 11.4, Sic Bo 11.8, Pull-tabs 12.0, Let It Ride 12.1, Video Poker 12.4, Big Six 12.8, Chuck-a-luck 13.4, Spanish 21 13.6, Caribbean Stud 13.8, Plinko 14.0, Casino War 14.2, Slingo 14.4, Red Dog 14.6, Mississippi Stud 14.8. Moves: Slots swapped above Poker (slots is #1 in every favorite-game survey and Nevada units, and it is the gut-check #2; Poker's raw edge comes from a card-games-only YouGov source). Roulette swapped above Craps (raw averages close, Wikipedia and gut check put Roulette higher). Video Poker raised 19 -> 10 (gut check #8; surveys and Nevada bundle it into slots, 71% 'slots/video poker' in Harrah's 2006, so the sources under-count it as a separate game). Sports Betting lowered 7 -> 12 (more a wager type than a casino game; not in the gut check). Big Six kept low at 17 because Wikipedia (18th) gives it a lower spot and Nevada does not list it separately. Faro dropped 14 -> 23 (pageviews come from history interest; no US casino deals it). Texas Hold'em is an alias of Poker: YouGov asks about them separately (60% vs 41% played), but most Americans think of Texas Hold'em as simply the poker played in casinos, and the two would split votes. Ultimate Texas Hold'em (house-banked table game, 211 Nevada tables), Omaha and Seven Card Stud are listed separately as distinct variants. Pai Gow (tiles) and Pai Gow Poker merged. Excluded: Lottery/Scratch-offs and Pull-tabs (not casino games, though Lottery had 334k pageviews), Plinko and Slingo (online novelties, about 10-11k views) and Red Dog (single-source tail, about 10k views).",
+ "confidence": "medium: the top 6 (Blackjack, Slots, Poker, Roulette, Craps, Baccarat) are solid across pageviews, Nevada table counts and surveys. The surveys are old (2006/2008) and only list 4-5 games, and no recent broad favorite-casino-game poll could be opened (Statista/AGA pages blocked). Spots 7-24 rest mainly on Wikipedia pageviews plus Nevada unit counts.",
+ "no_data_positions": []
+}
