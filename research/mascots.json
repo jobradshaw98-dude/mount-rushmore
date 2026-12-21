@@ -1,0 +1,116 @@
+{
+ "topic": {
+  "name": "Brand Mascots",
+  "note": "ad and cereal-box characters",
+  "cat": "brands",
+  "from": 87
+ },
+ "sources": [
+  {
+   "name": "Cubery poll of 1,200 Americans, unaided 'all-time favorite brand mascot' (Sept 2026), via Advertising Week: Tony the Tiger 24%, GEICO Gecko 16%, LiMu Emu 9%, Kool-Aid Man 5%, Chester Cheetah 4%, Pillsbury Doughboy 3%, then Ronald McDonald / Progressive's Flo / Chick-fil-A cows / Taco Bell chihuahua 2% each",
+   "url": "https://advertisingweek.com/aw360/news/these-are-americas-all-time-favorite-brand-mascots/20777/",
+   "method": "Unaided recall favorite poll, US adults, n=1,200",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "Crestline mascot study, 1,630 US residents, 82 mascots, brand recognition: Starbucks siren 95.6%, Colonel Sanders 95.1%, GEICO Gecko 93%, M&M's spokescandies 92.7%, Ronald McDonald 91.6%, Energizer Bunny 83.6%, Michelin Man 80.5%, Aflac Duck 78.4%, Flo 78.1%, Kellogg's rooster 57.9%, Sugar Bear 19.3%; Pillsbury Doughboy most likeable, Tony the Tiger top cereal mascot",
+   "url": "https://crestline.com/c/brand-mascots-and-logo-designs-that-work",
+   "method": "Online recognition survey (only reported figures used; also read ASI Central, PPAI, Quirk's write-ups)",
+   "year": 2019,
+   "kind": "people"
+  },
+  {
+   "name": "E-Poll Market Research 'most beloved spokescreatures' (1,500 people), via NBC/Forbes: M&M's characters #1 (64% appeal), Mrs. Butterworth #4, Aunt Jemima #5, GEICO Gecko tied #5 (54% awareness), Aflac Duck #7 (36% awareness)",
+   "url": "https://www.nbcnews.com/id/wbna36003798",
+   "method": "Consumer appeal survey, partial ranking reported",
+   "year": 2010,
+   "kind": "people"
+  },
+  {
+   "name": "Wikipedia pageviews Dec 2025-Nov 2026 (dedicated character articles only): Colonel Sanders 1,226k (biography-inflated), Ronald McDonald 245k, Marlboro Man 239k, Flo (Progressive Insurance) 139k, Mac Tonight 114k, Mr. Peanut 111k, Michelin Man 91k, Mr. Clean 90k, Pillsbury Doughboy 87k, Taco Bell chihuahua 83k, Spuds MacKenzie 79k, Kool-Aid Man 78k, Tony the Tiger 76k, Joe Camel 72k, Energizer Bunny 52k, Chester Cheetah 49k, Toucan Sam 44k, Grimace 43k, Snap Crackle and Pop 41k, Burger King (mascot) 29k, Jack Box 27k, Elsie 26k, Charlie the Tuna 23k. GEICO Gecko, M&M's, Trix, Lucky, Aflac, LiMu Emu, Jake, Mayhem, Green Giant, Keebler, Hamburglar, Cap'n Crunch are redirects/brand pages (treated as n/a). Smokey Bear 153k excluded (PSA, not brand)",
+   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Ronald_McDonald/monthly/2025120100/2026113000",
+   "method": "Wikimedia REST pageviews, 12-month user totals",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "Google Books Ngram en-US 2010-2019 mean frequency (per billion), unambiguous mascot names: Ronald McDonald 81.4, Mr. Clean 57.9, Marlboro Man 47.4, Colonel Sanders 40.6, Cap'n Crunch 34.3, Energizer Bunny 25.7, Joe Camel 24.8, Jolly Green Giant 24.0, Pillsbury Doughboy 17.7, Michelin Man 15.9, Tony the Tiger 15.7, Mr. Whipple 15.4, Mr. Peanut 11.2, green M&M 4.6, Hamburglar 4.4, Charlie the Tuna 4.1, Kool-Aid Man 2.4, Toucan Sam 2.4, Aflac duck 2.1, Keebler elves 1.8, Geico gecko 1.1, Trix Rabbit 1.1, Chester Cheetah 1.0, Lucky the Leprechaun 0.8",
+   "url": "https://books.google.com/ngrams/json?content=Tony%20the%20Tiger,Ronald%20McDonald&year_start=2010&year_end=2019&corpus=en-US-2019&smoothing=0",
+   "method": "Ngram JSON, book-text frequency (old-skewed; product-name collisions for Mr. Clean/Cap'n Crunch)",
+   "year": 2019,
+   "kind": "people"
+  },
+  {
+   "name": "Shopkick National Cereal Day survey, 43,442 app users: who wins a cereal mascot fight - Tony the Tiger 80%, Cap'n Crunch 10%, Trix Rabbit 7% (cereal-only; used for ordering cereal mascots, not averaged)",
+   "url": "https://www.retaildive.com/press-release/20190225-cereal-killers-shopkicks-national-cereal-day-survey-reveals-delicious-dat-1",
+   "method": "App-user poll",
+   "year": 2019,
+   "kind": "people"
+  },
+  {
+   "name": "Insurity P&C Consumer Pulse, 1,000 US adults: most beloved insurance mascot GEICO Gecko 25%; mascot to grab a beer with Jake from State Farm 34%, Mayhem 31%; generational runners-up Jake, Flo, Aflac Duck, Mayhem (insurance-only; not averaged; release year not stated on page, approx.)",
+   "url": "https://advertisingweek.com/whos-americas-most-beloved-insurance-mascot",
+   "method": "Online poll",
+   "year": 2023,
+   "kind": "people"
+  },
+  {
+   "name": "Falcon Digital Marketing search-volume study of 35 brand characters (global Google Ads volume): Snap, Crackle and Pop #1 (rest truncated)",
+   "url": "https://www.creativebloq.com/design/branding/the-most-popular-brand-mascots-are-revealed-and-the-results-are-ridiculous",
+   "method": "Search volume",
+   "year": 2025,
+   "kind": "people"
+  },
+  {
+   "name": "Advertising Week brand-mascot 'Mount Rushmore' (impromptu ad-community poll + editors): Michelin Man runaway vote leader; final four Michelin Man, Mr. Peanut, Tony the Tiger, Pillsbury Doughboy",
+   "url": "https://advertisingweek.com/aw360/news/who-belongs-on-the-brand-mascot-mount-rushmore/21552/",
+   "method": "Industry/editor pick, tie-break only",
+   "year": 2026,
+   "kind": "critic"
+  }
+ ],
+ "gut_check": [
+  "Tony the Tiger",
+  "Ronald McDonald",
+  "Geico Gecko",
+  "Pillsbury Doughboy",
+  "Kool-Aid Man",
+  "M&M's characters",
+  "Mr. Peanut",
+  "Energizer Bunny",
+  "Trix Rabbit",
+  "Flo (Progressive)",
+  "Colonel Sanders",
+  "Lucky the Leprechaun"
+ ],
+ "list": [
+  "Tony the Tiger|tony|tony tiger|frosted flakes tiger|frosted flakes|tony the tigre",
+  "Ronald McDonald|ronald|ronald mcdonald clown|mcdonalds clown|mcdonald's clown|ronald mcdonnald|mcdonalds",
+  "Geico Gecko|gecko|the gecko|geico|geico lizard|the geico gecko|martin the gecko",
+  "Pillsbury Doughboy|doughboy|pillsbury|poppin fresh|poppin' fresh|pillsbury dough boy|dough boy|the pillsbury doughboy",
+  "M&M's Characters|m&m's|m&ms|m&m|m and ms|m and m's|red m&m|green m&m|spokescandies|m&m guys|m&m characters",
+  "Colonel Sanders|the colonel|colonel|kfc|kfc colonel|harland sanders|colonel sanders kfc",
+  "Kool-Aid Man|kool aid man|koolaid man|kool-aid|kool aid|koolaid|oh yeah man",
+  "Energizer Bunny|energizer|the energizer bunny|energizer rabbit|pink bunny",
+  "Flo|flo from progressive|progressive flo|progressive|flo progressive|flo the progressive lady",
+  "Mr. Peanut|mr peanut|mister peanut|planters|planters peanut|baby nut|peanut man",
+  "Michelin Man|michelin|the michelin man|bibendum|tire man|michelin tire man",
+  "Trix Rabbit|trix|trix bunny|silly rabbit|the trix rabbit",
+  "Lucky the Leprechaun|lucky|lucky charms|lucky charms leprechaun|leprechaun",
+  "Mr. Clean|mr clean|mister clean",
+  "Aflac Duck|aflac|the aflac duck|duck",
+  "Marlboro Man|marlboro|the marlboro man|marlboro cowboy",
+  "Cap'n Crunch|capn crunch|captain crunch|cap n crunch|cap'n|capn",
+  "Snap, Crackle & Pop|snap crackle and pop|snap crackle pop|snap, crackle and pop|snap crackle & pop|rice krispies|rice krispies elves|snap|crackle|pop",
+  "LiMu Emu|limu emu|limu|emu|liberty mutual|limu emu and doug|liberty mutual emu",
+  "Chester Cheetah|chester|cheetos cheetah|cheetos|chester the cheetah",
+  "Jolly Green Giant|green giant|the jolly green giant|the green giant",
+  "Joe Camel|camel|joe the camel|camel cigarettes",
+  "Jake from State Farm|jake|state farm|state farm jake|jake state farm",
+  "Taco Bell Chihuahua|taco bell dog|gidget|chihuahua|taco bell|yo quiero taco bell|taco bell chihuahua dog"
+ ],
+ "changes_vs_current": "New topic, no current list. Raw average positions (sources: Cubery 2026 [len 10], Crestline 2019 recognition [15 reported], E-Poll 2010 [7], Wikipedia pageviews [25 dedicated articles; n/a for redirect-only items], Ngram 2010-19 [39]; missing = len+5): Ronald 5.7, Colonel Sanders 6.8, M&M's 9.25, Geico Gecko 9.38, Michelin 10.2, Marlboro Man 10.6, Energizer 10.8, Doughboy 11.2, Tony 11.4, Mr. Clean 11.4, Cap'n Crunch 13.0, Mr. Peanut 13.4, Aflac 13.5, Joe Camel 13.6, Green Giant 13.75, Kool-Aid Man 13.8, Mr. Owl 15.0, Flo 15.5, Count Chocula 15.75, Sugar Bear 16.0, Hamburglar 16.25, Chester 16.6, Spuds 16.6, Whipple 16.6, Toucan Sam 17.2, Mac Tonight 17.6, Taco Bell chihuahua 17.7, Charlie the Tuna 17.8, Keebler 18.25, Trix 19.0, Lucky 19.5, LiMu Emu 19.75, Jake/Mayhem ~22.75. Moves: Tony the Tiger up to #1 (Cubery unaided favorite #1 at 24%, Shopkick 80%, top cereal mascot in Crestline; penalised only by partial-list missing values; gut #1). Geico Gecko up to #3 (#2-#3 in every poll that measured it; Ngram/pageviews unusable since no dedicated article and post-2000 character). Pillsbury Doughboy up to #4 (Cubery #6, Crestline most likeable; gut). Colonel Sanders down to #6 (pageview #1 inflated by real-person biography). Kool-Aid Man up to #7 (Cubery #4 unaided; Ngram undercounts hyphenated name; gut). Flo up to #9 (Cubery top 10, Crestline 78%, pageviews #4; missed by Ngram because post-2008; gut). Marlboro Man down from #6 to #16 and Joe Camel down to #22 (tobacco icons retired decades ago; strength comes only from pageviews/books, absent from all consumer polls). Mr. Clean down to #14 (Ngram inflated by product name). Cap'n Crunch #17 (Ngram inflated by cereal name; Shopkick #2 cereal). Trix Rabbit up to #12 (gut; Shopkick #3 cereal mascot) and Lucky up to #13 (gut; only Ngram data, kept just below #12 because Cubery unaided top 10 omits it). LiMu Emu up to #19 (Cubery #3 at 9%, recent character so pageviews/Ngram n/a). Snap, Crackle & Pop #18 (Falcon search-volume #1; YouGov/Drum 2022 #1 reported but page unopenable). Jake from State Farm #23 (Insurity 34% beer pick; no averaged-source data). Taco Bell chihuahua #24 (Cubery top 10, pageviews #10). Exclusions: Starbucks siren (a logo, not a mascot people name, despite Crestline 95.6%), Smokey Bear (PSA, not a brand), Mac Tonight (pageviews driven by internet meme, no poll support), Spuds MacKenzie, Mr. Whipple, Mr. Owl, Count Chocula, Sugar Bear, Hamburglar, Grimace, Toucan Sam, Charlie the Tuna, Keebler Elves, Mayhem, Chick-fil-A cows, Mrs. Butterworth, Aunt Jemima (retired) fell below the cut. Merges: M&M's spokescandies as one entry (red/green aliases); Snap, Crackle and Pop as one entry.",
+ "confidence": "medium-low: only one recent general-public favorite poll (Cubery 2026, unaided, n=1,200) plus a 2019 recognition study with partial reported numbers and a 2010 E-Poll partial ranking; pageviews and Ngram are skewed (redirect-only articles, old book bias, name collisions). Could not open: The Drum/YouGov 2022 favorite-mascot top 10 (403; snippets say Snap Crackle Pop #1, Lucky #5, Count Chocula #6), Harris Poll/Ad Age 2021 mascot survey (404/403; snippets say Mr. Peanut most recalled, 89%), Mediapost Crestline write-up (Cloudflare block), Ranker memorable mascots (401). Wikipedia API was rate-limited so pageviews were read one article at a time via WebFetch.",
+ "no_data_positions": []
+}

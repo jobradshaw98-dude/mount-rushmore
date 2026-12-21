@@ -2,6 +2,15 @@
 
 Notable changes to Mount Rushmore Daily.
 
+## 2026-12-20: Brand Mascots, Entrepreneurs, Bugs, Arcade Games and Rivers; NBA Players and Pixar Movies re-ranked
+
+### Added
+- Five new topics: Brand Mascots (ad and cereal-box characters), Entrepreneurs (business founders and moguls, all-time), Bugs (insects, spiders and other creepy-crawlies), Arcade Games (anything you would play at an arcade) and Rivers (famous rivers of the world). They show up in bonus rounds from game #87 (Dec 23) and join the daily rotation when the next cycle starts.
+
+### Changed
+- From game #87, NBA Players follows the players Americans know and name, not expert all-time rankings: Michael Jordan and LeBron James stay on top, Kobe Bryant rises from #8 to #3, Shaquille O'Neal from #10 to #4 and Stephen Curry from #15 to #7. Bill Russell drops from #7 to #20 and Tim Duncan from #9 to #22. Dennis Rodman (#10), James Harden, Carmelo Anthony, Patrick Ewing, Dwyane Wade, Allen Iverson, Scottie Pippen, Kyrie Irving, Nikola Jokic and Jayson Tatum join; Oscar Robertson, Hakeem Olajuwon, Jerry West, Moses Malone, Julius Erving, Elgin Baylor, David Robinson, Dirk Nowitzki, Kevin Garnett and Isiah Thomas leave.
+- From game #87, Pixar Movies follows popularity and tickets sold rather than critic scores: Toy Story and Finding Nemo stay on top, Monsters, Inc. rises from #6 to #3, Toy Story 2 from #10 to #5 and Cars from #17 to #6. Up drops from #3 to #11, Inside Out from #8 to #12 and Coco from #11 to #15. Toy Story 5, Hoppers, Cars 2 and Elio join; Soul, Luca, Turning Red and Onward leave.
+
 ## 2026-12-14: Baseball Players, Streaming Services, Talk Show Hosts, Trees and Casino Games; Cocktails and Board Games re-ranked
 
 ### Added

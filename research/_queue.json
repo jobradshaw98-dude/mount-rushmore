@@ -2,14 +2,6 @@
  "_note": "Read and updated by the weekly topic job (aria-rushmore-topics). rerank: worst first; take the top 2 each run and remove them when shipped. suggestions_handled: suggestion-box keys already turned into a topic or declined, with why.",
  "rerank": [
   {
-   "id": "nba",
-   "why": "pre-method list (Oct 7): sources not tagged people/critic, no gut check"
-  },
-  {
-   "id": "pixar",
-   "why": "pre-method list (Oct 7): sources not tagged people/critic, no gut check"
-  },
-  {
    "id": "qbs",
    "why": "pre-method list (Oct 7): sources not tagged people/critic, no gut check"
   },
@@ -24,6 +16,18 @@
   {
    "id": "movies",
    "why": "pre-method list: no gut check, sources not tagged people/critic"
+  },
+  {
+   "id": "breakfast",
+   "why": "confidence medium-low: only the top 6 well supported, several lower spots lean on one source"
+  },
+  {
+   "id": "toys",
+   "why": "confidence medium-low: only the top ~11 match the gut check, tail thin"
+  },
+  {
+   "id": "islands",
+   "why": "confidence medium-low: only the top 3 solid, order below is weakly sourced"
   }
  ],
  "suggestions_handled": {

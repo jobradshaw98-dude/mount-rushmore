@@ -1,0 +1,88 @@
+{
+ "topic": {
+  "name": "Entrepreneurs",
+  "note": "business founders and moguls, all-time",
+  "cat": "people",
+  "from": 87
+ },
+ "sources": [
+  {
+   "name": "YouGov Ratings, most famous business figures (US, Q3 2026): fame % Elon Musk 96, Bill Gates 95, Mark Zuckerberg 95, Donald Trump Jr. 94, Jeff Bezos 90, Warren Buffett 89, Eric Trump 86, Mark Cuban 83, Vince McMahon 72, Rupert Murdoch 72, George Soros 71, Tim Cook 70, Richard Branson 70, Mike Lindell 69, Kevin O'Leary 68, Sam Altman 62, Peter Thiel 60, Larry Ellison 57, Anna Wintour 56, Sam Bankman-Fried 53. Popularity (positive opinion): Buffett 45, Cuban 42, Gates 38, Musk 37, Bezos 35. Used the fame order (Trump sons dropped) as a ranking source; popularity only noted. Living people only.",
+   "url": "https://yougov.com/en-us/ratings/business-figures?sortBy=fame",
+   "method": "YouGov quarterly panel ratings, % who have heard of each figure; read from the page's embedded data",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "OnePoll for Herbalife Nutrition, 2,000 US adults: modern entrepreneurs with the most positive impact: Bill Gates 21%, Jeff Bezos 18%, Steve Jobs 18%, Elon Musk 17%, Mark Zuckerberg 17%, Oprah Winfrey 15%, Melinda Gates 14%, Sam Walton 13%, Larry Page 12%, Ted Turner 11%",
+   "url": "https://wdsd.iheart.com/content/2022-09-12-americans-say-these-are-the-most-influential-modern-entrepreneurs",
+   "method": "Online poll of 2,000 Americans (sample size and pollster confirmed at uk.news.yahoo.com/americans-named-entrepreneurs-those-whove-160151043.html); entrepreneurs of the last 50 years only",
+   "year": 2022,
+   "kind": "people"
+  },
+  {
+   "name": "Wikipedia pageviews, en.wikipedia user views Dec 2025-Nov 2026, about 100 candidate articles. Business-first people: Jeff Bezos 12.95M, Elizabeth Holmes 10.54M, Elon Musk 8.69M, Jensen Huang 7.82M, Peter Thiel 4.88M, Steve Jobs 4.27M, Sam Altman 4.16M, Ted Turner 2.74M, Larry Ellison 2.62M, Rupert Murdoch 2.54M, Bill Gates 2.41M, Mark Zuckerberg 2.30M, Warren Buffett 2.12M, Walt Disney 2.02M, Howard Hughes 1.95M, Kevin O'Leary 1.90M, John D. Rockefeller 1.62M, Oprah Winfrey 1.45M, Mark Cuban 1.40M, Martha Stewart 1.34M, Larry Page 1.31M, Thomas Edison 1.21M, Richard Branson 1.19M, J. P. Morgan 1.09M, Henry Ford 1.05M, Andrew Carnegie 0.71M, Sam Walton 0.58M. Left out as famous mainly for something else: Dolly Parton 17.2M, Michael Jordan 4.26M, Kylie Jenner 4.0M, Kim Kardashian 3.58M, Jay-Z 2.08M, George Lucas 1.68M.",
+   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Elon_Musk/monthly/2025120100/2026113000",
+   "method": "Wikimedia REST API, 12-month sums per article; ranked 53 business-first figures",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "Google Books Ngram, en-US 2019 corpus, mean frequency 2010-2019: Walt Disney 1.21e-6, Henry Ford 8.85e-7, Steve Jobs 7.19e-7, Bill Gates 5.93e-7, Thomas Edison 4.55e-7, Oprah Winfrey 4.36e-7, John D. Rockefeller 3.55e-7, Warren Buffett 3.47e-7, Andrew Carnegie 3.00e-7, Howard Hughes 2.84e-7, J. P. Morgan 2.83e-7, Martha Stewart 2.42e-7, Mark Zuckerberg 2.29e-7, Rupert Murdoch 1.52e-7, Jeff Bezos 1.47e-7, Elon Musk 1.39e-7, Richard Branson 1.20e-7, Larry Page 9.2e-8, Ted Turner 9.1e-8, Sam Walton 8.0e-8, Mark Cuban 3.4e-8",
+   "url": "https://books.google.com/ngrams/json?content=Walt%20Disney%2CHenry%20Ford%2CSteve%20Jobs%2CBill%20Gates%2CThomas%20Edison%2CWarren%20Buffett%2CElon%20Musk%2CJeff%20Bezos%2CMark%20Zuckerberg%2COprah%20Winfrey%2CAndrew%20Carnegie%2CJohn%20D.%20Rockefeller&year_start=2010&year_end=2019&corpus=en-US-2019&smoothing=0",
+   "method": "Ngram JSON, 3 batches of 12 names (Bill Gates repeated as an anchor), 35 names ranked. Disney, Ford and J. P. Morgan are inflated by company and institution names",
+   "year": 2019,
+   "kind": "people"
+  },
+  {
+   "name": "Baylor survey of 51 business historians (2021 edition, published 2023-26): Henry Ford, John D. Rockefeller, Steve Jobs, Andrew Carnegie, Bill Gates, Thomas Edison, Sam Walton, Jeff Bezos, Walt Disney, J.P. Morgan",
+   "url": "https://english.aaj.tv/news/330458136",
+   "method": "Expert survey; top 3 confirmed at news.web.baylor.edu/news/story/2026/visionaries-who-built-america. Used only to break ties and back the gut-check moves for historical figures",
+   "year": 2021,
+   "kind": "critic"
+  }
+ ],
+ "gut_check": [
+  "Elon Musk",
+  "Steve Jobs",
+  "Bill Gates",
+  "Jeff Bezos",
+  "Mark Zuckerberg",
+  "Warren Buffett",
+  "Henry Ford",
+  "Oprah Winfrey",
+  "Walt Disney",
+  "Thomas Edison",
+  "John D. Rockefeller",
+  "Andrew Carnegie"
+ ],
+ "list": [
+  "Elon Musk|musk|elon",
+  "Bill Gates|gates",
+  "Jeff Bezos|bezos",
+  "Steve Jobs|jobs",
+  "Mark Zuckerberg|zuckerberg|zuck|zuckerburg",
+  "Warren Buffett|buffett|buffet|warren buffet",
+  "Henry Ford|ford",
+  "Walt Disney|disney|walter disney",
+  "Oprah Winfrey|oprah|winfrey",
+  "Thomas Edison|edison|thomas alva edison",
+  "John D. Rockefeller|rockefeller|john d rockefeller|john rockefeller|jd rockefeller",
+  "Mark Cuban|cuban",
+  "Richard Branson|branson",
+  "Andrew Carnegie|carnegie",
+  "Rupert Murdoch|murdoch",
+  "Ted Turner|turner",
+  "Howard Hughes|hughes",
+  "Peter Thiel|thiel",
+  "Sam Altman|altman",
+  "Martha Stewart|stewart|martha",
+  "Larry Ellison|ellison",
+  "Elizabeth Holmes|holmes",
+  "Jensen Huang|huang|jensen",
+  "Larry Page|page"
+ ],
+ "changes_vs_current": "New topic, no current list. Raw average positions over 4 people sources (YouGov fame, OnePoll 2022, Wikipedia pageviews, Ngram; a missing name scores that list's length + 5): Gates 4.50, Bezos 6.00, Musk 6.50, Zuckerberg 8.50, Jobs 8.75, Buffett 10.50, Murdoch 12.25, Disney 13.50, Oprah 14.75, Turner 16.00, Hughes 16.00, Rockefeller 16.75, Thiel 18.75, Altman 19.00, Edison 19.00, Ford 19.25, Cuban 19.75, Stewart 19.75, Ellison 20.00, Holmes 20.00, Branson 20.25, Huang 20.50, Page 21.00, then Soros / J. P. Morgan / O'Leary / Cook / McMahon all at 21.25, Carnegie 24.50, Walton 27.50. Gut-check moves: Musk 3->1 (gut #1, top YouGov fame at 96%, within 2 points of Gates' average). Jobs 5->4, above Zuckerberg (averages almost tied, 8.75 vs 8.5; gut #2, OnePoll #3, Ngram #3). Henry Ford 16->7 (gut #7, Ngram #2, historians #1; YouGov and OnePoll cover only living or modern people, so they cannot rank him lower). Edison 15->10 (gut, Ngram #5, historians #6). Rockefeller 12->11. Carnegie 33->12 (gut, Ngram #9, historians #4; his low pageviews are the only data against him). These moves pushed Murdoch, Turner and Hughes from 7/10/11 to 13-15. Ranks 13-24 follow the raw averages, with ties broken by number of sources (Cuban, with 3, ahead of Stewart). Exclusions: Donald Trump (sitting president; known mainly as a politician now; YouGov's business-figure list does not even include him, though it does list his sons). Donald Trump Jr. and Eric Trump (in YouGov business figures at 94% and 86%, but known mainly through politics and family). Valerie Jarrett and Pedro Sanchez (politicians in YouGov's list). Mike Lindell (YouGov fame #12, single source, known mainly for politics). Celebrities with business lines whose fame comes from something else: Dolly Parton, Michael Jordan, Kim Kardashian, Kylie Jenner, Jay-Z, Rihanna, George Lucas, Jim Henson. Melinda French Gates was left out as a philanthropist rather than a founder. Near misses: Soros, J. P. Morgan, Kevin O'Leary, Tim Cook, Vince McMahon (all 21.25), Sam Walton (27.5, OnePoll #8, historians #7). Coordinator review (second gut check named Cuban and Branson in the top 12). Mark Cuban moved from 18 to 12: YouGov fame 83%, #6 of 18 business-first figures, with popularity 42% (#2); not in OnePoll's top 10; pageviews #25 (1.40M); Ngram #33 (3.4e-8). His raw average of 19.75 already beats Carnegie (24.50) and is close to Edison (19.00) and Ford (19.25), so the data supports a top-12-ish spot. Richard Branson moved from 22 to 13: YouGov fame 70% (#11), popularity 29%; not in OnePoll; pageviews #34 (1.19M); Ngram #21 (1.20e-7). His average of 20.25 also beats Carnegie, but pageviews and Ngram place him mid-pack, so he goes just outside the top 12 rather than above the industrialists. Carnegie drops from 12 to 14: his pageviews (#51, 0.71M) are the people source that puts him lower. Murdoch, Turner and Hughes shift down to 15-17. Tail check: Steve Wozniak avg 27.0 (pageviews 0.95M #41, Ngram #29, not in YouGov or OnePoll). Phil Knight about 30.5 (0.72M, Ngram #34). Sam Walton 27.5 (OnePoll #8 at 13%, but pageviews 0.58M #53, Ngram #26; historians #7). Jack Ma about 33 (0.57M, absent from the other three). None beats the current tail averages: Page 21.0, Huang 20.5, Holmes 20.0, Ellison 20.0. Walton is the first alternate.",
+ "confidence": "medium: the top 6 and the industrialists in the gut check are robust across sources. Ranks 13-24 are a soft mix of 2026 pageview spikes (Holmes, Huang, Thiel, Altman) and older fame, so expect churn. No current general-public poll ranks entrepreneurs of all time. Could not use: Gallup Most Admired (last run 2020 and not specific to business), Harris (no entrepreneur ranking found), Morning Consult's 'America's favorite CEOs 2025' (paywalled, not opened), Google Trends (not fetched). YouGov covers living people only and OnePoll covers modern ones only, so historical figures rest on Ngram, pageviews and the gut check.",
+ "no_data_positions": []
+}

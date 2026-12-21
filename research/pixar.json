@@ -1,82 +1,90 @@
 {
+ "from": 87,
  "sources": [
   {
-   "name": "Rotten Tomatoes editorial, All Pixar Movies Ranked by Tomatometer (31 films, updated Sep 3 2026; page order used)",
-   "url": "https://editorial.rottentomatoes.com/article/all-pixar-movies-ranked-from-best-to-worst/",
-   "method": "critic aggregate",
-   "year": 2026
-  },
-  {
-   "name": "IMDb user ratings via Yahoo UK, Every Pixar film ranked (29 films, includes Elio; ties averaged; no Hoppers or Toy Story 5)",
-   "url": "https://malaysia.news.yahoo.com/every-pixar-film-ranked-worst-best-101136624.html",
-   "method": "fan ratings (IMDb user rating)",
-   "year": 2025
-  },
-  {
-   "name": "YouGov Ratings, Most Popular Pixar Movies in America (Q2 2026; only top 20 read, others scored as 25)",
+   "name": "YouGov Ratings, Pixar movies, US popularity (% positive), Q3 2026, all 21 films YouGov tracks (read via YouGov public-data API): Toy Story 77, Finding Nemo 76, Cars 71, Toy Story 2 71, Monsters Inc 70, Ratatouille 68, The Incredibles 67, Toy Story 3 66, Up 65, A Bug's Life 64, Toy Story 4 62, WALL-E 60, Finding Dory 60, Incredibles 2 59, Cars 2 58, Monsters University 55, Brave 53, Inside Out 53, Coco 53, Cars 3 47, The Good Dinosaur 38. Soul, Luca, Turning Red, Lightyear, Elemental, Inside Out 2, Elio, Hoppers, Toy Story 5 are not tracked (scored 26)",
    "url": "https://yougov.com/en-us/ratings/pixar-movies",
-   "method": "continuous US poll, % positive opinion (popularity, so older and better-known films are favored)",
-   "year": 2026
+   "method": "continuous US opinion poll, ranked by popularity",
+   "year": 2026,
+   "kind": "people"
   },
   {
-   "name": "NPR Pop Culture Happy Hour listener vote (top 10 only; read via WAMC mirror of NPR story, others scored as 15)",
+   "name": "NPR Pop Culture Happy Hour listener vote, 2,500+ votes, up to 3 picks each, 28 eligible films, top 10 published: Inside Out, WALL-E, Finding Nemo, Up, Toy Story = Coco (5.5), The Incredibles, Ratatouille, Monsters Inc, Toy Story 3 (others scored 15)",
    "url": "https://www.wamc.org/2025-07-07/whats-the-best-pixar-movie-heres-what-our-listeners-said",
-   "method": "fan vote, 2,500+ votes, 3 picks each, 28 films",
-   "year": 2025
+   "method": "audience vote (NPR story read via WAMC mirror)",
+   "year": 2025,
+   "kind": "people"
+  },
+  {
+   "name": "US/Canada box office converted to estimated tickets sold (Wikipedia domestic gross / The Numbers average ticket price for release year): Incredibles 2 66.8M, Inside Out 2 57.7M, Finding Nemo 56.3M, Finding Dory 56.2M, Toy Story 52.9M, Toy Story 3 52.6M, Toy Story 2 48.4M, Toy Story 4 47.4M, Monsters Inc 45.2M, Inside Out 42.3M, The Incredibles 42.1M, Toy Story 5 40.0M ($478.8M), Up 39.1M, Cars 37.3M, A Bug's Life 34.7M, Monsters University 33.0M, WALL-E 31.2M, Ratatouille 30.0M, Brave 29.8M, Cars 2 24.1M, Coco 23.5M, Cars 3 17.0M, Good Dinosaur 14.6M, Elemental 14.1M, Hoppers 13.9M ($166.0M), Lightyear 11.2M, Onward 6.7M, Elio 6.1M ($73.0M); Soul/Luca/Turning Red ~0.1M (streaming-first, 2024 token theatrical runs)",
+   "url": "https://en.wikipedia.org/wiki/List_of_Pixar_films",
+   "method": "domestic gross divided by average ticket price (prices from https://www.the-numbers.com/market/)",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "English Wikipedia pageviews, Dec 2025-Nov 2026 (user agents): Toy Story 5 6.04M, Hoppers 3.91M, Toy Story 1.57M, Toy Story 4 1.47M, Cars 1.19M, Toy Story 3 1.12M, Ratatouille 981K, Coco 971K, Toy Story 2 867K, Inside Out 2 849K, Elio 816K, Monsters Inc 800K, Finding Nemo 785K, The Incredibles 761K, WALL-E 757K, Up 731K, A Bug's Life 696K, Elemental 612K, Inside Out 560K (old + renamed article summed), Soul 558K, Brave 547K, Incredibles 2 542K, Luca 516K, Lightyear 505K, Turning Red 500K, Cars 3 478K, Cars 2 474K, Finding Dory 427K, Onward 425K, Monsters University 398K, Good Dinosaur 367K",
+   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Toy_Story/monthly/2025120100/2026113000",
+   "method": "12-month pageview totals per film article",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "Upgraded Points survey of 3,100+ US adults (April 2022), favorite Pixar film by state: Toy Story won 35 states, Finding Nemo 3, WALL-E 3, Monsters Inc 2 (others scored 9)",
+   "url": "https://upgradedpoints.com/news/disney-vs-pixar-american-preferences/",
+   "method": "general-public US poll, ranked by states won",
+   "year": 2022,
+   "kind": "people"
+  },
+  {
+   "name": "Rotten Tomatoes, All Pixar Movies Ranked by Tomatometer (used ONLY to break exact ties: The Incredibles 97% over Ratatouille 96%; Monsters University 80% over Cars 2 40%)",
+   "url": "https://editorial.rottentomatoes.com/article/all-pixar-movies-ranked-from-best-to-worst/",
+   "method": "critic aggregate, tie-break only",
+   "year": 2026,
+   "kind": "critic"
   }
  ],
- "list": [
+ "gut_check": [
   "Toy Story",
-  "Finding Nemo|nemo",
-  "Up",
-  "Toy Story 3",
-  "WALL-E|walle",
-  "Monsters, Inc.|monsters inc",
-  "The Incredibles|incredibles",
-  "Inside Out",
-  "Ratatouille",
-  "Toy Story 2",
-  "Coco",
-  "Toy Story 4",
-  "Incredibles 2",
-  "A Bug's Life|bugs life",
-  "Finding Dory|dory",
-  "Soul",
+  "Finding Nemo",
+  "The Incredibles",
+  "Monsters, Inc.",
   "Cars",
-  "Monsters University",
-  "Inside Out 2",
-  "Turning Red",
-  "Luca",
-  "Onward",
+  "Up",
+  "Inside Out",
+  "Toy Story 3",
+  "Toy Story 2",
+  "Ratatouille",
+  "WALL-E",
+  "Coco"
+ ],
+ "list": [
+  "Toy Story|toy story 1",
+  "Finding Nemo|nemo",
+  "Monsters, Inc.|monsters inc|monsters incorporated|monsters inc.",
+  "Toy Story 3|toy story three",
+  "Toy Story 2|toy story two",
+  "Cars|cars 1",
+  "Toy Story 4|toy story four",
+  "The Incredibles|incredibles|the incredibles 1",
+  "Ratatouille|ratatouile|ratatoullie",
+  "WALL-E|walle|wall e|wall-e",
+  "Up",
+  "Inside Out|inside out 1",
+  "Incredibles 2|the incredibles 2",
+  "Inside Out 2|inside out two",
+  "Coco",
+  "Toy Story 5|toy story five",
+  "A Bug's Life|bugs life|a bugs life|bug's life",
+  "Finding Dory|dory",
+  "Hoppers",
   "Brave",
-  "Cars 3"
+  "Monsters University|monsters u",
+  "Cars 2|cars two",
+  "Elio",
+  "Cars 3|cars three"
  ],
- "avg_rank": [
-  3.12,
-  3.75,
-  6,
-  6.75,
-  7.12,
-  7.5,
-  7.62,
-  7.75,
-  8.25,
-  8.5,
-  8.75,
-  12.5,
-  14.88,
-  15.62,
-  15.62,
-  15.62,
-  16.88,
-  18.62,
-  18.62,
-  19.25,
-  19.38,
-  19.62,
-  20.25,
-  21.88
- ],
- "changes_vs_current": "Top 11 is the same set as before but reshuffled (Toy Story 1, Nemo 2, Up 3, Toy Story 3 4, WALL-E 5; Inside Out falls from 2nd-5th to 8th, Coco rises to 11th). Cars moves up to 17th (YouGov popularity). Dropped: Elemental (it was 24th). Added: Cars 3. Toy Story 5, Hoppers and Elio (2025-26 releases) just miss (about 22.5 avg, rank 26-28) because the IMDb source predates them.",
- "confidence": "medium: 4 independent sources agree on the top 11, but the 12-24 band is noisy. YouGov is popularity, not quality (Cars is 5th there). NPR is top-10 only. Ranker (fan vote) could not be read (Cloudflare block). Toy Story 5 and Hoppers have 1 usable source each, so they are under-counted. RT page order has small oddities (Toy Story 4 listed at 96% above 97% films); page order was used as published."
+ "changes_vs_current": "Re-rank driven by 5 people sources (YouGov US popularity, NPR listener vote, US tickets sold, Wikipedia pageviews, Upgraded Points state poll); Rotten Tomatoes demoted to tie-break only. Raw averages (5 sources): Toy Story 3.1, Finding Nemo 4.7, Monsters Inc 7.8 (5 src), Toy Story 3 7.8 (4 src), Toy Story 2 8.8, Cars 9.2, Toy Story 4 9.4, The Incredibles 9.6, Ratatouille 9.6 (RT tie-break 97 v 96), WALL-E 9.7, Up 10.2, Inside Out 11.4, Incredibles 2 12.2, Inside Out 2 12.4, Coco 12.5, Toy Story 5 12.6, A Bug's Life 13.2, Finding Dory 13.8, Hoppers 15.4, Brave 16.2, Monsters University 17.2, Cars 2 17.2 (RT tie-break), Elio 17.8, Cars 3 18.4 (3 src) | out: Elemental 18.4 (2 src), Good Dinosaur 19.8, Lightyear 20.0, Soul 20.2, Luca 20.6, Turning Red 20.8, Onward 21.2. Moves vs current: Toy Story 1->1 (same); Finding Nemo 2->2 (same); Monsters Inc 6->3 (up: top 5 in YouGov, Upgraded Points 4th, all 5 sources); Toy Story 3 4->4 (same); Toy Story 2 10->5 (up: YouGov 4th, 7th in tickets, 9th pageviews; was held down by critic/IMDb sources); Cars 17->6 (up: YouGov 3rd, pageviews 5th, gut-check pick; previous list leaned on critics); Toy Story 4 12->7 (up: tickets 8th, pageviews 4th, YouGov 11th); The Incredibles 7->8 (down 1); Ratatouille 9->9 (same); WALL-E 5->10 (down: NPR 2nd and Upgraded Points 3rd, but YouGov 12th, tickets 17th, pageviews 15th); Up 3->11 (down: NPR 4th but YouGov 9th, tickets 13th, pageviews 16th; Upgraded Points says no state picked it); Inside Out 8->12 (down: NPR 1st but YouGov only 18th, pageviews 19th; kept at 12 per gut check); Incredibles 2 13->13 (same; #1 in tickets); Inside Out 2 19->14 (up: #2 in tickets, #10 pageviews); Coco 11->15 (down: gut-check pick but YouGov 19th and tickets 21st put it lower, so not moved up); A Bug's Life 14->17; Finding Dory 15->18; Brave 23->20; Monsters University 18->21; Cars 3 24->24. Added: Toy Story 5 at 16 (June 2026, $478.8M domestic, #1 pageviews by far; not yet in YouGov or NPR); Hoppers at 19 (March 2026, $166.0M, #2 pageviews); Cars 2 at 22 (YouGov 15th, tickets 20th); Elio at 23 (pageviews 11th, but weak box office). Dropped: Soul (was 16, now 28), Turning Red (was 20, now 30), Luca (was 21, now 29), Onward (was 22, now 31): YouGov doesn't track them, NPR top 10 omits them, tiny ticket sales because they went to Disney+ first, and middling pageviews. Gut-check result: 11 of 12 gut picks are in the top 12; Coco sits at 15 because two people sources rank it lower.",
+ "confidence": "medium: the top 12 is solid (every film there is backed by 4-5 people sources and matches 11 of the 12 gut-check picks), but the order within 3-12 is close (averages 7.8-11.4). Tail spots 13-24 are noisier. Recent films lean on box office and pageviews; pageviews strongly favor 2026 releases (Toy Story 5, Hoppers). The Soul, Luca and Turning Red drops partly come from streaming-first releases having no box office; they could sit at 22-24 if Disney+ data were available. Sources I could not open: IMDb (403, so no vote counts), Nielsen/Disney+ year-end streaming lists (Hollywood Reporter paywall redirect, TV Insider 403), Box Office Mojo/The Numbers Pixar pages (404 or wrong brand). No YouGov, Morning Consult or OnePoll favorite-Pixar poll exists that I could find. A Talker Research 2025 all-time-favorite-movie poll (2,000 US adults) puts Toy Story as the only Pixar entry (16th overall, 11%), which supports Toy Story at #1. YouGov UK Q3 2026 has a similar order (not used, not US).",
+ "no_data_positions": []
 }

@@ -1,82 +1,104 @@
 {
+ "from": 87,
  "sources": [
   {
-   "name": "ESPN, NBA 75th Anniversary Team ranked 1-76 (expert panel, voted on head-to-head matchups; panel size not stated)",
-   "url": "https://africa.espn.com/nba/story/_/id/33297498/the-nba-75th-anniversary-team-ranked-where-76-basketball-legends-check-our-list",
-   "method": "expert panel",
-   "year": 2022
+   "name": "YouGov Ratings, all-time sports personalities, US, Q3 2026, ranked by fame (share who have heard of them); NBA players only, ties by popularity. Read via the page and its public-data API (top 1000 entities): Jordan 94% fame/72% pop, Shaq 92/72, Kobe 92/67, LeBron 92/55, Magic 89/62, Barkley 82/56, Rodman 82/36, Curry 80/54, Bird 79/57, Kareem 79/57, Wilt 74/53, Durant 73/42, Pippen 72, Ewing 68, Erving 66, Odom 65, Reggie Miller 64, Wade 64, Carmelo 64, Isiah Thomas 62, Karl Malone 62, Iverson 61, Harden 61, Bill Russell 60, Kyrie 59, Bronny 59, Hakeem 56, Duncan 55, Tatum 55, Jokic 53, Giannis 50, Luka 50, Oscar Robertson 49, Wembanyama 48, Elgin Baylor 46. Jerry West, Moses Malone and Yao Ming not in the set.",
+   "url": "https://yougov.com/en-us/ratings/all-time-sports-personalities?sortBy=fame",
+   "method": "YouGov Ratings fame/popularity, continuous US panel",
+   "year": 2026,
+   "kind": "people"
   },
   {
-   "name": "Sports Illustrated, 50 Greatest NBA Players of All Time (SI staff)",
-   "url": "https://www.si.com/nba/2016/02/08/50-greatest-nba-players-all-time",
-   "method": "expert staff ranking",
-   "year": 2016
+   "name": "Wikipedia pageviews, en.wikipedia user agent, Dec 2025 to Nov 2026, 57 NBA player articles checked: LeBron 6.75M, Wembanyama 5.99M, Jordan 4.26M, Shaq 3.28M, Kobe 3.15M, Curry 2.92M, SGA 2.22M, Giannis 2.13M, Durant 2.05M, Luka 1.90M, Magic 1.87M, Rodman 1.80M, Kareem 1.79M, Harden 1.73M, Bird 1.61M, Kawhi 1.58M, Jokic 1.49M, Wilt 1.45M, Carmelo 1.35M, Barkley 1.28M, Duncan 1.19M, Kyrie 1.15M, Iverson 1.08M, Tatum 1.07M, Wade 1.01M, Ewing 0.97M, Karl Malone 0.91M, Pippen 0.90M, Bill Russell 0.77M, Oscar Robertson 0.32M",
+   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Michael_Jordan/monthly/2025120100/2026113000",
+   "method": "Wikimedia REST API, 12 months of views summed",
+   "year": 2026,
+   "kind": "people"
   },
   {
-   "name": "ClutchPoints, 50 Greatest NBA Players (Omar Guerrero)",
-   "url": "https://clutchpoints.com/nba/nba-stories/updating-ranking-the-50-greatest-players-nba",
-   "method": "single-writer ranking",
-   "year": 2024
+   "name": "Business Insider / SurveyMonkey poll, greatest NBA player of all time (1,082 US respondents, 747 named a player): Jordan 66%, LeBron 10.4%, Bird 4.0%, Wilt 3.5%, Shaq 2.7%, Kobe 2.3%, Kareem 2.1%, Curry 2.0%, Bill Russell 0.9%, Magic 0.9% (as reported by Maxim; BI original could not be opened)",
+   "url": "https://maxim.com/sports/michael-jordan-voted-basketballs-goat-2019-3",
+   "method": "online general-public poll, open question",
+   "year": 2019,
+   "kind": "people"
   },
   {
-   "name": "Complex, 30 Best NBA Players of All Time (4 authors)",
-   "url": "https://www.complex.com/sports/a/adam-caparell/best-nba-players-of-all-time-ranked",
-   "method": "staff ranking",
-   "year": 2026
+   "name": "Harris Poll #83, greatest basketball player (2,368 US adults, Sept 2015): 1 Jordan, 2 Wilt Chamberlain, 3 LeBron, 4 Bill Russell, 5 Kareem (2009 edition: Jordan, Magic, Bird, Wilt, Russell)",
+   "url": "https://prnewswire.com/news-releases/he-shoots-he-scores-americans-still-see-michael-jordan-as-the-greatest-sports-star-of-all-time-300197664.html",
+   "method": "online general-public poll",
+   "year": 2015,
+   "kind": "people"
+  },
+  {
+   "name": "YouGov, greatest athlete of all time head-to-head (1,643 US panelists incl. 722 sports fans, Mar 2021): Jordan 78% win rate (tied 1st overall), Kareem 73% (3rd), Magic and Kobe also top 10 (Magic 2nd, Kobe 3rd among basketball fans); LeBron outside top 10 overall but 1st among Millennials (82%)",
+   "url": "https://yougov.com/en-us/articles/35391-greatest-athlete-all-time-according-americans",
+   "method": "paired-comparison online poll",
+   "year": 2021,
+   "kind": "people"
+  },
+  {
+   "name": "YouGov Ratings, contemporary basketball players, US, Q3 2026 (cross-check only, not averaged since it omits retired players): fame LeBron 92%, Curry 80%, Durant 73%, Harden 61%, Bronny 59%, Kyrie 59%, Tatum 55%, Butler 54%, Jokic 53%, Westbrook 53%, Anthony Edwards 51%",
+   "url": "https://yougov.com/en-us/ratings/contemporary-basketball-players?sortBy=fame",
+   "method": "YouGov Ratings fame",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "YouGov, favourite current NBA player among US NBA fans (July 2022; cross-check only): LeBron 28%, Curry 28%, Durant 19%, Giannis 12%, Harden 11%, Westbrook 10%, Kawhi 9%, Kyrie 9%, Luka 8%",
+   "url": "https://yougov.com/articles/47148-favourite-basketball-players-among-nba-fans-in-the-uk-and-us",
+   "method": "online poll of US NBA fans",
+   "year": 2022,
+   "kind": "people"
+  },
+  {
+   "name": "Ipsos, greatest NBA player of all time (1,006 US adults, May 2016): Jordan 46% (54% of NBA fans); LeBron next among 18-34s, no other figures given (cross-check only)",
+   "url": "https://www.ipsos.com/en-us/his-airness-still-reigns-supreme",
+   "method": "online general-public poll",
+   "year": 2016,
+   "kind": "people"
   }
  ],
+ "gut_check": [
+  "Michael Jordan",
+  "LeBron James",
+  "Kobe Bryant",
+  "Shaquille O'Neal",
+  "Magic Johnson",
+  "Larry Bird",
+  "Stephen Curry",
+  "Kareem Abdul-Jabbar",
+  "Kevin Durant",
+  "Wilt Chamberlain",
+  "Dennis Rodman",
+  "Allen Iverson"
+ ],
  "list": [
-  "Michael Jordan|mj",
-  "LeBron James|lebron|king james|bron",
-  "Kareem Abdul-Jabbar|kareem",
-  "Magic Johnson|magic",
-  "Wilt Chamberlain|wilt",
-  "Larry Bird|bird",
-  "Bill Russell",
-  "Kobe Bryant|kobe",
-  "Tim Duncan|duncan",
-  "Shaquille O'Neal|shaq",
-  "Oscar Robertson|big o",
-  "Hakeem Olajuwon|hakeem|the dream",
-  "Jerry West|the logo",
-  "Moses Malone",
-  "Stephen Curry|steph|curry",
-  "Kevin Durant|kd|durant",
-  "Karl Malone|the mailman",
-  "Julius Erving|dr j",
-  "Elgin Baylor",
+  "Michael Jordan|mj|jordan|air jordan|his airness",
+  "LeBron James|lebron|king james|bron|lbj",
+  "Kobe Bryant|kobe|black mamba|mamba|bryant",
+  "Shaquille O'Neal|shaq|shaquille oneal|shaquille o neal|o'neal|oneal|diesel",
+  "Kareem Abdul-Jabbar|kareem|abdul-jabbar|kareem abdul jabbar|abdul jabbar|lew alcindor|cap",
+  "Magic Johnson|magic|earvin johnson|earvin magic johnson",
+  "Stephen Curry|steph|curry|steph curry|stephen curry|chef curry",
+  "Wilt Chamberlain|wilt|chamberlain|wilt the stilt",
+  "Larry Bird|bird|larry legend",
+  "Dennis Rodman|rodman|the worm|worm",
+  "Kevin Durant|kd|durant|slim reaper",
   "Charles Barkley|barkley|sir charles|chuck",
-  "David Robinson|the admiral",
-  "Dirk Nowitzki|dirk",
-  "Kevin Garnett|kg",
-  "Isiah Thomas|isiah|zeke"
+  "James Harden|harden|the beard",
+  "Carmelo Anthony|melo|carmelo",
+  "Patrick Ewing|ewing",
+  "Dwyane Wade|wade|d wade|dwade|dwayne wade|flash",
+  "Allen Iverson|iverson|ai|the answer|a.i.",
+  "Scottie Pippen|pippen|scottie|scotty pippen|pip",
+  "Kyrie Irving|kyrie|irving|uncle drew",
+  "Bill Russell|russell|bill russel",
+  "Karl Malone|the mailman|mailman",
+  "Tim Duncan|duncan|timmy|big fundamental|the big fundamental",
+  "Nikola Jokic|jokic|nikola jokić|jokić|joker|the joker",
+  "Jayson Tatum|tatum|jt|jason tatum"
  ],
- "avg_rank": [
-  1,
-  2.75,
-  3.25,
-  4.75,
-  5.5,
-  7,
-  7.5,
-  8,
-  9.75,
-  11,
-  11.5,
-  14,
-  14.75,
-  15,
-  16,
-  19,
-  19,
-  19,
-  19.25,
-  21.75,
-  24,
-  24.5,
-  24.75,
-  25
- ],
- "changes_vs_current": "Dropped Nikola Jokic and Giannis Antetokounmpo (only the 2024 and 2026 lists have them; ESPN 2022 and SI 2016 omit or predate them, which penalizes both: Jokic avg 43.5, Giannis 32.0). Added Charles Barkley and Isiah Thomas. Curry slides from 11th to 15th, Bill Russell and Kobe move up a few spots, Larry Bird to 6th. Ties at 19.0 (Durant, Karl Malone, Erving) broken by median rank.",
- "confidence": "medium. All 4 sources list every item in the top 15 and the top ~10 order is very stable across them. Weaknesses: only 2 of the 4 are real expert panels (ESPN, SI); ClutchPoints and Complex are writer lists. Two sources are stale (SI 2016, ESPN 2022), so active stars (Jokic, Giannis, Curry, Durant) are underrated; ranks 16-24 are within about 1 point of each other, so treat them as a cluster. I could not read a large fan vote: Ranker returns 401 and the Athletic's NBA 75 is paywalled. Cross-check only (not in the average): The Athletic's 2024 poll of 133 NBA players (via CBS Sports) had Jordan 45.9%, LeBron 42.1%, Kobe 9.8%, which is consistent with the top 3 here. ESPN's 2016 #NBArank top 10 (same outlet as source 1) also agrees."
+ "changes_vs_current": "Re-rank driven by people sources (old list used only critic/expert rankings). Average position across 5 averaged people sources (YouGov all-time fame among NBA players, Wikipedia pageviews, BI/SurveyMonkey 2019 GOAT poll, Harris 2015, YouGov 2021 GOAT head-to-head; missing = list length + 5): Jordan 1.4, LeBron 3.8, Kobe 5.5, Shaq 6.0, Kareem 7.4, Magic 7.8, Curry 8.2, Wilt 8.8, Bird 9.2, Rodman 10.6, Durant 11.0, Barkley 12.8, Harden 14.2, Carmelo 14.4, Ewing 15.8, Wade 16.2, Pippen 16.6, Iverson 16.6, Bronny James 16.6, Kyrie 17.0, Russell 17.5, Karl Malone 18.0, Duncan 18.2, Jokic 18.4, Tatum 19.0; next out Erving 19.2, Westbrook 19.8, Giannis 20.0, Garnett 20.2, Howard 20.2, Nash 20.4, Wembanyama 20.4, Reggie Miller 20.8, Isiah Thomas 20.8, Luka 20.8, Hakeem 21.0. MOVES: Michael Jordan 1 -> 1 (unchanged). LeBron James 2 -> 2 (unchanged). Kobe Bryant 8 -> 3 (YouGov fame 92%, #5 pageviews, top 6 in two GOAT polls). Shaquille O'Neal 10 -> 4 (YouGov fame 92%, highest NBA popularity 72%, #4 pageviews). Kareem Abdul-Jabbar 3 -> 5 (strong in GOAT polls, weaker fame/pageviews). Magic Johnson 4 -> 6. Stephen Curry 15 -> 7 (YouGov fame 80%, #6 pageviews, #8 in BI poll). Wilt Chamberlain 5 -> 8. Larry Bird 6 -> 9. Kevin Durant 16 -> 11 (fame 73%, #9 pageviews). Charles Barkley 20 -> 12 (fame 82%, popularity 56%). Bill Russell 7 -> 20 (Harris #4 and BI #9, but fame only 60% and #41 of 57 in pageviews). Karl Malone 17 -> 21. Tim Duncan 9 -> 22 (fame 55%, #25 pageviews). ADDED: Dennis Rodman at 10 (fame 82%, #12 pageviews; gut check), James Harden 13, Carmelo Anthony 14, Patrick Ewing 15, Dwyane Wade 16, Allen Iverson 17 (gut check; tied with Pippen at 16.6, tie broken by gut check, both sources put him around 22-27 so not moved higher), Scottie Pippen 18, Kyrie Irving 19, Nikola Jokic 23, Jayson Tatum 24. DROPPED: Oscar Robertson (11; avg 30.2, fame 49%, pageviews #56), Hakeem Olajuwon (12; avg 21.0, fame 56%), Jerry West (13; not in YouGov set, pageviews #45, avg 31.4), Moses Malone (14; not in YouGov set, pageviews #54, avg 33.2), Julius Erving (18; avg 19.2, just out at #25 equivalent), Elgin Baylor (19; avg 31.6), David Robinson (21; avg 27.0), Dirk Nowitzki (22; avg 24.4), Kevin Garnett (23; avg 20.2), Isiah Thomas (24; avg 20.8). EXCLUSIONS: Bronny James (avg 16.6, would be ~19) left off because his fame comes from being LeBron's son, not from his NBA play, and the topic is all-time; Lamar Odom (YouGov fame 65%, no pageview check) left off for the same reason (fame from reality TV). Giannis (avg 20.0), Luka (20.8), Wembanyama (20.4, #2 in pageviews but only 48% fame) and SGA (22.4) land just outside the 24 on public data. Gut check: all 12 gut-check names are in the top 17; Iverson (17) is the only one below #12 and both averaged sources rank him lower, so he stays.",
+ "confidence": "medium: top 9 is solid (every one has 3-5 people sources and they agree), and Jordan/LeBron/Kobe/Shaq/Curry ordering matches both fame and pageviews. Ranks 13-24 rest on only two people sources (YouGov fame and pageviews) and sit within ~3 points of each other, with Erving, Giannis, Westbrook, Garnett and Wembanyama just outside; treat that band as a cluster. The GOAT polls are dated (2015, 2019, 2021) and favor retired greats; pageviews favor current players (Wembanyama #2). YouGov 'Isaiah Thomas' entry (62% fame) assumed to be Isiah Thomas of the Pistons. Could not open: Business Insider original (used Maxim's report), Statista (403), Ranker (401), Google Trends; no recent US-adult open-ended poll for all-time NBA players found.",
+ "no_data_positions": []
 }
