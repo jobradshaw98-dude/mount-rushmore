@@ -1,0 +1,102 @@
+{
+ "topic": {
+  "name": "Arcade Games",
+  "note": "anything you would play at an arcade",
+  "cat": "play",
+  "from": 87
+ },
+ "sources": [
+  {
+   "name": "OLBG 'most iconic arcade games' poll (n=2,000, pick up to 3; appears UK-based, year not stated): Pac-Man 36%, Space Invaders 27%, Mario Bros 16%, Pinball 16%, Tetris 15%, Fruit machines 14%, Slot machines 12%, Donkey Kong 9%, Street Fighter 9%, Air hockey 9%, Mortal Kombat 8%, Asteroids 6%, Ms. Pac-Man 6%, Claw crane 5%, Pong 5%, Whack-a-mole 5%, Tekken 3%, Basketball hoop shooting 3%, Frogger 3% ... DDR 2%, Defender 2%, NBA Jam 2%, Centipede 2%, Gauntlet 1%. Galaga and Skee-Ball were not offered.",
+   "url": "https://www.olbg.com/blogs/most-popular-arcade-games",
+   "method": "Ranked by % selecting; fruit/slot machines excluded as gambling machines, not US arcade games",
+   "year": 2024,
+   "kind": "people"
+  },
+  {
+   "name": "94% word game, 'An arcade game' (answers ranked by % of polled players, free recall): Pac-Man 52%, Pinball 13%, Donkey Kong 9%, Space Invaders 5%, Tetris 5%, Air hockey 4%, Skee ball 4%, Frogger 2%",
+   "url": "https://alltheapps.net/table/94-percent/an-arcade-game-94-solution-and-answers/",
+   "method": "Free-recall survey percentages",
+   "year": 2016,
+   "kind": "people"
+  },
+  {
+   "name": "Wikipedia pageviews, en, user, Dec 2025-Nov 2026: Tetris 643,529; Pac-Man 553,591; Street Fighter II 321,206; Mortal Kombat (1992) 268,883; Pong 240,986; Space Invaders 233,711; Donkey Kong (1981) 219,753; Ms. Pac-Man 163,359; Pinball 123,796; Q*bert 114,300; DDR 113,754; Frogger 111,472; Galaga 104,964; Asteroids 93,576; Gauntlet 85,152; Dig Dug 79,564; Whac-A-Mole 78,219; Time Crisis 63,771; Paperboy 60,543; Centipede 60,086; Claw machine 51,868; NBA Jam 49,840; Missile Command 47,622; Rampage 46,560; Simpsons arcade 40,102; Skee-Ball 36,253; Defender 29,217; Air hockey 29,016; Big Buck Hunter 13,452; Stacker 5,982",
+   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Pac-Man/monthly/2025120100/2026113000",
+   "method": "12-month sum of user pageviews per article (same URL pattern per article)",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "Stacker 'most popular arcade games' by cabinet sales/revenue (inflation-adjusted): Space Invaders 360k cabinets/$8.8B, Pac-Man 400k/$8.4B, Street Fighter II 200k/$4.75B, Ms. Pac-Man 125k/$3.3B, NBA Jam 20k/$2.3B, Defender 60k/$2.1B, Asteroids 100k/$1.8B, Mortal Kombat 24k/$949M, Pole Position, Missile Command",
+   "url": "https://stacker.com/entertainment/high-scores-replaying-10-most-popular-arcade-games",
+   "method": "Order as listed (inflation-adjusted revenue)",
+   "year": 2024,
+   "kind": "people"
+  },
+  {
+   "name": "M&P Amusement 'Top 20 most popular arcade games' ranked by total monthly search volume (2024; volumes not shown): Galaga, Pac-Man, Mortal Kombat, Donkey Kong, Space Invaders, The Simpsons, NBA Jam, Rampage, Centipede, DDR, Gauntlet, Asteroids, Defender, TMNT, House of the Dead, Frogger, Time Crisis, X-Men, Pong, 1942",
+   "url": "https://mpamusement.com/blogs/blog/the-top-20-most-popular-arcade-games-today",
+   "method": "Search-interest order as published (video cabinets only)",
+   "year": 2024,
+   "kind": "people"
+  },
+  {
+   "name": "RePlay Magazine reader poll 'favorite classic video game' (2020): Ms. Pac-Man ~14%, Galaga ~11%, Donkey Kong and Pac-Man ~7% each; multi-vote group Asteroids, Daytona USA, Double Dragon, Galaxian, Mortal Kombat, Mr. Do!; single-vote group incl. Centipede, Defender, Dig Dug, Frogger, Pong, Space Invaders, Street Fighter",
+   "url": "https://www.replaymag.com/your-favorite-classic-video-game-ever-is/",
+   "method": "Ranked; unordered groups given their average position",
+   "year": 2020,
+   "kind": "people"
+  },
+  {
+   "name": "StudyFinds consensus of 10 editorial lists: Pac-Man, Donkey Kong, Space Invaders, Street Fighter II, Mortal Kombat",
+   "url": "https://studyfinds.com/best-arcade-games/",
+   "method": "Tie-break reference only",
+   "year": 2024,
+   "kind": "critic"
+  }
+ ],
+ "gut_check": [
+  "Pac-Man",
+  "Skee-Ball",
+  "Pinball",
+  "Air Hockey",
+  "Galaga",
+  "Ms. Pac-Man",
+  "Donkey Kong",
+  "Claw Machine",
+  "Whac-A-Mole",
+  "Street Fighter II",
+  "Space Invaders",
+  "Mortal Kombat"
+ ],
+ "list": [
+  "Pac-Man|pacman|pac man",
+  "Pinball|pinball machine|pin ball",
+  "Donkey Kong|donkey kong arcade|dk",
+  "Space Invaders|space invader|invaders",
+  "Galaga|galaga arcade",
+  "Ms. Pac-Man|ms pac-man|ms pacman|ms. pacman|ms pac man|mrs pac-man|mrs pacman|miss pac-man",
+  "Mortal Kombat|mk|mortal combat|mortal kombat 2",
+  "Air Hockey|airhockey|air-hockey",
+  "Skee-Ball|skeeball|skee ball|ski ball|skiball|skee-ball",
+  "Street Fighter II|street fighter|street fighter 2|sf2|street fighter ii",
+  "Tetris|tetris arcade",
+  "Claw Machine|claw|claw game|crane game|crane machine|claw crane|crane",
+  "Whac-A-Mole|whack-a-mole|whack a mole|whac a mole|whackamole",
+  "Asteroids|asteroid",
+  "Frogger|froger",
+  "Pong|pong arcade",
+  "Dance Dance Revolution|ddr|dance dance|dance game",
+  "Centipede|centipede arcade",
+  "NBA Jam|nba jam arcade",
+  "Mario Bros.|mario bros|mario brothers|super mario bros|mario",
+  "Basketball Hoops|basketball|pop-a-shot|pop a shot|hoop shot|hoops|basketball game|hoop fever",
+  "Defender|defender arcade",
+  "Dig Dug|digdug",
+  "Gauntlet|gauntlet arcade"
+ ],
+ "changes_vs_current": "New topic, no current list. Raw average positions (6 people sources; missing = list length + 5): Pac-Man 1.9, Space Invaders 5.8, Donkey Kong 6.4, Mortal Kombat 7.4, Ms. Pac-Man 10.3, Asteroids 10.6, Street Fighter II 11.3, Tetris 13.2, Galaga 13.3, Pong 13.7, Pinball 13.8, Frogger 14.2, DDR 16.3, Centipede 16.8, NBA Jam 17.0, Defender 17.2, Gauntlet 18.7, Whac-A-Mole 18.7, Air Hockey 19.0, Claw Machine 19.0, Dig Dug 20.3, Double Dragon 20.6, Rampage 20.8, The Simpsons 20.8, Mario Bros. 20.8, Time Crisis 21.2, Q*bert 21.2, Tempest 21.3, Missile Command 21.5 ... Skee-Ball 23.3. Structural bias: 3 of 6 sources (Stacker sales, M&P search list, RePlay poll) cover video cabinets only, so physical/redemption games get the missing penalty there; the two general-public polls (94% free recall, OLBG) are the most direct evidence for 'name an arcade game'. Gut-check moves: Pinball 11->2 (94% free recall #2 at 13%, OLBG #4 at 16%; penalised only by video-only lists). Air Hockey 19->8 (94% #6, OLBG #8 at 9%, above Mortal Kombat and Ms. Pac-Man there). Skee-Ball 39->9 (94% #7 tied with air hockey at 4%; not offered in OLBG's UK-leaning option list, excluded by video-only lists; a staple of US arcades and the gut check's #2, so placed after air hockey rather than higher given thin data). Galaga 9->5 (M&P search #1, RePlay #2, gut check; was absent from OLBG's options, so the missing penalty is artificial). Claw Machine 20->12 (OLBG 5%, above Pong and Whac-A-Mole; pageviews 51.9k above many cabinets). Whac-A-Mole 18->13 (OLBG 5%, 78k pageviews). Asteroids 6->14 and Pong 10->16 moved down to make room: neither is in the gut check, both lean on older-skew sales/pageview data. Tetris kept at 11 (94% #5, OLBG #5, top pageviews) though not primarily an arcade title. Mario Bros. placed 20 (OLBG #3 at 16% but single source). Basketball Hoops added at 21 (OLBG 3%, US arcade staple; single source). Merges: Street Fighter/Street Fighter II; Mortal Kombat series into one line. Exclusions: fruit machines and slot machines (UK/casino gambling machines, not US arcade games); Tekken, Guitar Hero, Double Dragon, Q*bert, Rampage, The Simpsons, Time Crisis, Missile Command, Tempest just missed the 24.",
+ "confidence": "medium: Pac-Man at #1 is unanimous; the video-game core (Donkey Kong, Space Invaders, Ms. Pac-Man, Galaga, Mortal Kombat, Street Fighter II) is well supported. The placement of physical/redemption games (Skee-Ball, air hockey, claw, Whac-A-Mole, basketball) relies mainly on the 94% free-recall game and the UK-leaning OLBG poll plus the gut check; no US poll covering them was found. Could not open: the 2011 KontrolFreek/IBOPE Zogby US poll (n=843; secondary snippets say top 10 Pac-Man, Donkey Kong, Space Invaders, Asteroids, Frogger, Ms. Pac-Man, Centipede, Pong, Mortal Kombat, Galaga; gamingnexus/digitalchumps/destructoid blocked, arcadeheroes page confirmed only Pac-Man #1), Ranker crowd list (401), HowStuffWorks best-selling list (403), Statista best-selling chart (403), Wikipedia best-selling arcade list (404). No YouGov, Talker Research, or Dave & Buster's game-level poll exists that I could find; Google Trends not accessible.",
+ "no_data_positions": []
+}

@@ -1,0 +1,81 @@
+{
+ "topic": {
+  "name": "Rivers",
+  "note": "famous rivers of the world",
+  "cat": "places",
+  "from": 87
+ },
+ "sources": [
+  {
+   "name": "Wikipedia pageviews, en.wikipedia, last 60 days (22 Oct to 20 Dec 2026), 49 river articles. Danube 112,940; Mississippi River 107,854; Nile 96,685; Rhine 67,485; Ganges 64,575; Amazon River 59,600; Congo River 54,159; River Thames 53,223; Yangtze 50,035; Rio Grande 49,513; Yellow River 47,325; Hudson River 46,286; Colorado River 46,194; Volga 46,042; Ohio River 44,466; Missouri River 42,662; Euphrates 39,235; Indus River 34,902; Jordan River 34,418; Mekong 30,861; Columbia River 29,927; Los Angeles River 27,055; Seine 26,147; Potomac River 25,952; Tigris 24,775; Snake River 16,452. Styx (41,665) excluded as mythological.",
+   "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=pageviews&pvipdays=60&redirects=1&titles=Mississippi%20River|Nile|Danube",
+   "method": "Batched MediaWiki pageviews API, 60-day sum, ranked. The REST 12-month endpoint was rate-limited (429).",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "Google Books Ngram, en-US-2019 corpus, mean frequency 2010-2019 (per billion). Composite score: 'X River' for every river, plus 'the X' only where the name is unambiguous. Mississippi 5,852 (incl. 'the Mississippi' 4,011); Hudson 3,005; Nile 2,257; Potomac 1,852; Rio Grande 1,724; Rhine 1,372; Colorado River 1,165; Thames 1,140; Red River 852; Danube 848; Euphrates 826; Columbia River 720; Seine 694; Ohio River 673; Yangtze 604; Mekong 568; Missouri River 537; Jordan River 497; Ganges 454; Volga 423; Yellow River 368; Snake River 329; Amazon River only 144.",
+   "url": "https://books.google.com/ngrams/json?content=Mississippi+River,the+Mississippi,the+Nile,Amazon+River&year_start=2010&year_end=2019&corpus=en-US-2019&smoothing=0",
+   "method": "For ambiguous names (Amazon, Congo, Ohio, Colorado, Missouri, Jordan, Columbia, Niger), 'the X' was dropped because it also counts the company, country or state. This leaves Amazon and Congo far too low.",
+   "year": 2019,
+   "kind": "people"
+  },
+  {
+   "name": "Sporcle quiz-taker recall: % of players who typed each river. 'Longest Rivers of the World' map quiz (439,799 plays): Nile 96.5, Amazon 93.3, Mississippi 91, Danube 71.3, Yellow 67.8, Rio Grande 63.1, Congo 59.4, Missouri 59.1, Yangtze 57.8, Volga 54.5, Niger 50.5, Yukon 46.2, Mekong 43.8, Indus 40.6. 'Major US Rivers on a Map' (66,822 plays): Mississippi 98, Missouri 86.7, Colorado 81.7, Rio Grande 78.7, Ohio 75.8, Hudson 74.9, Snake 55.6, Columbia 54.9, Tennessee 49.2, Arkansas 45.2, Sacramento 38.9.",
+   "url": "https://www.sporcle.com/games/g/longestrivers/results",
+   "method": "Both quizzes merged into one recall list, taking each river's higher % (US quiz: https://www.sporcle.com/games/jevinus/major-us-rivers-map/results). Neither quiz includes the Thames, Rhine, Seine, Ganges, Euphrates, Potomac or Jordan, so those get the missing-item penalty.",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "WorldAtlas '10 Most Famous Rivers in the World': Amazon, Nile, Ganges, Mississippi, Thames, Murray, Orinoco, St. Lawrence, Danube, Mekong",
+   "url": "https://www.worldatlas.com/rivers/10-most-famous-rivers-in-the-world.html",
+   "method": "Editorial list, used only to break ties (supports moving the Amazon and Thames up).",
+   "year": 2024,
+   "kind": "critic"
+  }
+ ],
+ "gut_check": [
+  "Mississippi",
+  "Nile",
+  "Amazon",
+  "Missouri",
+  "Colorado",
+  "Hudson",
+  "Ohio",
+  "Rio Grande",
+  "Thames",
+  "Danube",
+  "Seine",
+  "Yangtze"
+ ],
+ "list": [
+  "Mississippi River|mississippi|the mississippi|mississipi|missisippi",
+  "Nile|nile river|the nile|river nile",
+  "Amazon River|amazon|the amazon",
+  "Danube|danube river|the danube|river danube|blue danube",
+  "Rio Grande|rio grande river|the rio grande|rio bravo",
+  "Hudson River|hudson|the hudson",
+  "Colorado River|colorado|the colorado",
+  "Ohio River|ohio|the ohio",
+  "Yangtze|yangtze river|the yangtze|chang jiang|changjiang|yangzi|yangtze kiang",
+  "Missouri River|missouri|the missouri|big muddy",
+  "Thames|river thames|thames river|the thames",
+  "Yellow River|yellow|huang he|huang ho|the yellow river",
+  "Rhine|rhine river|the rhine|river rhine|rhein",
+  "Columbia River|columbia|the columbia",
+  "Volga|volga river|the volga",
+  "Congo River|congo|the congo|zaire river|zaire",
+  "Mekong|mekong river|the mekong",
+  "Ganges|ganges river|the ganges|river ganges|ganga",
+  "Euphrates|euphrates river|the euphrates",
+  "Potomac River|potomac|the potomac",
+  "Seine|seine river|the seine|river seine",
+  "Jordan River|jordan|the jordan|river jordan",
+  "Snake River|snake|the snake",
+  "Indus|indus river|the indus"
+ ],
+ "changes_vs_current": "New topic, no current list. Raw average positions over 3 people sources (pageviews / ngram / Sporcle; missing = list length + 5, which is 54/54/35): Mississippi 1.3 [2,1,1]; Nile 2.7 [3,3,2]; Danube 6.7 [1,10,9]; Rio Grande 7.0 [10,5,6]; Hudson 7.3 [12,2,8]; Colorado 8.3 [13,7,5]; Ohio 12.0 [15,14,7]; Yangtze 12.0 [9,15,12]; Missouri 12.3 [16,17,4]; Yellow 14.7 [11,23,10]; Amazon 15.0 [6,36,3]; Rhine 15.0 [4,6,missing]; Columbia 15.7; Volga 17.0; Thames 17.0 [8,8,missing]; Congo 18.7; Mekong 18.7; Ganges 20.0; Euphrates 21.0; Potomac 21.0; Seine 23.7 [23,13,missing]; Jordan 24.3; Snake 24.7; Indus 25.3; Red River 25.7; Tigris 27.7; Tennessee 28.0; Niger 29.0; Arkansas 29.7. Gut-check moves: (1) Amazon 11 -> 3. Its ngram rank (36) is an artifact of dropping the ambiguous 'the Amazon'; pageviews put it 6th, Sporcle 3rd, and WorldAtlas 1st. (2) Thames 15 -> 11. Its only weak position is the missing-item penalty, because neither Sporcle quiz included it; pageviews and ngram both put it 8th. Seine kept at 21 because pageviews (23) and ngram (13) both put it below 12. Missouri, Ohio, Yangtze, Colorado, Hudson, Rio Grande and Danube were already in the top 12. Exclusions: Styx (mythological, though 41.7k pageviews); Red River (the name is ambiguous across several rivers, avg 25.7); Los Angeles River (pageviews only, rank 22). Tigris (27.7) dropped just below the 24 cutoff, behind Euphrates.",
+ "confidence": "medium. No free-recall category norms for rivers exist that I could find: Battig & Montague and Van Overschelde 2004 have no river category. I found no YouGov, Gallup or other general-public poll of favorite or most famous rivers. Pages I could not open: the Wikimedia REST 12-month pageviews endpoint (HTTP 429, so I used the 60-day action-API window instead); Google Trends (429); JetPunk 'Name a valid river' and '100 rivers on a world map' stats (403); a Family Feud SNES FAQ on GameFAQs that mentions a US-rivers question (403); a Quartz piece on Google-review counts for rivers (403). The Sporcle data comes from quiz enthusiasts and is restricted to long or US rivers. Ngram is confounded for ambiguous names. The 60-day pageview window can be swayed by news (Danube 1st, Congo 7th). The Yellow River at 12 probably ranks higher than most Americans would name it.",
+ "no_data_positions": []
+}

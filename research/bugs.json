@@ -1,0 +1,102 @@
+{
+ "topic": {
+  "name": "Bugs",
+  "note": "insects, spiders and other creepy-crawlies",
+  "cat": "life",
+  "from": 87
+ },
+ "sources": [
+  {
+   "name": "Battig & Montague (1969) category norms, 'an insect' (WordPools R package Battig.RData, read directly): fly 337, ant 258, bee 227, mosquito 227, spider 177, beetle 161, roach 123 (+cockroach 36 = 159), wasp 108, grasshopper 100, ladybug 99, gnat 77, moth 62, flea 50, butterfly 48, praying mantis 37, termite 34, hornet 33, cricket 32, caterpillar 30, tick 29, lightning bug 27, centipede 20, dragonfly 19, worm 17",
+   "url": "https://cran.r-project.org/src/contrib/Archive/WordPools/WordPools_1.1-1.tar.gz",
+   "method": "Free-recall category norms (30 s listing, ~440 US students), production frequency",
+   "year": 1969,
+   "kind": "people"
+  },
+  {
+   "name": "Castro, Curley & Hertzog (2021) US category norms, 'An insect' (2018 MTurk, n=246 adults 18-80), share producing: ant .70, fly .64, bee .55, spider .41, beetle .35, mosquito .35, cockroach .34, wasp .31, lady bug .27, butterfly .22, grasshopper .21, moth .15, gnat .14, cricket .11, caterpillar .10, flea .08, stink bug .08, worm .08, hornet .07, centipede .07, termite .05, praying mantis .05; subgroup-only: dragonfly, millipede, tick, rolly polly, yellow jacket",
+   "url": "https://static-content.springer.com/esm/art%3A10.3758%2Fs13428-020-01454-9/MediaObjects/13428_2020_1454_MOESM1_ESM.docx",
+   "method": "Free-recall category norms, % of adults listing exemplar (supplement appendix, category 69)",
+   "year": 2021,
+   "kind": "people"
+  },
+  {
+   "name": "Zevo/OnePoll most hated insects, 2,000 Americans: cockroaches 39%, spiders 37%, ants 29%, mosquitoes 28%, termites 28%, ticks 25%, bees 15%, wasps 14%, hornets 9%, centipedes 8%, worms 5%, gnats 5%, yellowjackets 5%, ladybugs 4%, cicadas 4%",
+   "url": "https://z94radio.iheart.com/alternate/amp/2021-06-09-insects-bugs-americas-most-hated",
+   "method": "Online poll, % naming as most hated (top-3 and sponsor confirmed at uk.news.yahoo.com/americans-reveal-most-hated-insect-160500483.html)",
+   "year": 2021,
+   "kind": "people"
+  },
+  {
+   "name": "YouGov Insects and Bugs survey, 1,148 US adults, June 14-17 2024: reaction to 20 bugs; ranked by very positive + very negative (intensity): cockroaches 76, mosquitoes 71, butterflies 61, wasps 56, fireflies 47, honey bees 44 (bumblebees 41), ladybugs 43, spiders 41, dragonflies 35, earthworms 33, ants/mantises/cicadas 31, caterpillars 28, lanternflies 27, grasshoppers/moths 25, June bugs 24, roly-polys 22",
+   "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/Insects_and_Bugs_poll_results.pdf",
+   "method": "National online poll; item list plus strength of reaction as salience proxy",
+   "year": 2024,
+   "kind": "people"
+  },
+  {
+   "name": "YouGov Household Pests survey, 2,125 US adults, May 28-Jun 1 2024: % noticing in home at least rarely: spiders 89, flies 86, ants 79, mosquitos 74, gnats 62, moths 58, bees 49, wasps 49, cockroaches 41, crickets 40, silverfish 30, fleas 27, termites 15, bedbugs 13",
+   "url": "https://ygo-assets-websites-editorial-emea.yougov.net/documents/Household_Pests_Survey_Results.pdf",
+   "method": "National online poll, encounter frequency (insects/arachnids only)",
+   "year": 2024,
+   "kind": "people"
+  },
+  {
+   "name": "Wikipedia pageviews Dec 2025-Nov 2026 (user agent, main article): bed bug 667k, silverfish 646k, cicada 602k, spider 519k, centipede 506k, mosquito 482k, scorpion 456k, mantis 455k, cockroach 450k, butterfly 433k, bumblebee 424k (Bee article rate-limited; honey bee 322k), ant 407k, dragonfly 406k, firefly 387k, Coccinellidae 379k, locust 363k, tick 356k, wasp 351k, beetle 348k, earwig 344k, moth 335k, hornet 320k, termite 286k, fly 254k, grasshopper 236k, earthworm 235k, flea 203k, caterpillar 195k, cricket 160k, gnat 137k, louse 113k",
+   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Spider/monthly/2025120100/2026113000",
+   "method": "Wikimedia REST API, 12-month sum per article",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "Google Books Ngram en-US 2010-2019, per million, singular+plural: bee(s)+honeybee+bumblebee 10.2, butterfly 6.7, spider 6.7, ant 6.0, mosquito 4.7, worm(s) ~4.5, beetle 3.6, moth 3.2, flea 2.4, lice 1.9, cockroach+roach 1.9, caterpillar 1.7, wasp 1.6, locust 1.4, scorpion 1.3, termite 1.0, grasshopper 1.0, firefly 0.9, dragonfly 0.6, hornet 0.5, gnat 0.5, cicada 0.5, ladybug 0.35, centipede 0.33. fly/cricket/tick excluded (verb/sport/mark ambiguity)",
+   "url": "https://books.google.com/ngrams/json?content=spiders,ants,bees,butterflies,mosquitoes,cockroaches,ladybugs,grasshoppers,beetles,dragonflies,wasps,caterpillars&year_start=2010&year_end=2019&corpus=en-US-2019&smoothing=0",
+   "method": "Ngram JSON, mean frequency 2010-2019",
+   "year": 2019,
+   "kind": "people"
+  }
+ ],
+ "gut_check": [
+  "Spider",
+  "Ant",
+  "Bee",
+  "Butterfly",
+  "Fly",
+  "Mosquito",
+  "Cockroach",
+  "Ladybug",
+  "Grasshopper",
+  "Beetle",
+  "Dragonfly",
+  "Wasp"
+ ],
+ "list": [
+  "Spider|spiders|tarantula|tarantulas|black widow|black widows|brown recluse|daddy longlegs|daddy long legs|wolf spider|jumping spider",
+  "Mosquito|mosquitoes|mosquitos|mosquitoe|skeeter|skeeters",
+  "Ant|ants|fire ant|fire ants|carpenter ant|carpenter ants|red ant|red ants",
+  "Bee|bees|honeybee|honeybees|honey bee|honey bees|bumblebee|bumblebees|bumble bee|bumble bees",
+  "Cockroach|cockroaches|roach|roaches|cock roach",
+  "Fly|flies|housefly|houseflies|house fly|house flies|fruit fly|fruit flies|horsefly|horseflies|horse fly",
+  "Wasp|wasps|yellow jacket|yellow jackets|yellowjacket|yellowjackets",
+  "Butterfly|butterflies|monarch|monarch butterfly|butterflys",
+  "Ladybug|ladybugs|lady bug|lady bugs|ladybird|ladybirds|lady beetle",
+  "Moth|moths",
+  "Beetle|beetles|june bug|june bugs|dung beetle|stag beetle",
+  "Grasshopper|grasshoppers|locust|locusts",
+  "Worm|worms|earthworm|earthworms",
+  "Termite|termites",
+  "Praying mantis|praying mantises|praying mantids|mantis|mantises|preying mantis",
+  "Gnat|gnats",
+  "Flea|fleas",
+  "Dragonfly|dragonflies|dragon fly",
+  "Centipede|centipedes|millipede|millipedes",
+  "Tick|ticks|deer tick",
+  "Firefly|fireflies|lightning bug|lightning bugs|fire fly",
+  "Caterpillar|caterpillars|inchworm|inchworms",
+  "Hornet|hornets|murder hornet",
+  "Cricket|crickets"
+ ],
+ "changes_vs_current": "New topic, no current list. Raw average positions across 7 people sources (missing = list length + 5; fly/cricket/tick not scored in Ngram because the words are ambiguous): 1 Spider 3.9, 2 Mosquito 4.4, 3 Ant 5.4, 4 Bee 5.4, 5 Cockroach 6.4, 6 Wasp 9.6, 7 Butterfly 11.1, 8 Fly 12.5, 9 Moth 13.7, 10 Ladybug 14.1, 11 Beetle 14.3, 12 Worm 16.7, 13 Termite 17.1, 14 Grasshopper 17.1, 15 Praying mantis 17.3, 16 Gnat 17.4, 17 Flea 17.9, 18 Dragonfly 18.1, 19 Centipede 18.3, 20 Tick 18.5, 21 Firefly 18.6, 22 Caterpillar 18.7, 23 Hornet 18.7, 24 Cricket 19.8; next: Cicada 19.9, Silverfish 20.7, Bed bug 21.6, Scorpion 22.3. Gut-check moves: Fly 8 -> 6 (it is #1 and #2 in both free-recall norms, the most direct measure of what people name; its average is dragged down only by being absent from the hated-bug poll and outdoor poll and by Ngram ambiguity). Ladybug 10 -> 9 above Moth (gut check; Castro ranks ladybug 9 vs moth 12, Battig 10 vs 12). Grasshopper 14 -> 12 (gut check; recall norms rank it 9 and 11; Ngram/Wikipedia put it lower so not moved higher). Dragonfly (gut #11) left at 18: both recall norms put it at about 23-25. Butterfly (gut #4) left at 8: recall norms put it at 10 and 14 and the hated-bug poll omits it. Merges: bee/honeybee/bumblebee merged into Bee (people say 'bee' for both; both recall norms list only 'bee'); butterfly and caterpillar SPLIT (separately named in both recall norms, Battig 14 vs 21, Castro 10 vs 15, and a different word to type); moth split from butterfly. Roach+cockroach merged (Battig 123+36). Yellow jacket merged into Wasp (a wasp kind, low separate counts) but Hornet kept separate (separately named in Battig, Castro and OnePoll). Locust merged into Grasshopper, June bug into Beetle, earthworm into Worm, millipede into Centipede (commonly conflated, each low alone), lightning bug into Firefly, tarantula/black widow/brown recluse/daddy longlegs into Spider. Exclusions: 'bug'/'water bug' (generic), cicada, silverfish, bed bug, scorpion, stink bug, roly poly, earwig, lice, mite, aphid fell just below 24.",
+ "confidence": "medium-high: top 8 is solid (two independent free-recall norm sets with recall frequencies plus two 2024 YouGov polls and a OnePoll hated-bug poll all agree). Tail (13-24) is close: Cicada, Silverfish, Bed bug and Scorpion are within ~2 average positions of Cricket/Hornet, and scorpion is disadvantaged because the recall norms ask for 'an insect'. Worm's inclusion relies on the 'creepy-crawlies' note. Could not open: Van Overschelde 2004 data (not found online; Castro 2021 used instead as the modern US norm), Wikipedia 'Bee' article pageviews (API rate-limited; bumblebee article used), bestlifeonline hated-insect article (403), Gatech categorynorms site (Cloudflare 403), Today's Homeowner full ranking (not published). No favorite-bug poll with a ranking was found; the YouGov outdoor-reaction poll is the closest.",
+ "no_data_positions": []
+}
