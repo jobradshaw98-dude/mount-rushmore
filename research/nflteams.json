@@ -1,0 +1,130 @@
+{
+ "topic": {
+  "name": "NFL Teams",
+  "note": "most popular",
+  "cat": "sports",
+  "from": 94
+ },
+ "sources": [
+  {
+   "name": "Siena College Research Institute / St. Bonaventure American Sports Fanship Survey, Q13 favorite NFL team (3,201 US residents, online panel, Jan 2023), read from the crosstabs PDF: Cowboys 9%, Bears 5%, Packers 4%, Chiefs 4%, Giants 4%, 49ers 4%, Bills 3%, Broncos 3%, Patriots 3%, Eagles 3%, Steelers 3%; 2% each: Cardinals, Falcons, Ravens, Panthers, Bengals, Browns, Lions, Raiders, Rams, Dolphins, Vikings, Saints, Jets, Seahawks, Buccaneers, Commanders; 1%: Texans, Colts, Chargers, Titans; Jaguars 0%; no favorite 18%. Ties averaged in ranking.",
+   "url": "https://sri.siena.edu/wp-content/uploads/2023/02/ASFS0123-Sports-Fanship-Crosstabs-02.03.2023.pdf",
+   "method": "national online poll, favorite team from a list of all 32",
+   "year": 2023,
+   "kind": "people"
+  },
+  {
+   "name": "Harris Poll, America's favorite NFL team (2,368 US adults, Sept 9-17 2015), full order: 1 Cowboys, T2 Packers, T2 Patriots, 4 Broncos, 5 Steelers, 6 Seahawks, 7 Bears, 8 Giants, 9 49ers, 10 Saints, 11 Cardinals, 12 Falcons, 13 Redskins, 14 Eagles, 15 Raiders, 16 Panthers, T17 Dolphins/Colts/Bills, Lions, Vikings, Texans, T Jets/Ravens/Bengals, Chiefs, Browns, Buccaneers, Titans, Jaguars, T Chargers/Rams (the most recent Harris edition; page numbering inconsistent below 17, order used as shown)",
+   "url": "https://denverbroncos.com/news/broncos-remain-one-of-america-s-favorite-nfl-teams-16161877",
+   "method": "national online poll, favorite team",
+   "year": 2015,
+   "kind": "people"
+  },
+  {
+   "name": "YouGov Ratings, football teams, US, Q3 2026, ranked by fame (read via page and its public-data API, all 32 NFL teams): Giants 91%/46% pop, Dolphins 90/43, Cowboys 90/41, 49ers 89/44, Jets 88/42, Packers 87/43, Patriots 87/39, Chiefs 87/47, Eagles 86/49, Bears 86/47, Steelers 85/45, Seahawks 85/44, Vikings 85/38, Bills 84/48, Broncos 84/41, Rams 83/49, Cardinals 81, Lions 81, Saints 81, Falcons 81, Buccaneers 81, Raiders 80, Browns 80, Ravens 79, Colts 78, Bengals 77, Panthers 77, Titans 76, Chargers 75, Texans 74, Jaguars 72, Commanders 66 (fame range very narrow, 72-91 for 31 teams)",
+   "url": "https://yougov.com/en-us/ratings/football-teams?sortBy=fame",
+   "method": "YouGov Ratings fame, continuous US panel",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "Bolavip, all 32 NFL teams by social media followers (Instagram+Facebook+X+TikTok, Dec 2026): Cowboys 20.4M, Patriots 18.5M, Eagles 18.3M, Steelers 16.4M, Chiefs 15.7M, 49ers 12.9M, Seahawks 11.8M, Packers 11.7M, Giants 10.3M, Bears 10.1M, Broncos 9.5M, Lions 9.4M, Ravens 9.1M, Bills 9.0M, Saints 8.9M, Raiders 8.8M, Panthers 8.5M, Texans 7.4M, Bengals 7.4M, Falcons 7.2M, Dolphins 7.2M, Vikings 6.8M, Rams 6.6M, Browns 6.6M, Buccaneers 6.0M, Commanders 5.7M, Chargers 5.7M, Jets 5.6M, Colts 5.6M, Cardinals 4.6M, Titans 4.5M, Jaguars 3.5M",
+   "url": "https://bolavip.com/en/nfl/nfl-teams-ranked-by-fan-support-on-social-media",
+   "method": "social follower counts summed",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "Wikipedia pageviews, en.wikipedia user agent, Dec 2025-Nov 2026, all 32 team articles: Seahawks 2.22M, Patriots 1.89M (both boosted by Super Bowl LX), Rams 1.19M, Bears 1.16M, 49ers 1.14M, Giants 1.07M, Bills 1.05M, Cowboys 1.03M, Steelers 1.03M, Packers 0.97M, Raiders 0.96M, Eagles 0.95M, Chiefs 0.94M, Commanders 0.93M, Broncos 0.86M, Browns 0.86M, Ravens 0.79M, Jets 0.74M, Cardinals 0.72M, Vikings 0.70M, Chargers 0.68M, Titans 0.67M, Buccaneers 0.66M, Dolphins 0.66M, Texans 0.64M, Jaguars 0.62M, Lions 0.62M, Panthers 0.58M, Falcons 0.57M, Colts 0.57M, Saints 0.50M, Bengals 0.47M",
+   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Dallas_Cowboys/monthly/2025120100/2026113000",
+   "method": "Wikimedia REST API, 12 months summed",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "LIDS national team gear sales, 2025 NFL season: 1 Cowboys, 2 49ers, 3 Eagles, 4 Raiders, 5 Steelers (as reported by Fox Business; top 5 only)",
+   "url": "https://foxbusiness.com/sports/saquon-barkley-tops-national-jersey-sales-charts-lids-unveils-compelling-stats-2025-nfl-season",
+   "method": "retail merchandise sales",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "Front Office Sports / Sportico, most-watched NFL teams, average US TV viewers, 2024 regular season (top 10 only): Chiefs 25.5M, Lions 23.8M, Cowboys 23.14M, Ravens 23.14M, 49ers 23.1M, Bills 23.07M, Packers 21.79M, Rams 21.58M, Commanders 20.6M, Eagles 20.53M",
+   "url": "https://frontofficesports.com/article/most-watched-nfl-teams/",
+   "method": "Nielsen TV viewership averages",
+   "year": 2025,
+   "kind": "people"
+  },
+  {
+   "name": "CivicScience / Sports Business Journal, 'America's Team' (nationally representative US surveys, published June 2026): Yankees 20%, Cowboys 19%, Steelers 14%; Patriots and Packers the only other NFL teams above 5% (Patriots/Packers figures not given; treated as tied 3rd)",
+   "url": "https://civicscience.com/?p=53030",
+   "method": "national online poll",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "Harris Poll favorite NFL team 2014 (2,543 US adults, Sept 2014; cross-check only, not averaged): 1 Broncos, 2 Giants, 3 Packers, 4 Cowboys, 5 Steelers, 6 Seahawks, 7 49ers, 8 Patriots, 9 Bears, 10 Saints, 11 Jets, 12 Vikings, 13 Lions, 14 Redskins, T15 Eagles/Dolphins, 17 Bengals, 18 Raiders ... T23 Chiefs, 29 Rams",
+   "url": "https://www.cbssports.com/nfl/news/poll-cowboys-are-no-longer-americas-team-broncos-are-no-1",
+   "method": "national online poll",
+   "year": 2014,
+   "kind": "people"
+  },
+  {
+   "name": "BroBible, all 32 fan bases by Instagram+X+YouTube followers (Feb 2026; cross-check only, not averaged since it overlaps the Bolavip social source): Patriots 10.1M, Cowboys 9.7M, Eagles 9.5M, Chiefs 8.5M, Steelers 7.8M, 49ers 6.6M, Seahawks 6.3M, Packers 5.5M, Panthers 5.1M, Giants 5.0M ... Jaguars 2.1M",
+   "url": "https://brobible.com/sports/article/ranking-largest-nfl-fan-bases",
+   "method": "social follower counts summed",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "Forbes NFL team valuations 2026 (tie-break only; tracks market size more than fan demand): Cowboys $17B, Rams 13.5, Giants 12, Patriots 10.6, 49ers 10.5, Dolphins 10.4, Jets 10.35, Raiders 10.3, Eagles 10.25, Falcons 10.1, Commanders 9.8, Bears 9.7 ... Bengals 8.0",
+   "url": "https://www.forbes.com.au/news/sport/the-nfls-most-valuable-teams-2026/",
+   "method": "financial valuation",
+   "year": 2026,
+   "kind": "critic"
+  }
+ ],
+ "gut_check": [
+  "Dallas Cowboys",
+  "New England Patriots",
+  "Green Bay Packers",
+  "Pittsburgh Steelers",
+  "San Francisco 49ers",
+  "Kansas City Chiefs",
+  "Philadelphia Eagles",
+  "Chicago Bears",
+  "New York Giants",
+  "Las Vegas Raiders",
+  "Denver Broncos",
+  "Seattle Seahawks"
+ ],
+ "list": [
+  "Dallas Cowboys|cowboys|dallas|americas team|america's team|dallas cowboy",
+  "San Francisco 49ers|49ers|niners|sf|san francisco|forty niners|fortyniners|sf 49ers|49'ers",
+  "New England Patriots|patriots|pats|new england|ne patriots",
+  "Green Bay Packers|packers|green bay|gb|pack",
+  "Pittsburgh Steelers|steelers|pittsburgh",
+  "New York Giants|giants|ny giants|nyg|big blue",
+  "Chicago Bears|bears|chicago|da bears",
+  "Philadelphia Eagles|eagles|philadelphia|philly",
+  "Kansas City Chiefs|chiefs|kansas city|kc",
+  "Seattle Seahawks|seahawks|seattle|hawks",
+  "Buffalo Bills|bills|buffalo",
+  "Denver Broncos|broncos|denver",
+  "Las Vegas Raiders|raiders|las vegas|vegas|oakland raiders|oakland|la raiders",
+  "Detroit Lions|lions|detroit",
+  "Miami Dolphins|dolphins|miami|fins|phins",
+  "Baltimore Ravens|ravens|baltimore",
+  "Los Angeles Rams|rams|la rams|st louis rams|st. louis rams",
+  "New Orleans Saints|saints|new orleans|nola",
+  "New York Jets|jets|ny jets|nyj|gang green",
+  "Minnesota Vikings|vikings|minnesota|vikes",
+  "Arizona Cardinals|cardinals|arizona|cards|az cardinals",
+  "Washington Commanders|commanders|washington|redskins|washington redskins|washington football team",
+  "Atlanta Falcons|falcons|atlanta|dirty birds",
+  "Carolina Panthers|panthers|carolina"
+ ],
+ "changes_vs_current": "New list (no current list). Average position across 8 averaged people sources (Siena 2023 favorite team, Harris 2015 favorite team, YouGov Ratings fame Q3 2026, Bolavip social followers Dec 2026, Wikipedia pageviews Dec 2025-Nov 2026, LIDS 2025 team merch top 5, Sportico/FOS 2024 TV viewership top 10, CivicScience 2026 America's Team top 4; missing = list length + 5; ties within a poll averaged): Cowboys 2.44, 49ers 5.56, Patriots 6.38, Packers 6.44, Steelers 7.50, Giants 7.81, Bears 8.38, Eagles 8.62, Chiefs 9.56, Seahawks 9.94, Bills 10.88, Broncos 11.00, Raiders 13.94, Lions 14.69, Dolphins 14.81, Ravens 15.00, Rams 15.00, Saints 16.06, Jets 16.06, Vikings 16.19, Cardinals 16.31, Commanders 16.56, Falcons 16.81, Panthers 17.69; out: Browns 17.94, Buccaneers 18.81, Bengals 19.31, Texans 19.81, Colts 20.69, Chargers 21.50, Titans 21.69, Jaguars 23.12. Ravens/Rams tie at 15.00 and Saints/Jets at 16.06 broken by number of sources (Ravens and Rams 6 each, kept in that order; Saints and Jets 5 each, Saints first on Siena/Harris). GUT CHECK: 11 of 12 gut-check teams land in the top 12; Las Vegas Raiders sit at #13 and stay there, because sources put them lower (YouGov fame #22, Siena 2% tier ~#19, Harris 2015 #15), offset by LIDS #4 and pageviews #11. No moves made; the list is the raw average order. EXCLUDED: Browns (#25, 0.25 behind Panthers; Browns are a near-tie for #24), Buccaneers, Bengals, Texans, Colts, Chargers, Titans, Jaguars. Forbes valuations (critic, tie-break) not needed for any tie. Pageviews are skewed by Super Bowl LX (Seahawks #1, Patriots #2); Commanders' YouGov fame (66%, last) is depressed by the 2022 rename, so 'redskins' and 'washington football team' are aliases.",
+ "confidence": "medium: the top 12 is well supported (each team has 5-8 people sources and they broadly agree that Cowboys are clear #1, with 49ers/Patriots/Packers/Steelers/Giants/Bears/Eagles/Chiefs bunched between 5.5 and 9.6), but only one recent favorite-team poll with all 32 teams (Siena 2023, small percentages with many 2% ties) and one older one (Harris 2015) exist; the rest are fame/engagement proxies. Ranks 13-24 sit within ~4 points of each other and should be read as a cluster, with the Browns essentially tied with the Panthers for #24. Could not open: Statista favorite NFL team Sept 2024 and Q4 2025 popularity (paywall), S&P Global top teams 2025 (403), Steelers Depot report on CivicScience poll (403), Star-Telegram/AOL Siena write-up (404/403), Siena 2025 release PDFs (404), Morning Consult team favorability (no team ranking found). Wikimedia API rate-limited (429) partway; Panthers figure re-read via WebFetch.",
+ "no_data_positions": []
+}

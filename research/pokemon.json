@@ -1,0 +1,102 @@
+{
+ "topic": {
+  "name": "Pokémon",
+  "note": "the creatures, any generation",
+  "cat": "play",
+  "from": 94
+ },
+ "sources": [
+  {
+   "name": "Sporcle '151 Original Pokémon' (user Matt, ~9.3M plays), % of players who typed each name in 15 min (free recall, Gen I only): Charmander 95.5%, Bulbasaur 95.2%, Charizard 93.9%, Squirtle 93.5%, Pikachu 92.6%, Charmeleon 91.5%, Ivysaur 91.3%, Blastoise 91%, Mew 89.7%, Wartortle 88%, Raichu 87.7%, Mewtwo 87.2%, Venusaur 86.8% ... Dragonite 78.6% (28th), Eevee 77.5% (30th), Gengar 74.2% (48th), Jigglypuff 71.1% (56th), Snorlax 70.6% (57th), Meowth 70.1% (59th), Gyarados 67.8%, Mr. Mime 62.4%, Ditto 60% (105th), Psyduck 59.6% (106th), Cubone 53%, Lickitung 42.9% (151st). Strong Pokédex-order bias (players type evolution lines in order), so early-dex lines are inflated. Ranked as a top-40 list.",
+   "url": "https://www.sporcle.com/games/g/pokemon/results",
+   "method": "Sporcle quiz answer stats, free recall",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "Wikipedia pageviews, en.wikipedia user agent, Dec 2025 to Nov 2026, 52 species titles checked: Pikachu 855,827; Bulbasaur 245,588; Charizard 193,300; Mimikyu 179,783; Mewtwo 178,667; Snorlax 152,855; Mew 150,077; Eevee 147,339; Raichu 115,113 (53k of it in Dec 2025); Charmander 110,247; Jigglypuff 105,777; Gengar 104,771; Lucario 94,139; Ditto 86,823; Psyduck 83,797; Squirtle 77,414; Dragonite 69,274; Cubone 68,924; Meowth 68,292; Gardevoir 66,713; Arceus 48,157; Blastoise 47,752; Slowpoke 45,552; Garchomp 35,561; Mr. Mime 32,253; Wobbuffet 30,149; Sudowoodo 19,123; Pichu 13,820; titles that are only redirects to list articles score low: Alakazam 9,451, Mudkip 8,448, Lugia 7,874, Vaporeon 7,432, Rayquaza 6,237, Sylveon 6,026, Greninja 5,969, Venusaur 5,573, Gyarados 4,124, Togepi 3,485, Umbreon 2,919, Magikarp 2,235, Lapras 1,860, Onix 1,260, Arcanine 1,063, Machamp 991",
+   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Pikachu/monthly/2025120100/2026113000",
+   "method": "Wikimedia REST API, 12 months summed (via script for 4 titles, WebFetch for the rest)",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "Poke-Trends, Google Trends search interest 2004-2026 for all 1,025 species, average normalized score: Pikachu 75.2, Eevee 29.8, Charizard 22.4, Mew 18.1, Mewtwo 15.3, Ditto 11.1, Snorlax 10.2, Lucario 8.7, Charmander 8.7, Arceus 7.8, Squirtle 7.1, Lugia 7.0, Gengar 6.5, Alakazam 6.4, Gyarados 6.3, Bulbasaur 6.3, Gardevoir 6.1, Umbreon 6.1, Magikarp 5.9, Rayquaza 5.7, Dragonite 5.3, Greninja 5.1, Giratina 4.9, Raichu 4.8, Vulpix 4.7, Sylveon 4.7, Deoxys 4.7, Pichu 4.6, Garchomp 4.5, Espeon 4.5, Jigglypuff 4.5 (31st), Lapras 4.1, Blastoise 3.8 (35th), Venusaur 3.6, Psyduck 3.3 (48th), Togepi 3.2, Mimikyu 1.35 (142nd), Meowth 0.71 (332nd). Region not stated (likely worldwide). Page text read via WebFetch (showed Pikachu 73, Eevee 29); full ranking read from the site's public data file /api/pokemon.json",
+   "url": "https://poke-trends.pages.dev/",
+   "method": "Google Trends search interest, averaged",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "Official Pokémon of the Year 2020 global fan vote (Pokémon Company + Google, ~6.6M votes), top 30: 1 Greninja 140,559, 2 Lucario 102,259, 3 Mimikyu 99,077, 4 Charizard 93,968, 5 Umbreon 67,062, 6 Sylveon 66,029, 7 Garchomp 61,877, 8 Rayquaza 60,939, 9 Gardevoir 60,596, 10 Gengar 60,214, 11 Dragapult, 12 Tyranitar, 13 Bulbasaur, 14 Toxtricity, 15 Lugia, 16 Rowlet, 17 Aegislash, 18 Chandelure, 19 Pikachu, 20 Eevee, 21 Luxray, 22 Decidueye, 23 Zoroark, 24 Lycanroc, 25 Corviknight, 26 Flygon, 27 Hydreigon, 28 Sceptile, 29 Blaziken, 30 Snom (votes from PokemonDB for top 10, order 11-30 from Nintendo Soup)",
+   "url": "https://nintendosoup.com/these-are-top-30-pokemon-from-the-pokemon-of-the-year-poll/amp/",
+   "method": "large online fan vote, global, enthusiast-heavy; tie-break only (retagged critic per review)",
+   "year": 2020,
+   "kind": "critic"
+  },
+  {
+   "name": "Pokémon of the Year 2020 top 10 with vote counts (same poll, confirmation of counts)",
+   "url": "https://pokemondb.net/news/281/pokemon-of-the-year-results-announced-and-zarude-revealed",
+   "method": "report of official fan vote (cross-check only, not averaged separately)",
+   "year": 2020,
+   "kind": "critic"
+  },
+  {
+   "name": "YouGov UK, 30 years of Pokémon (cross-check only, UK): 67% of Britons named Pikachu from an image (90-92% of Gen Z/Millennials, 66% Gen X, 33% Boomers); best starter among Britons who played: Charmander 51%, Squirtle 21%, Bulbasaur 15%; with Pikachu included Charmander 35%, Pikachu 33%",
+   "url": "https://yougov.com/en-gb/articles/54169-30-years-of-pokemon-how-have-britons-engaged-with-the-franchise",
+   "method": "YouGov online poll, UK adults",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "Solitaire Bliss, US Google search analysis (24 months, 2022; cross-check only, no numbers): 1 Pikachu, 2 Charizard, 3 Eevee, 4 Gardevoir, 5 Snorlax",
+   "url": "https://www.solitairebliss.com/blog/most-popular-pokemon-and-playing-habits",
+   "method": "Google search term analysis, US",
+   "year": 2022,
+   "kind": "people"
+  }
+ ],
+ "gut_check": [
+  "Pikachu",
+  "Charizard",
+  "Mewtwo",
+  "Eevee",
+  "Snorlax",
+  "Jigglypuff",
+  "Bulbasaur",
+  "Squirtle",
+  "Charmander",
+  "Mew",
+  "Psyduck",
+  "Meowth"
+ ],
+ "list": [
+  "Pikachu|pikachoo|pickachu|pika",
+  "Charizard|charizzard|charzard|charazard|charizord",
+  "Bulbasaur|bulbasar|bulbasor|bulbasaurus|bulbsaur",
+  "Charmander|charmandar|charmender|charmandor",
+  "Mew",
+  "Mewtwo|mew two|mew 2|mew-two|mewtoo",
+  "Squirtle|squirtel|squirtal|squirttle",
+  "Eevee|evee|eevie|eevey",
+  "Snorlax|snorelax|snorlacks|snorlaxx",
+  "Raichu|raichoo|richu",
+  "Blastoise|blastois|blastoyse|blastoice",
+  "Ditto",
+  "Lucario|lucareo|lucarrio",
+  "Dragonite|dragonight|dragonit",
+  "Gengar|genger|gengarr",
+  "Jigglypuff|jiggly puff|jigglypoof|jiggly|jigglipuff",
+  "Arceus|arcius|arceous",
+  "Gardevoir|gardevior|gardavoir|gardevoire",
+  "Venusaur|venasaur|venusaurus|venosaur",
+  "Lugia|lugea",
+  "Alakazam|alakazaam|alacazam",
+  "Psyduck|psy duck|syduck|sciduck|psiduck",
+  "Mimikyu|mimikkyu|mimikiu|mimiku|mimikyuu",
+  "Meowth|meouth|meowh|meow"
+ ],
+ "changes_vs_current": "New topic, no current list. REVISED after review: the Pokémon of the Year 2020 fan vote is retagged kind 'critic' (tie-break only) because three broader people sources exist; averages now use 3 people sources (Sporcle Gen I recall / Wikipedia pageviews / Google search interest via Poke-Trends), each treated as a top-40 list, missing or beyond = 45. Raw averages: Pikachu 2.3 [5,1,1]; Charizard 3.0 [3,3,3]; Bulbasaur 6.7 [2,2,16]; Charmander 6.7 [1,10,9]; Mew 6.7 [9,7,4]; Mewtwo 7.3 [12,5,5]; Squirtle 10.3 [4,16,11]; Eevee 13.3 [30,8,2]; Raichu 14.7 [11,9,24]; Snorlax 19.3 [45,6,7]; Blastoise 21.7 [8,22,35]; Ditto 21.7 [45,14,6]; Lucario 22.0 [45,13,8]; Dragonite 22.0 [28,17,21]; Gengar 23.3 [45,12,13]; Arceus 25.3 [45,21,10]; Gardevoir 27.3 [45,20,17]; Jigglypuff 29.0 [45,11,31]; Venusaur 29.3 [13,36,39]; Lugia 29.3 [45,31,12]; Alakazam 29.3 [45,29,14]; Mimikyu 31.3 [45,4,45]; Charmeleon 32.0 [6,45,45]; Gyarados 32.3 [45,37,15]; Ivysaur 32.3; Garchomp 32.7 [45,24,29]; Rayquaza 32.7 [45,33,20]; Wartortle 33.3; Pichu 33.7; Greninja 34.0 [45,35,22]; Sylveon 35.0; Psyduck 35.0 [45,15,45]; Cubone 36.0; Umbreon 36.0; Magikarp 36.3 [45,45,19]; Meowth 36.3 [45,19,45]; Onix 42.3 [37,45,45]. Tie-breaks: Bulbasaur/Charmander/Mew (6.7) by the fan vote (Bulbasaur 13th, others absent); Lucario/Dragonite (22.0) by the fan vote (Lucario 2nd); Venusaur/Lugia/Alakazam (29.3) by number of sources then fan vote. Requested spot checks (Sporcle % and rank of 151 / search-interest rank of 1,025 / pageviews rank of 52 checked): Jigglypuff 71.1% 56th / 31st / 105,777 11th; Meowth 70.1% 59th / 332nd / 68,292 19th; Psyduck 59.6% 106th / 48th / 83,797 15th; Squirtle 93.5% 4th / 11th / 77,414 16th; Blastoise 91% 8th / 35th / 47,752 22nd; Gyarados 67.8% 68th / 15th / 4,124 37th (redirect only); Togepi not in the Gen I quiz / 50th / 3,485 38th (redirect only); Onix 75% 37th / 44th / 1,260 47th; Magikarp 74.7% 42nd / 19th / 2,235 45th (redirect only); Ditto 60% 105th / 6th / 86,823 14th; Lucario not in the Gen I quiz / 8th / 94,139 13th. Positions below are on the raw list with the Sporcle-only evolution artifacts removed. GUT-CHECK MOVES (only where at least as many sources favor the move as oppose it; Gen II+ Pokémon being absent from the Gen I quiz is not counted as that quiz ranking them higher): (1) Snorlax 10 -> 9, above Raichu: pageviews 6th vs 9th and search 7th vs 24th. (2) Jigglypuff 18 -> 16, above Arceus and Gardevoir: pageviews favor Jigglypuff (11th vs 21st/20th), search favors them (31st vs 10th/17th), so the gut check breaks the split; it cannot pass Gengar, which beats it on search (13th vs 31st) and Sporcle (48th vs 56th). (3) Psyduck 29 -> 22, above Mimikyu: pageviews favor Mimikyu (4th vs 15th), search favors Psyduck (48th vs 142nd), so the gut check breaks the split. It stays below Alakazam, which beats it on search (14th vs 48th) and Sporcle (53rd vs 106th). (4) Meowth 33 -> 24, above Gyarados and Garchomp: it beats Gyarados on pageviews (19th vs 37th) and Sporcle (59th vs 68th), and splits with Garchomp (pageviews 19th vs 24th, search 332nd vs 29th), so the gut check breaks that split. It cannot pass Mimikyu, which beats it on both pageviews and search. Not moved: Mewtwo stays 6th behind Mew (Mew wins on Sporcle and search, Mewtwo on pageviews); Eevee stays 8th (Squirtle beats it on Sporcle and pageviews). All 12 gut-check names are in the 24; Jigglypuff (16), Psyduck (22) and Meowth (24) sit below #12 because two of the three people sources rank them lower. LEAVE vs the first draft: Greninja (fan-vote-driven, avg 34.0), Garchomp (32.7) and Rayquaza (32.7). JOIN: Arceus (25.3), Venusaur (29.3) and Alakazam (29.3). MOVES vs the first draft: Lucario 10 -> 13, Gardevoir 14 -> 18, Mimikyu 15 -> 23, Lugia 20 -> 20, Jigglypuff 13 -> 16, Snorlax 8 -> 9, Squirtle 9 -> 7, Mew/Mewtwo swap back to the raw order (5/6), Blastoise 16 -> 11, Ditto 17 -> 12. EXCLUSIONS: Charmeleon (32.0), Ivysaur, Wartortle, Caterpie, Pidgey etc. score only on Sporcle, where players type evolution lines in Pokédex order; no other source supports them. Next out: Gyarados (25th, 32.3), Garchomp, Rayquaza, Pichu, Greninja, Magikarp, Togepi (no recall data; search 50th, pageviews 38th) and Onix (42.3).",
+ "confidence": "medium: the top 10 (Pikachu, Charizard, the three Kanto starters, Mew, Mewtwo, Eevee, Snorlax, Raichu) has 2-3 agreeing people sources each. The tail (13-24) is a tight cluster (averages 22-36). Four of its spots (Jigglypuff, Psyduck, Meowth, and partly Snorlax) rest on gut-check moves that split the sources, so treat that band as a cluster. No US general-public poll of favorite or best-known Pokémon was found (no YouGov US, Harris, Ipsos or Talker data); the YouGov UK poll is cross-check only. Sporcle covers Gen I only and has a strong Pokédex-order bias. Pageviews are skewed because many species (Gyarados, Lugia, Magikarp, Togepi, Umbreon) have no standalone Wikipedia article and count only redirect hits; Mimikyu's 180k views look high next to its 142nd search rank; Raichu's views include a Dec 2025 spike of 53k. The Poke-Trends region is not stated, and its methodology page came back empty. The Pokémon of the Year 2020 vote is now tie-break only (critic). Could not open: Bulbapedia (403); the Wikimedia REST and action APIs rate-limited the script (429) after 4 titles, so the rest were read one at a time via WebFetch. Sporcle Gen II-IV quiz stats were not checked, and Japanese popularity polls were not used.",
+ "no_data_positions": []
+}

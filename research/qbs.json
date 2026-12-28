@@ -1,82 +1,132 @@
 {
+ "from": 94,
  "sources": [
   {
-   "name": "Complex, 25 Best NFL Quarterbacks of All Time (Appleman, Erwin, Kirshner, Golianopoulos); Super Bowl era only",
+   "name": "YouGov Ratings, all-time sports personalities, US (ratings last updated Q3 2026), ranked by fame; quarterbacks only, ties by popularity. Read via the page and its public-data API (all 1,779 entities): Brady 89% fame/50% pop, Peyton Manning 84/54, Kaepernick 80/43, Eli Manning 79/51, Mahomes 77/48, Montana 76/52, Favre 75/42, Rodgers 74/41, Bradshaw 73/47, Aikman 73/47, Marino 71/46, Namath 70/47, Tebow 70/40, Vick 70/31, Romo 69/35, Elway 68/44, Cam Newton 65/33, Lamar Jackson 64/39, Brees 63/40, Staubach 63/40, Roethlisberger 62/34, Flacco 61/40, Flutie 59/38, Russell Wilson 59/35, Unitas 58/39, Steve Young 58/38, Josh Allen 58/37, Starr 57/38, Hurts 56/36, Cousins 56/33, Tarkenton 55/37, Moon 55/34, Warner 54/35, Stafford 53/36, Burrow 53/34, Caleb Williams 53/34. Not in the set: Otto Graham, Sammy Baugh, Jim Kelly, Joe Theismann, Johnny Manziel, Drake Maye. Jim Harbaugh (55%) excluded as his fame is mainly as a coach.",
+   "url": "https://yougov.com/en-us/ratings/all-time-sports-personalities?sortBy=fame",
+   "method": "YouGov Ratings fame/popularity, continuous US panel; 70 QBs matched",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "Wikipedia pageviews, en.wikipedia user agent, Dec 2025 to Nov 2026, 67 QB articles: Brady 3.93M, Drake Maye 3.66M, Rodgers 3.57M, Darnold 3.40M, Rivers 3.37M, Josh Allen 3.20M, Stafford 2.28M, Mahomes 2.01M, Cousins 2.00M, Peyton Manning 1.77M, Russell Wilson 1.71M, Caleb Williams 1.69M, Purdy 1.60M, Bo Nix 1.57M, Burrow 1.35M, Elway 1.23M, Hurts 1.21M, Kyler Murray 1.17M, Eli Manning 1.15M, Kaepernick 1.14M, Herbert 1.13M, Newton 1.11M, Winston 1.09M, Daniels 1.06M, Montana 1.06M, Aikman 1.06M, Watson 1.04M, Warner 1.02M, Mayfield 1.01M, Lamar Jackson 1.01M, Brees 1.00M, Tebow 1.00M, Romo 0.98M, Bradshaw 0.90M, Favre 0.89M, Vick 0.85M, Roethlisberger 0.74M, Namath 0.65M, Steve Young 0.62M, Marino 0.59M, Staubach 0.37M, Jim Kelly 0.33M, Moon 0.31M, Tarkenton 0.31M, Unitas 0.27M, Starr 0.16M, Otto Graham 0.11M, Baugh 0.07M",
+   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Tom_Brady/monthly/2025120100/2026113000",
+   "method": "Wikimedia REST API, 12 monthly totals summed per article (Josh Allen article title is 'Josh Allen'). Matt Ryan omitted (title resolves to a disambiguation page). Heavily favours active players.",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "YouGov daily question, 'Who do you think is overall the greatest NFL quarterback of all time?' (6,643 US adults, Dec 2, 2026): Brady 26%, Montana 11%, Peyton Manning 5%, Marino 4%, Mahomes 3%, Rodgers 2%, Elway 2%, someone else 7%, not sure 40%",
+   "url": "https://yougov.com/en-us/daily-results/20261202-13e74-3",
+   "method": "closed-list online poll of US adults (7 named options)",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "Morning Consult, greatest NFL quarterback of all time (2,203 US adults, Feb 4-5, 2023; 26 QBs offered): Brady 33% of adults/43% of NFL fans, Montana 9%/11%, Peyton Manning 7% of fans, Mahomes 4% of fans; other 22 shares not published",
+   "url": "https://intel.morningconsult.com/mc-content/instant-intel/fans-say-tom-brady-best-quarterback-not-greatest-of-all-time-athlete",
+   "method": "online general-public poll",
+   "year": 2023,
+   "kind": "people"
+  },
+  {
+   "name": "Harris Poll, greatest football star of all time (2,368 US adults, Sept 9-17, 2015): football list 1 Montana, 2 Brady, 3 Peyton Manning, 4 Walter Payton, 5 Jim Brown (QBs only: Montana, Brady, Manning). 2009 edition had Brett Favre 1st and Montana 3rd (cross-check, not averaged)",
+   "url": "https://prnewswire.com/news-releases/he-shoots-he-scores-americans-still-see-michael-jordan-as-the-greatest-sports-star-of-all-time-300197664.html",
+   "method": "online general-public poll, open question",
+   "year": 2015,
+   "kind": "people"
+  },
+  {
+   "name": "YouGov Profiles, favorite NFL players among Americans who regularly follow football (Feb 2023), QBs: Mahomes 23%, Brady 19%, Rodgers 16%, Russell Wilson 12%, Burrow 11%, Josh Allen 10%, Dak Prescott 10% (Madden gamers: Rodgers 23, Brady 22, Mahomes 21, Prescott 17, Wilson 17, Lamar Jackson 16)",
+   "url": "https://yougov.com/articles/46154-who-are-americas-favorite-nfl-players",
+   "method": "YouGov Profiles rolling survey of US football followers",
+   "year": 2023,
+   "kind": "people"
+  },
+  {
+   "name": "Sporcle, 'Super Bowl Winning QBs by Picture' (162,041 plays), % of players naming each (cross-check only, not averaged: covers Super Bowl winners only): Peyton Manning 96.4, Eli Manning 96.3, Brady 95.8, Montana 94.2, Rodgers 91.1, Russell Wilson 90.7, Mahomes 90.1, Favre 89.6, Brees 89.5, Hurts 88.9, Elway 86.7, Darnold 86.6, Aikman 86.5, Steve Young 85.7, Stafford 85.5, Bradshaw 84.5, Flacco 84.3, Warner 80.9, Roethlisberger 79.0, Namath 77.8, Starr 76.6, Unitas 73.6, Staubach 67.5",
+   "url": "https://www.sporcle.com/games/reicherm/superbowlqbpic/results",
+   "method": "quiz-taker recognition percentages",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "Bleacher Report Top 99 QBs of all time (panel), top 10 as reported by Yardbarker: Brady, Montana, Peyton Manning, Mahomes, Rodgers, Elway, Favre, Brees, Steve Young, Marino (tie-breaker only)",
+   "url": "https://www.yardbarker.com/nfl/articles/tom_brady_named_best_quarterback_of_all_time_in_recent_poll/s1_17396_43482738",
+   "method": "staff/panel ranking",
+   "year": 2026,
+   "kind": "critic"
+  },
+  {
+   "name": "Complex, 25 Best NFL Quarterbacks of All Time (staff); used by the previous list, tie-breaker only",
    "url": "https://www.complex.com/sports/a/jake-appleman/best-nfl-quarterbacks-of-all-time-ranked",
    "method": "staff ranking",
-   "year": 2026
+   "year": 2026,
+   "kind": "critic"
   },
   {
-   "name": "NFL.com, Top 25 Quarterbacks of All Time (Elliot Harrison with NFL Network researcher Jack Andrade)",
+   "name": "NFL.com, Top 25 Quarterbacks of All Time (Elliot Harrison); used by the previous list, tie-breaker only",
    "url": "https://www.nfl.com/news/top-25-quarterbacks-of-all-time-patriots-tom-brady-leads-list-0ap3000001035041",
-   "method": "expert ranking with stats research (page shows no date; Mahomes is absent, so likely about 2019-2020)",
-   "year": null
+   "method": "expert ranking",
+   "year": null,
+   "kind": "critic"
   },
   {
-   "name": "ClutchPoints, 20 Greatest NFL Quarterbacks of All Time (Noam Gumerman)",
+   "name": "ClutchPoints, 20 Greatest NFL Quarterbacks of All Time; used by the previous list, tie-breaker only",
    "url": "https://clutchpoints.com/nfl/nfl-stories/greatest-nfl-quarterbacks-of-all-time-ranked",
    "method": "single-writer ranking",
-   "year": 2024
+   "year": 2024,
+   "kind": "critic"
   },
   {
-   "name": "Sportsnaut, NFL's 10 Best Quarterbacks of All Time (Jason Burgos), 10 items",
+   "name": "Sportsnaut, NFL's 10 Best Quarterbacks of All Time; used by the previous list, tie-breaker only",
    "url": "https://sportsnaut.com/nfl-10-best-quarterbacks-of-all-time",
-   "method": "single-writer ranking, 10 items",
-   "year": 2023
+   "method": "single-writer ranking",
+   "year": 2023,
+   "kind": "critic"
   }
  ],
- "list": [
-  "Tom Brady|brady|tb12",
-  "Peyton Manning|peyton",
-  "Joe Montana|montana",
-  "Dan Marino|marino",
-  "Aaron Rodgers|rodgers",
-  "Johnny Unitas|unitas",
-  "John Elway|elway",
-  "Roger Staubach|staubach",
-  "Drew Brees|brees",
-  "Brett Favre|favre",
-  "Steve Young",
-  "Patrick Mahomes|mahomes",
-  "Otto Graham",
-  "Fran Tarkenton|tarkenton",
-  "Bart Starr",
+ "gut_check": [
+  "Tom Brady",
+  "Patrick Mahomes",
+  "Peyton Manning",
+  "Joe Montana",
+  "Aaron Rodgers",
+  "Brett Favre",
+  "Dan Marino",
+  "John Elway",
+  "Drew Brees",
+  "Joe Namath",
   "Terry Bradshaw",
-  "Troy Aikman|aikman",
-  "Ben Roethlisberger|big ben",
-  "Kurt Warner",
-  "Jim Kelly",
-  "Russell Wilson|russ|wilson",
-  "Sammy Baugh|baugh|slingin sammy",
-  "Matthew Stafford|stafford",
-  "Warren Moon"
+  "Josh Allen"
  ],
- "avg_rank": [
-  1,
-  2.75,
-  2.75,
-  6.25,
-  7,
-  7.25,
-  7.5,
-  9.75,
-  9.75,
-  11.25,
-  11.75,
-  12.75,
-  14.25,
-  15.75,
-  16,
-  16,
-  16.25,
-  17.5,
-  18.25,
-  19.5,
-  20.25,
-  20.25,
-  21,
-  21.5
+ "list": [
+  "Tom Brady|brady|tb12|tommy brady|tom terrific|thomas brady",
+  "Patrick Mahomes|mahomes|pat mahomes|mahommes|patrick mahommes|mahomes ii",
+  "Peyton Manning|peyton|payton manning|the sheriff|sheriff|peyton maning",
+  "Aaron Rodgers|rodgers|aaron rogers|a-rod|arod|a rod",
+  "Joe Montana|montana|joe cool|joe montanna",
+  "Eli Manning|eli|elisha manning|eli maning",
+  "Brett Favre|favre|brett farve|farve|bret favre|brett favra",
+  "Dan Marino|marino|danny marino",
+  "John Elway|elway|jon elway",
+  "Colin Kaepernick|kaepernick|kaep|colin kapernick|kapernick|kaepernik",
+  "Russell Wilson|russ|wilson|russel wilson|dangeruss",
+  "Josh Allen|allen|josh alen",
+  "Troy Aikman|aikman|troy aikmen|troy aickman",
+  "Terry Bradshaw|bradshaw|terry bradshow",
+  "Drew Brees|brees|drew breese|drew bree",
+  "Cam Newton|newton|cam|cameron newton|superman",
+  "Tim Tebow|tebow|timmy tebow",
+  "Joe Namath|namath|broadway joe|joe willie namath|joe nameth",
+  "Kirk Cousins|cousins|kirk cousin|kurt cousins",
+  "Jalen Hurts|hurts|jalen hurtz",
+  "Lamar Jackson|lamar|jackson",
+  "Tony Romo|romo",
+  "Matthew Stafford|stafford|matt stafford",
+  "Joe Burrow|burrow|joe burrows|joey b|joey burrow"
  ],
- "changes_vs_current": "Dropped Josh Allen, Lamar Jackson and Joe Burrow (each appears in at most 1 source). Added Russell Wilson, Sammy Baugh and Matthew Stafford. Mahomes falls from 4th to 12th: he is 3rd in both Complex and ClutchPoints but missing from the older NFL.com list and the 10-name Sportsnaut list. Without NFL.com his avg would be about 7.0, around 7th. Manning/Montana tie at 2.75 (same medians) kept in current-list order; Staubach/Brees tie broken by median.",
- "confidence": "medium for the top 11 (Brady, Manning, Montana first by every source) and low for ranks 12-24. Sources are 3 writer lists plus 1 expert-style NFL.com list; no large fan vote was readable (Ranker 401). Staleness and short lists distort Mahomes, Stafford, Baugh. Stafford's slot rests on one source (Complex 14th) and could reasonably be Josh Allen or Lamar Jackson instead (Complex ranks them 22nd and 19th). Cross-check not averaged: Morning Consult poll of 2,203 US adults (Feb 4-5, 2023, among NFL fans) had Brady 43%, Montana 11%, Manning 7%, Mahomes 4%, which is consistent with the top of this list (only the top 4 shares were published)."
+ "changes_vs_current": "Re-rank on people sources; the old list used only critic/expert rankings, which are now kept as tie-breakers. Average position across 6 averaged people sources (YouGov Ratings fame among 70 QBs, Wikipedia pageviews over 67 QB articles, YouGov Dec 2026 GOAT-QB poll, Morning Consult 2023 GOAT-QB poll, Harris 2015 greatest football star (QBs), YouGov 2023 favorite NFL player among football followers; missing = list length + 5): Brady 1.33, Mahomes 5.17, Peyton Manning 5.50, Rodgers 6.25, Montana 8.00, Kaepernick 10.67, Eli Manning 10.67, Elway 11.25, Russell Wilson 11.33, Josh Allen 11.42, Aikman 12.83, Cam Newton 13.33, Kirk Cousins 13.83, Tebow 14.33, Hurts 14.50, Favre 14.67, Lamar Jackson 14.83, Bradshaw 14.83, Romo 14.83, Brees 15.17, Stafford 15.33, Marino 15.50, Burrow 15.67, Vick 16.00; next out Caleb Williams 16.50, Namath 16.67, Mayfield 16.83, Flacco 16.83, Watson 17.00, Rivers 17.00, Roethlisberger 17.67, Purdy 17.83, Prescott 17.92, Darnold 18.17, Warner 18.33, Drake Maye 18.50, Staubach 19.17, Steve Young 19.17, Unitas 21.00. Ties: Eli Manning over Kaepernick and Lamar Jackson over Romo/Bradshaw by critic lists. GUT-CHECK MOVES: Brett Favre 16 -> 7 (YouGov fame 75%, 7th of all QBs; Harris 2009 football #1; Sporcle 89.6%; only pageviews (#40 of 67) puts him lower, so placed where fame and gut check agree). Dan Marino 22 -> 8 (4th in the Dec 2026 YouGov GOAT-QB poll at 4%, ahead of Mahomes; fame 71%, 11th; pageviews #49 is the only low source). Terry Bradshaw 18 -> 14 (fame 73%, 9th; also a TV broadcaster). Drew Brees 20 -> 15 (Sporcle 89.5%, critic top 10s; fame #19 and pageviews #31 both put him lower, so only a modest move). Joe Namath 26 -> 18 (fame 70%, 12th; pageviews #47 is lower, but fame and gut check agree he belongs on the board). Josh Allen sits at 12 on data (no move). Michael Vick (16.00) drops off to make room for Namath. MOVES vs CURRENT LIST: Tom Brady 1 -> 1. Patrick Mahomes 12 -> 2 (#1 YouGov 2023 favorite, top 5 in both GOAT polls, fame 77%, 2.01M pageviews). Peyton Manning 2 -> 3. Aaron Rodgers 5 -> 4 (#3 pageviews, #3 favorite). Joe Montana 3 -> 5 (#2 in both GOAT polls but only 1.06M pageviews). Brett Favre 10 -> 7. Dan Marino 4 -> 8. John Elway 7 -> 9. Russell Wilson 21 -> 11 (#11 pageviews, #4 favorite). Troy Aikman 17 -> 13 (fame 73%). Terry Bradshaw 16 -> 14. Drew Brees 9 -> 15 (fame only 63%). Matthew Stafford 23 -> 23 (#7 pageviews, fame 53%). JOIN: Eli Manning 6 (fame 79%, Sporcle 96.3%), Colin Kaepernick 10 (fame 80%, 3rd of all QBs; #20 pageviews), Josh Allen 12 (3.20M pageviews, #6 favorite), Cam Newton 16, Tim Tebow 17 (fame 70%), Joe Namath 18 (gut check), Kirk Cousins 19 (2.00M pageviews, fame 56%), Jalen Hurts 20, Lamar Jackson 21, Tony Romo 22 (fame 69%), Joe Burrow 24 (#5 favorite, 1.35M pageviews). LEAVE: Johnny Unitas (6; avg 21.00, fame 58%, 0.27M pageviews), Roger Staubach (8; 19.17), Steve Young (11; 19.17), Otto Graham (13; 30.33, not in YouGov set, 0.11M pageviews), Fran Tarkenton (14; 22.33), Bart Starr (15; 22.17), Ben Roethlisberger (18; 17.67), Kurt Warner (19; 18.33), Jim Kelly (20; 28.50, not in YouGov set), Sammy Baugh (22; 30.50, not in YouGov set, 0.07M pageviews), Warren Moon (24; 22.33). EXCLUSIONS: Jim Harbaugh (YouGov fame 55%) left out as his fame is from coaching. Drake Maye (#2 pageviews, 3.66M), Sam Darnold (#4, 3.40M) and Philip Rivers (#5, 3.37M) have big 2026 pageview spikes but low fame (Maye not in YouGov set, Darnold 47%, Rivers 50%) and land 30th-36th on the average.",
+ "confidence": "medium: Brady at 1 is certain (1st or 2nd in every source), and Mahomes, Peyton Manning, Rodgers and Montana are a clear next tier with 4-6 people sources each. Ranks 6-12 mix fame-driven names (Eli, Kaepernick) with gut-check moves (Favre, Marino), so their exact order is uncertain. Ranks 13-24 rest mainly on two sources (YouGov fame and pageviews) that disagree a lot: pageviews favour active players (Cousins, Stafford, Hurts, Burrow) and fame favours retired and celebrity QBs (Tebow, Romo, Namath, Vick). Treat that band as a cluster; Kirk Cousins at 19 is the most doubtful pick, as it rests on one strong source. The GOAT polls list only 4-7 named QBs, and the Harris poll is from 2015. Could not open: the YouGov 2021 greatest-athlete article gives no QB win rates; Morning Consult charts are images (only 4 QB shares readable); Sporcle results blocked to curl (read via WebFetch); Wikimedia REST rate-limited (429) on the first pass but every article was fetched on retry; Matt Ryan's pageviews not resolved.",
+ "no_data_positions": []
 }

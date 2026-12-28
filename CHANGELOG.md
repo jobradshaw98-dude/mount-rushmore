@@ -2,6 +2,15 @@
 
 Notable changes to Mount Rushmore Daily.
 
+## 2026-12-27: Mountains, NFL Teams, Boy Bands, Pokémon and Explorers; NFL Quarterbacks and Musical Artists re-ranked
+
+### Added
+- Five new topics: Mountains (famous mountains and volcanoes of the world), NFL Teams (most popular), Boy Bands (all-time, any era) and Pokémon (the creatures, any generation) show up in bonus rounds from game #94 (Dec 30), and Explorers (famous explorers of land, sea, poles and space) from game #95 (Dec 31). All five join the daily rotation when the next cycle starts.
+
+### Changed
+- From game #94, NFL Quarterbacks follows the quarterbacks Americans know and name, not expert all-time rankings: Tom Brady stays #1, Patrick Mahomes rises from #12 to #2, Brett Favre from #10 to #7 and Russell Wilson from #21 to #11. Dan Marino drops from #4 to #8 and Drew Brees from #9 to #15. Eli Manning (#6), Colin Kaepernick (#10), Josh Allen, Cam Newton, Tim Tebow, Joe Namath, Kirk Cousins, Jalen Hurts, Lamar Jackson, Tony Romo and Joe Burrow join; Johnny Unitas, Roger Staubach, Steve Young, Otto Graham, Fran Tarkenton, Bart Starr, Ben Roethlisberger, Kurt Warner, Jim Kelly, Sammy Baugh and Warren Moon leave.
+- From game #94, Musical Artists weighs how well-known artists are, not only sales longevity: The Beatles stay #1, Michael Jackson rises from #7 to #2, Prince from #17 to #11 and Queen from #20 to #15, while Elton John drops from #2 to #5. Beyoncé (#8), Dolly Parton (#9), Celine Dion, Led Zeppelin, Lady Gaga, Frank Sinatra, Bruno Mars, Aerosmith, AC/DC and Pink Floyd join; Drake, Stevie Wonder, Janet Jackson, Garth Brooks, Barbra Streisand, Chicago, Eagles, Rod Stewart, Fleetwood Mac and Bruce Springsteen leave.
+
 ## 2026-12-20: Brand Mascots, Entrepreneurs, Bugs, Arcade Games and Rivers; NBA Players and Pixar Movies re-ranked
 
 ### Added
