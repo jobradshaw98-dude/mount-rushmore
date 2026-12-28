@@ -1,0 +1,95 @@
+{
+ "topic": {
+  "name": "Explorers",
+  "note": "famous explorers of land, sea, poles and space",
+  "cat": "people",
+  "from": 95
+ },
+ "sources": [
+  {
+   "name": "Wikipedia pageviews, en.wikipedia, last 60 days (29 Oct to 27 Dec 2026), 61 explorer articles. Tenzing Norgay 452,593; Christopher Columbus 296,523; Edmund Hillary 247,337; Neil Armstrong 205,518; Amelia Earhart 195,367; James Cook 156,695; Buzz Aldrin 136,039; Lewis and Clark 134,966 (Lewis and Clark Expedition 79,459 + Meriwether Lewis 34,485 + William Clark 21,022); George Mallory 120,575; Ernest Shackleton 114,945; Yuri Gagarin 113,184; Marco Polo 105,775; Hernán Cortés 100,398; Ferdinand Magellan 98,123; Vasco da Gama 83,349; John Glenn 79,649; Francis Drake 78,658; Leif Erikson 72,917; Daniel Boone 72,880; Sacagawea 71,580; Walter Raleigh 69,986; Amerigo Vespucci 62,616; David Livingstone 60,083; Ibn Battuta 57,007; Jacques Cousteau 56,912; Roald Amundsen 55,049; Juan Ponce de León 54,571; Sally Ride 53,007; Robert Falcon Scott 45,611; Zheng He 43,394; Henry Hudson 37,430; Hernando de Soto 22,347; Coronado 16,548.",
+   "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=pageviews&pvipdays=60&redirects=1&titles=Christopher%20Columbus|Marco%20Polo",
+   "method": "Batched MediaWiki action-API pageviews, 60-day sum, ranked. The Wikimedia REST 12-month endpoint returned 429. The Everest trio (Tenzing, Hillary, Mallory) shows an obvious spike in this window and is inflated.",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "Google Books Ngram, en-US-2019, mean frequency 2010-2019 (per billion), full names with spelling variants summed. Lewis and Clark 703; Christopher Columbus 524; Marco Polo 461; Cook 386 (James Cook 203 + Captain Cook 183); Sacagawea 210 (+Sacajawea); Neil Armstrong 200; Ponce de León 200 (both spellings); Daniel Boone 198; Francis Drake 161; Amelia Earhart 149; Vasco da Gama 145; Kit Carson 145; Ibn Battuta 140; Walter Raleigh 139; John Glenn 130; Zheng He 130; Hernán Cortés 119 (all spellings); Henry Hudson 97; Hernando de Soto 94; David Livingstone 86; Buzz Aldrin 73; Ferdinand Magellan only 58 (bare 'Magellan' 591); Amerigo Vespucci 50; Edmund Hillary 41; Ernest Shackleton 40; Leif Erikson 38 (three spellings).",
+   "url": "https://books.google.com/ngrams/json?content=Christopher+Columbus,Lewis+and+Clark,Marco+Polo,Neil+Armstrong&year_start=2010&year_end=2019&corpus=en-US-2019&smoothing=0",
+   "method": "Full names only, because surnames alone are ambiguous (Columbus, Ohio; Coronado; La Salle; Balboa; Cortes). This undercounts people usually written by surname (Magellan, Shackleton, Amundsen).",
+   "year": 2019,
+   "kind": "people"
+  },
+  {
+   "name": "Sporcle 'Famous Explorers' (178,264 plays), % of quiz-takers who named each explorer from a clue: Columbus 97.4, Magellan 73.9, Cortés 61.2, Vespucci 59.9, James Cook 48.7, Ponce de León 45.6, Henry Hudson 43.6, Francis Drake 40.5, Vasco da Gama 34.4, John Cabot 27.1, Hernando de Soto 24.4, Vitus Bering 21.5, Jacques Cartier 20.2, Coronado 16.3.",
+   "url": "https://www.sporcle.com/games/g/famousexplorers/results",
+   "method": "Clue-based recall. It covers only Age of Discovery sea explorers (14 answers), so Lewis and Clark, Armstrong, Earhart, Marco Polo, Sacagawea and others get the missing penalty (19). A smaller Sporcle quiz (hpseeker7, 124 plays: Magellan 89.5, Columbus 89.5, Hudson 73.4, Vespucci 71.8, Marco Polo 69.4, Cortés 64.5, Ponce de León 56.5) agrees but was not averaged because the sample is tiny.",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "YouGov Ratings, US, historical figures sorted by fame: Christopher Columbus 96% heard of (48% positive), 10th of all historical figures, the only explorer in the top 20.",
+   "url": "https://yougov.com/en-us/ratings/historical-figures?sortBy=fame",
+   "method": "Supports Columbus at #1. Not averaged: other explorers' profile pages either 404'd or showed no numbers (Neil Armstrong).",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "YouGov poll, Oct 4-6 2024, 1,137 US adults: 89% somewhat or very familiar with Christopher Columbus vs 51% with Leif Erikson (23% never heard of Erikson).",
+   "url": "https://yougov.com/en-us/articles/50683-has-leif-erikson-come-out-of-christopher-columbus-shadow",
+   "method": "Supporting only. Places Leif Erikson as known to about half of Americans, which justifies a tail spot.",
+   "year": 2024,
+   "kind": "people"
+  },
+  {
+   "name": "Casino.org recognition survey, June 2024, 4,000 Americans, image matching: Neil Armstrong recognized by 75.2% (the only explorer in the study).",
+   "url": "https://www.casino.org/blog/most-least-recognized-us-icons/",
+   "method": "Supporting only. Backs Armstrong's top-3 spot despite his absence from the Sporcle quiz.",
+   "year": 2024,
+   "kind": "people"
+  }
+ ],
+ "gut_check": [
+  "Christopher Columbus",
+  "Lewis and Clark",
+  "Neil Armstrong",
+  "Ferdinand Magellan",
+  "Marco Polo",
+  "Amelia Earhart",
+  "Vasco da Gama",
+  "Ponce de León",
+  "Hernando de Soto",
+  "Sacagawea",
+  "Leif Erikson",
+  "James Cook"
+ ],
+ "list": [
+  "Christopher Columbus|columbus|christopher colombus|cristoforo colombo|cristobal colon",
+  "Lewis and Clark|lewis & clark|lewis|clark|meriwether lewis|william clark|lewis and clark expedition",
+  "Neil Armstrong|armstrong|neil armstrong|niel armstrong",
+  "Ferdinand Magellan|magellan|fernando magellan|ferdinand magellen|magellen|fernao de magalhaes",
+  "James Cook|captain cook|cook|captain james cook",
+  "Marco Polo|polo",
+  "Amelia Earhart|earhart|amelia|amelia earheart",
+  "Vasco da Gama|da gama|vasco de gama|de gama|vasco",
+  "Juan Ponce de León|ponce de leon|ponce de león|juan ponce de leon|ponce",
+  "Sacagawea|sacajawea|sakakawea|sacagewea",
+  "Hernán Cortés|cortes|cortez|hernan cortes|hernando cortes|hernan cortez|hernando cortez",
+  "Francis Drake|drake|sir francis drake",
+  "Daniel Boone|boone",
+  "Buzz Aldrin|aldrin|buzz|edwin aldrin",
+  "John Glenn|glenn",
+  "Walter Raleigh|raleigh|sir walter raleigh|walter ralegh",
+  "Yuri Gagarin|gagarin|yuri",
+  "Ibn Battuta|battuta|ibn batuta",
+  "Amerigo Vespucci|vespucci|amerigo",
+  "Edmund Hillary|hillary|sir edmund hillary|edmund hilary",
+  "Henry Hudson|hudson",
+  "Leif Erikson|leif ericson|leif eriksson|leif ericsson|leif|erikson|ericson",
+  "Hernando de Soto|de soto|desoto|hernando desoto",
+  "David Livingstone|livingstone|dr livingstone|dr. livingstone|livingston"
+ ],
+ "changes_vs_current": "New topic, no current list. Raw average positions over 3 people sources (pageviews / ngram / Sporcle; missing = list length + 5, which is 62/58/19): Columbus 1.7 [2,2,1]; James Cook 5.0 [6,4,5]; Lewis and Clark 9.3 [8,1,19]; Neil Armstrong 9.7 [4,6,19]; Cortés 11.0 [13,17,3]; Francis Drake 11.3 [17,9,8]; Amelia Earhart 11.3 [5,10,19]; Marco Polo 11.3 [12,3,19]; Vasco da Gama 11.7 [15,11,9]; Magellan 13.3 [14,24,2]; Ponce de León 13.3 [27,7,6]; Sacagawea 14.7 [20,5,19]; Daniel Boone 15.3; Buzz Aldrin 15.7; John Glenn 16.7; Walter Raleigh 18.0; Yuri Gagarin 18.3; Ibn Battuta 18.7; Vespucci 19.0; Edmund Hillary 19.0 [3,35,19]; Henry Hudson 20.3; David Livingstone 20.7; Shackleton 21.7; Zheng He 21.7; Tenzing Norgay 22.3 [1,47,19]; Kit Carson 22.7; Cousteau 24.0; Hernando de Soto 24.3 [43,19,11]; John Cabot 24.7; Leif Erikson 24.7 [18,37,19]; Pizarro 25.7; Amundsen 26.3; Mallory 26.7; Sally Ride 26.7. Gut-check moves: (1) Lewis and Clark 3 -> 2. Ngram #1 and pageviews #8 (three articles combined); its weak spot is only the Sporcle missing penalty (that quiz covers sea explorers only). (2) Neil Armstrong 4 -> 3. Pageviews #4, ngram #6, 75% recognition in the casino.org survey; also hurt only by the Sporcle omission. (3) Magellan 10 -> 4. Sporcle #2 (73.9%) and pageviews #14. His ngram rank (24) is an artifact of the full-name rule: bare 'Magellan' scores 591, which would put him 4th. (4) Marco Polo 8 -> 6. Ngram #3; missing from Sporcle by design. (5) Ponce de León 11 -> 9 and Sacagawea 12 -> 10, both gut-check names inside the top 12 that were lifted slightly above Cortés and Drake (ngram 7 and 5 respectively; Sporcle 45.6% for Ponce). Cook stays 5th: strong in all three sources (6/4/5). Earhart (7) and da Gama (8) stay where the data has them. (6) Leif Erikson 30 -> 22. Gut-check name; pageviews #18; YouGov 2024: 51% of Americans familiar with him. All sources put him below 12, so he goes only into the tail. (7) Hernando de Soto 28 -> 23. Gut-check name; Sporcle 24.4% (#11), ngram #19. Pageviews (#43) put him low, so he goes only into the tail. Leaving to make room: Ernest Shackleton (21.7) and Zheng He (21.7), the next two after Livingstone. Exclusions: Tenzing Norgay (22.3) and George Mallory (26.7) rank high on pageviews only, because of an Everest-related spike in this window, and near the bottom of ngram; Hillary kept as the name Americans know from Everest. Kit Carson, Cousteau and Sally Ride fall just outside. Dora the Explorer is fictional and was not considered.",
+ "confidence": "medium. No general-public poll ranks explorers. Only Columbus has a YouGov Ratings fame number (96%); other YouGov profile URLs returned 404 or no data. The only large free-recall data (Sporcle Famous Explorers, 178k plays) is clue-based and limited to 14 Age of Discovery navigators, which penalizes land, air and space explorers; the gut check corrects for that. The 60-day pageview window has a clear Everest spike (Tenzing 452k, Hillary 247k, Mallory 121k), so Hillary at 20 may be a little high. Ngram uses full names, which undercounts Magellan and Shackleton. Pages I could not open: Wikimedia REST 12-month pageviews (429); JetPunk Famous Explorers stats pages (403); WatchMojo top 10 explorers (login wall, no list); YouGov profiles for Earhart, Marco Polo, Sacagawea and Magellan (404). Doubtful: astronauts (Aldrin, Glenn, Gagarin) at 14-17 depend on whether players think of astronauts as explorers. Ibn Battuta at 18 is probably higher than a typical American would name him.",
+ "no_data_positions": []
+}

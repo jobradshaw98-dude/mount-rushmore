@@ -1,0 +1,95 @@
+{
+ "topic": {
+  "name": "Boy Bands",
+  "note": "all-time, any era",
+  "cat": "music",
+  "from": 94
+ },
+ "sources": [
+  {
+   "name": "YouGov Ratings, US, Q3 2026, fame (share who have heard of them) / popularity, read from the public-data API behind yougov.com/en-us/ratings (entity rating_data/scores): Backstreet Boys 93/55, Jackson 5 92/67, Jonas Brothers 92/47, 'N Sync 88/51, Boyz II Men 86/53, One Direction 84/46, New Kids on the Block 83/47, The Monkees 82/57, The Osmonds 73/39, BTS 70/33, Hanson 67/33, New Edition 66/41, 98 Degrees 63/34, Blackstreet 54/35, 5 Seconds of Summer 51/30, Stray Kids 41/23. Ranked by fame, ties by popularity. Menudo, Westlife, Take That, Big Time Rush, O-Town, Boyzone, The Wanted, LFO, B2K, 112 and the Four Seasons are not in the US entity set (no scores). Beatles 95, Temptations 85, Bee Gees 84 checked but excluded as not boy bands.",
+   "url": "https://api-test.yougov.com/public-data/v5/us/search/entity/Backstreet_Boys/rating_data/scores/",
+   "method": "YouGov Ratings fame, continuous US panel (~4,000 interviews per entity)",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "YouGov/Economist poll, 'Which group do you think is the greatest boy band of all time?' (1,000 US adults, June 21-23, 2014, closed list): Jackson 5 21%, The Four Seasons 12%, The Monkees 10%, Boyz II Men 9%, Backstreet Boys 7%, 'N Sync 6%, New Kids on the Block 3%, New Edition 3%, Dion and the Belmonts 3%, One Direction 2%, Menudo 1%, other 8%, not sure 17%",
+   "url": "https://yougov.com/en-us/articles/9712-poll-results-michael-jackson",
+   "method": "online general-public poll, US adults",
+   "year": 2014,
+   "kind": "people"
+  },
+  {
+   "name": "Wikipedia pageviews, en.wikipedia user agent, Dec 2025 to Nov 2026: BTS 3.03M, Jackson 5 2.15M, Backstreet Boys 1.41M, One Direction 1.36M, Westlife 0.98M, Jonas Brothers 0.92M, NKOTB 0.89M, NSYNC 0.87M, Take That 0.86M, Stray Kids 0.85M, Monkees 0.82M, Boyz II Men 0.61M, Hanson 0.60M, 5SOS 0.48M, Seventeen 0.45M, Boyzone 0.44M, Osmonds 0.43M, New Edition 0.41M, Four Seasons 0.36M, Bay City Rollers 0.32M, Five 0.31M, Big Time Rush 0.27M, Jodeci 0.27M, LFO 0.24M, Menudo 0.24M, The Wanted 0.21M, McFly 0.21M, 98 Degrees 0.21M, B2K 0.18M, O-Town 0.16M, Bell Biv DeVoe 0.16M, Dru Hill 0.16M, Color Me Badd 0.13M, Why Don't We 0.13M, 112 0.12M, All-4-One 0.11M, Blackstreet 0.11M",
+   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Backstreet_Boys/monthly/2025120100/2026113000",
+   "method": "Wikimedia REST API, 12 months summed (redirect titles resolved: Menudo (group), Big Time Rush (group), Five (group), The Four Seasons (band))",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "Sporcle 'Boybands Slideshow' (76,391 plays), share of players who named each group from a picture: Jackson 5 95.6%, 'N Sync 93.2%, One Direction 92.9%, Backstreet Boys 84.9%, Jonas Brothers 78.2%, New Kids on the Block 66.1%, Hanson 65.7%, 98 Degrees 52.9%, Take That 39.2%, Westlife 32.8%, The Wanted 30.5%, Big Time Rush 25.9%, LFO 24.9%, Boyzone 24.4%, O-Town 24.3%, 5ive 23.3%, B2K 16.0%, BBMak 9.4%",
+   "url": "https://www.sporcle.com/games/garybrown/boybands-slideshow/results",
+   "method": "quiz recognition rates (typed answers from pictures)",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "Spotify monthly listeners via kworb (snapshot Dec 2026): One Direction 42.7M, Jackson 5 37.7M, Jonas Brothers 36.5M, Backstreet Boys 32.0M, BTS 29.7M, *NSYNC 27.8M, 5SOS 19.9M, Stray Kids 10.5M, Boyz II Men 10.4M, CNCO 8.4M, Blackstreet 8.1M, Why Don't We 7.9M, Westlife 6.8M, The Wanted 6.3M, Take That 6.0M, Hanson 6.0M, Frankie Valli & The Four Seasons 4.7M, Seventeen 4.6M, The Monkees 4.4M, 112 4.1M, Bell Biv DeVoe 3.9M, All-4-One 3.8M, New Edition 2.9M, Jodeci 2.7M, Big Time Rush 2.4M, Boyzone 2.3M, B2K 1.9M, NKOTB 1.8M, 98 Degrees 1.8M, O-Town 1.8M, Dru Hill 1.7M, Color Me Badd 1.3M, Menudo 1.3M",
+   "url": "https://kworb.net/spotify/listeners.html",
+   "method": "streaming audience (global, skews current)",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "24/7 Wall St., 25 Most Popular Boy Bands of All Time, index of Billboard Hot 100 performance and RIAA-certified US unit sales: 1 Backstreet Boys (37.0M units), 2 Boyz II Men (27.0M), 3 'N Sync (28.0M), 4 One Direction (7.0M), 5 New Kids on the Block (16.5M), 6 112, 7 New Edition, 8 98 Degrees, 9 All-4-One, 10 The Osmonds, 11 Color Me Badd, 12 Shai, 13 Blackstreet, 14 Silk, 15 The Jacksons, 16 Hi-Five, 17 Hanson (7.0M), 18 Jonas Brothers, 19 Bay City Rollers, 20 B2K, 21 No Mercy, 22 Soul for Real, 23 LFO, 24 Az Yet, 25 O-Town",
+   "url": "https://247wallst.com/special-report/2018/03/22/25-most-popular-boy-bands-of-all-time/",
+   "method": "chart points plus certified sales (data-based, not editorial); 2018, so predates BTS's US peak",
+   "year": 2018,
+   "kind": "people"
+  }
+ ],
+ "gut_check": [
+  "Backstreet Boys",
+  "NSYNC",
+  "One Direction",
+  "New Kids on the Block",
+  "BTS",
+  "Jonas Brothers",
+  "Boyz II Men",
+  "Jackson 5",
+  "New Edition",
+  "98 Degrees",
+  "Hanson",
+  "Menudo"
+ ],
+ "list": [
+  "Backstreet Boys|bsb|backstreet|the backstreet boys|back street boys|backstreet boyz",
+  "Jackson 5|the jackson 5|jackson five|the jackson five|the jacksons|jacksons|j5",
+  "One Direction|1d|one d|onedirection|1 direction",
+  "NSYNC|*nsync|n sync|'n sync|n'sync|insync|*n sync|nsynch",
+  "Jonas Brothers|jonas bros|the jonas brothers|jonas|jobros|jo bros",
+  "Boyz II Men|boyz 2 men|boys ii men|boys 2 men|boyz to men|boyz ii man",
+  "New Kids on the Block|nkotb|new kids|the new kids on the block",
+  "Hanson|hanson brothers|the hanson brothers",
+  "BTS|bangtan boys|bangtan sonyeondan|bangtan|bts army",
+  "New Edition|the new edition",
+  "The Monkees|monkees|the monkeys|monkeys",
+  "98 Degrees|98°|98º|98 degree|ninety eight degrees|98 deg|98",
+  "Westlife|west life",
+  "Take That|takethat",
+  "Stray Kids|skz|straykids",
+  "5 Seconds of Summer|5sos|five seconds of summer|5 seconds",
+  "The Four Seasons|four seasons|frankie valli and the four seasons|frankie valli & the four seasons|4 seasons|frankie valli",
+  "The Osmonds|osmonds|osmond brothers|the osmond brothers",
+  "Blackstreet|black street",
+  "The Wanted|wanted",
+  "112|one twelve|one one two",
+  "Boyzone|boy zone",
+  "Big Time Rush|btr|bigtime rush",
+  "Menudo|menudos"
+ ],
+ "changes_vs_current": "New topic, no current list. Raw average positions across 6 people sources (missing = list length + 5): Backstreet Boys 3.00, Jackson 5 3.83, One Direction 4.67, NSYNC 4.83, Jonas Brothers 8.50, Boyz II Men 9.17, New Kids on the Block 10.17, Hanson 13.33, BTS 14.17, New Edition 15.17, The Monkees 15.67, Westlife 15.83, Take That 16.67, 98 Degrees 17.00, Stray Kids 17.17, 5 Seconds of Summer 17.50, The Four Seasons 18.67, The Osmonds 18.83, Blackstreet 19.00, The Wanted 19.67, 112 20.17, Boyzone 20.50, Seventeen 20.50, Big Time Rush 21.00, All-4-One 21.17, B2K 21.67, LFO 22.50, Color Me Badd 22.67, Why Don't We 22.67, O-Town 22.83, Bay City Rollers 22.83, Jodeci 22.83, CNCO 23.17, Bell Biv DeVoe 23.67, Five 23.67, Menudo 23.83. Gut check: 11 of 12 land in the top 14 in line with the data; 98 Degrees (gut 10, data 14) left at 14 because Wikipedia (28th) and Spotify (29th) put it lower. Gut-check move: Menudo (gut 12, raw 36th) moved into #24, replacing Seventeen (raw 23rd). Reason: Menudo was one of the named options in the only US general-public boy-band poll (YouGov/Economist 2014) and has 0.24M Wikipedia views, while Seventeen's spot rests only on global Wikipedia/Spotify traffic and it has no US YouGov Ratings entry; a typical US adult is more likely to type Menudo. Borderline calls: The Monkees and The Four Seasons kept because the YouGov 2014 US poll offered them as boy bands and they scored 10% and 12%; The Beatles (YouGov fame 95), Bee Gees, Temptations, Partridge Family and Brockhampton excluded as not commonly called boy bands (no boy-band poll or quiz includes them). R&B groups 112 and Blackstreet kept because the chart/sales boy-band index (24/7 Wall St.) counts them. K-pop groups other than BTS and Stray Kids (Seventeen, Enhypen, Ateez, TXT, EXO), the fictional Saja Boys, and Bell Biv DeVoe (a New Edition offshoot) left out. Reviewer move: 98 Degrees 14 -> 12 (gut check; it sits above Westlife and Take That). Westlife and Take That are lifted by global Wikipedia pageviews and Spotify, and YouGov Ratings US has no entry for UK acts; there is no US source that puts them above 98 Degrees.",
+ "confidence": "medium: the top 7 (Backstreet Boys, Jackson 5, One Direction, NSYNC, Jonas Brothers, Boyz II Men, NKOTB) are consistent across all 6 people sources. Ranks 8-24 are noisier: Spotify and Wikipedia skew global and current, so they lift BTS, Stray Kids, 5SOS and UK acts like Westlife and Take That, and the US-only YouGov Ratings set has no entries for UK acts, Menudo or Big Time Rush. The only open-ended-style public poll found is the 2014 YouGov closed list. Could not open: Statista charts of the 2014 poll and of a 2023 US boy-band popularity survey (403), Rolling Stone readers' poll (402 paywall), YouGov Ratings HTML group pages beyond the top 20 (used the public-data API instead). Wikimedia API was heavily rate-limited (429), but every title was eventually read. No Billboard critic list was needed for ties.",
+ "no_data_positions": []
+}

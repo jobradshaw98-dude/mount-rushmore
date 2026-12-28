@@ -1,0 +1,81 @@
+{
+ "topic": {
+  "name": "Mountains",
+  "note": "famous mountains and volcanoes of the world",
+  "cat": "places",
+  "from": 94
+ },
+ "sources": [
+  {
+   "name": "Wikipedia pageviews, en.wikipedia user agent, last 60 days (29 Oct to 26 Dec 2026), about 100 mountain/volcano articles. Mount Everest 326,349; Mount Rushmore 147,502; K2 140,527; Mount St. Helens 116,113; Mount Kilimanjaro 113,170; Mount Fuji 105,536; Denali 79,373; Mount Vesuvius 71,452; Mount Rainier 67,423; Uluru 67,119; Matterhorn 65,209; Krakatoa 64,843; Kangchenjunga 61,228; Mont Blanc 57,403; Aconcagua 54,783; Mount Kailash 54,654; Mount Whitney 53,205; Mount Olympus 49,799; Mount Ararat 49,059; Mauna Kea 48,739; Mount Sinai 46,179; Mount Etna 44,845; Mount Elbrus 43,144; Annapurna 42,164; Ben Nevis 40,931; Nanga Parbat 40,116; Stone Mountain 36,730; Kilauea 31,005; Mauna Loa 29,925; Mount Shasta 29,077; El Capitan 28,423; Mount Hood 26,109; Pikes Peak 24,179; Chimborazo 22,341; Table Mountain 21,801; Half Dome 16,845. 12-month REST cross-check (Dec 2025 to Nov 2026): Everest 2,093,255; K2 1,078,780; Vesuvius 665,048.",
+   "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=pageviews&pvipdays=60&redirects=1&titles=Mount_Everest|Mount_Rushmore|K2",
+   "method": "Batched MediaWiki pageviews API, 60-day sums, ranked. The REST 12-month endpoint returned 429 for scripted requests; only a few articles were read through it.",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "Google Books Ngram, en-US-2019 corpus, mean frequency 2010-2019 (per billion). Denali 402 + Mount McKinley 52 = 454; Vesuvius 410; Mount Everest 327; Kilimanjaro 318; Mount Rainier 216; El Capitan 179; Mount Rushmore 179; Mount Olympus 167; Mount St. Helens 166; Mont Blanc 156; Matterhorn 142; Mount Hood 137; Mauna Loa 131; Kilauea 129; Pikes Peak 128; Stone Mountain 112; Mount Shasta 109; Half Dome 104; Table Mountain 101; Mount Fuji 101; Uluru 69 + Ayers Rock 30; Mauna Kea 91; Annapurna 83; Krakatoa 69; Mount Etna 66; Mount Kenya 59; Aconcagua 57; Mount Whitney 53; Mount Ararat 52; Eiger 49; Mount Pinatubo 38; Ben Nevis 28; Mount Elbrus 6; Mount Kosciuszko 3.",
+   "url": "https://books.google.com/ngrams/json?content=Mount+Everest,Mount+Rushmore,Kilimanjaro,Mount+Fuji,Mount+St.+Helens,Matterhorn,Denali,Vesuvius,Pikes+Peak,Mount+Rainier,Mount+Olympus,Mont+Blanc&year_start=2010&year_end=2019&corpus=en-US-2019&smoothing=0",
+   "method": "Three batched queries. Ambiguous names were left out: K2, Mount Sinai (the hospital) and Mount Washington (several places). Denali also counts the national park, and El Capitan also counts the theatre.",
+   "year": 2019,
+   "kind": "people"
+  },
+  {
+   "name": "Sporcle quiz-taker recognition, merged from 5 quizzes, taking each mountain's highest %. 'Pick the Mountains' (29,672 plays): Fuji 89.6, Matterhorn 84.2, Uluru 80.5, Table Mountain 79.4, Everest 79.3, Chimborazo 70.2, Etna 63.3, Kilimanjaro 62.5, Denali 55.6. 'World Famous Mountains (20)' (540 plays): Everest 94.8, Kilimanjaro 89.3, Fuji 87.8, K2 83.5, McKinley 82.6, Mont Blanc 76.1, Olympus 68.3, Table Mountain 64.4, Elbrus 59.4, Aconcagua 58.9, Sinai 58.9, Cook 55.9, Logan 55.2, Uluru 55.2, Ararat 46.7, Fitz Roy 42, Tai 32, Puncak Jaya 31.9, Kailash 27.4, Kinabalu 21.1. 'Famous mountains (photo quiz)' (847 plays): Matterhorn 86, Fuji 79.2, Everest 79.1, Kilimanjaro 73.1, Uluru 67.1, McKinley 59, Table Mountain 54.3, Sugarloaf 39.6, Vesuvius 33.9, Vinson 30.8, Aconcagua 29.4, Elbrus 27.6, St Helens 27.3, Etna 21.6, Puncak Jaya 17.1. 'Top 10 Tallest Mountains' (1,660 plays): Everest 98.4, K2 91.6, Lhotse 49.5, Annapurna 48.8, Cho Oyu 42.8, Kangchenjunga 40.1, Makalu 37.1, Nanga Parbat 32. '20 Highest Mountains' (483 plays): Everest 99.8, K2 88.8.",
+   "url": "https://www.sporcle.com/games/Mangoo/famous-mountains/results",
+   "method": "Merged recall/recognition list of 35 mountains. Other quiz pages: https://www.sporcle.com/games/Mgn0x/world-famous-mountains-20/results, https://www.sporcle.com/games/hellofromUK/famousmountains/results, https://www.sporcle.com/games/dantheman72/mountains/results, https://www.sporcle.com/games/Tiggs/20-highest-mountains/results. No quiz includes Rushmore, Rainier or Pikes Peak, so those get the missing-item penalty.",
+   "year": 2026,
+   "kind": "people"
+  },
+  {
+   "name": "Tourlane Instagram hashtag count, world mountains (25 Nov 2022): Mount Fuji 3,790,811; Mount Everest 2,075,036; Mont Blanc 1,793,098; Table Mountain 1,412,521; Mount Etna 1,411,646; Matterhorn 1,365,964; Teide 1,214,828; Kilimanjaro 1,117,224; Jungfrau 903,413; Fitz Roy 900,026; Zugspitze 11th; Chimborazo 17th; Grossglockner/Aconcagua 18-19; Kinabalu 20th; K2 21st (about 150k); Mount Cook about 400k (unranked; placed 13th).",
+   "url": "https://www.tourlane.de/beliebteste-berge-auf-instagram/",
+   "method": "Hashtag counts, with spelling variants summed. Tourlane started from a list of the world's highest peaks per country, so no US peaks are included (Rushmore, St. Helens, Rainier and Denali are missing). The audience is global, not US.",
+   "year": 2022,
+   "kind": "people"
+  }
+ ],
+ "gut_check": [
+  "Mount Everest",
+  "Mount Rushmore",
+  "Kilimanjaro",
+  "Mount Fuji",
+  "Mount St. Helens",
+  "Matterhorn",
+  "K2",
+  "Denali",
+  "Mount Vesuvius",
+  "Pikes Peak",
+  "Mount Rainier",
+  "Mount Olympus"
+ ],
+ "list": [
+  "Mount Everest|everest|mt everest|mt. everest|mount everst|qomolangma|chomolungma|sagarmatha",
+  "Mount Rushmore|rushmore|mt rushmore|mt. rushmore|mount rushmoore",
+  "Mount Kilimanjaro|kilimanjaro|mt kilimanjaro|mt. kilimanjaro|kilimanjaro mountain|kilamanjaro|killimanjaro",
+  "Mount Fuji|fuji|mt fuji|mt. fuji|fujiyama|fuji-san|fujisan|mount fugi",
+  "Matterhorn|the matterhorn|mount matterhorn|cervino|monte cervino|materhorn",
+  "Denali|mount mckinley|mt mckinley|mt. mckinley|mckinley|mount denali",
+  "Mount St. Helens|mount st helens|mount saint helens|mt st helens|mt. st. helens|st helens|st. helens|saint helens|mt saint helens",
+  "K2|mount k2|k-2|mount godwin-austen|godwin-austen|chhogori",
+  "Mont Blanc|mount blanc|monte bianco|mont-blanc|mt blanc",
+  "Mount Vesuvius|vesuvius|mt vesuvius|mt. vesuvius|vesuvio|mount vesuvio",
+  "Mount Etna|etna|mt etna|mt. etna|mongibello",
+  "Mount Rainier|rainier|mt rainier|mt. rainier|mount tahoma|tahoma|mount ranier",
+  "Mount Olympus|olympus|mt olympus|mt. olympus|olympos|mount olympos",
+  "Uluru|ayers rock|ayer's rock|ayers' rock",
+  "Aconcagua|mount aconcagua|cerro aconcagua",
+  "Table Mountain|tafelberg|table mtn",
+  "Annapurna|annapurna i|mount annapurna",
+  "Mount Ararat|ararat|mt ararat|mt. ararat|agri dagi",
+  "Mount Elbrus|elbrus|mt elbrus|mt. elbrus",
+  "Mount Sinai|sinai|mt sinai|mt. sinai|jabal musa|mount horeb",
+  "Kangchenjunga|kanchenjunga|kangchenjunga mountain|mount kangchenjunga|kangchendzonga",
+  "Krakatoa|krakatau|anak krakatau|mount krakatoa",
+  "Kilauea|mount kilauea|kilauea volcano",
+  "Pikes Peak|pike's peak|pikes peak mountain|mount pikes peak"
+ ],
+ "changes_vs_current": "New topic, no current list. Raw average positions over 4 people sources (pageviews / ngram / Sporcle / Instagram; missing = list length + 5, which is 104/39/40/35): Everest 1.8 [1,3,1,2]; Kilimanjaro 5.2 [5,4,4,8]; Fuji 7.5 [6,20,3,1]; Matterhorn 8.2 [11,11,5,6]; Mont Blanc 9.0 [14,10,9,3]; Denali 12.2 [7,1,6,-]; Etna 16.0 [22,25,12,5]; K2 16.2 [3,-,2,21]; Vesuvius 17.8 [8,2,26,-]; Olympus 18.0 [18,8,11,-]; Uluru 18.2 [10,21,7,-]; Aconcagua 18.5 [15,27,14,18]; Table Mountain 18.8 [44,19,8,4]; St. Helens 20.2 [4,9,33,-]; Rushmore 21.0 [2,7,-,-]; Rainier 22.2 [9,5,-,-]; Annapurna 25.2; Ararat 25.8; Elbrus 26.0; Chimborazo 27.2 [43,-,10,17]; Kangchenjunga 27.5; Sinai 27.5; Krakatoa 27.8; El Capitan 28.2; Kilauea 29.2; Mauna Kea 29.2; Mauna Loa 29.2; Stone Mountain 29.5; Teide 29.8; Whitney 30.0; Kailash 30.5; Shasta 30.5; Hood 30.8; Nanga Parbat 31.8; Lhotse 32.5; Pikes Peak 32.8. Gut-check moves: (1) Mount Rushmore 15 -> 2. Its low average comes only from the missing-item penalty, because neither the Sporcle nor the Instagram lists included it. Pageviews put it 2nd (147.5k) and ngram 7th. (2) Mount St. Helens 14 -> 7. Pageviews put it 4th and ngram 9th; its only weak score is a non-US photo quiz (27%, rank 33), and it is missing from Instagram. (3) Mount Rainier 16 -> 12. Pageviews 9th, ngram 5th; missing from Sporcle and Instagram for the same structural reason. (4) Mont Blanc 5 -> 9 and Etna 7 -> 11. Both are carried by the global Instagram and Sporcle lists, while the US-weighted pageviews (14th, 22nd) put them lower; they moved down to make room for the US peaks. (5) Pikes Peak (36th) placed at 24. It is a gut-check item and ngram puts it 15th. Pageviews (41st) puts it below 12, so it was not moved higher. K2, Denali, Vesuvius, Olympus, Fuji, Matterhorn and Kilimanjaro were already in the top 12. Exclusions: Chimborazo (27.2) dropped, because it is carried by a single picture quiz and Instagram, with pageviews 43rd and no Americans would name it; El Capitan (28.2) dropped, because it is a rock wall rather than a mountain and its ngram rank of 6 is confounded by the El Capitan Theatre; Mauna Kea, Mauna Loa, Stone Mountain, Teide, Whitney, Kailash, Shasta and Hood fall just below the cutoff. Fictional mountains (Mount Doom) and ranges excluded.",
+ "confidence": "medium-low. No general-public poll of famous or favorite mountains exists that I could find: no YouGov, Gallup, Harris or Family Feud board, and the YouGov 2022 landmarks poll covers only Mount Rushmore as a visited landmark. Two of the four people sources (Sporcle picture quizzes and the Tourlane Instagram count) are global, built from curated lists, and leave out US peaks entirely, so I made large gut-check moves for Rushmore, St. Helens and Rainier. Ngram is confounded for Denali (national park), El Capitan (theatre) and Mount Sinai (hospital); K2, Sinai and Mount Washington were not queried there. Pages I could not open: the Wikimedia REST 12-month pageviews endpoint and the MediaWiki action API from scripts (HTTP 429, so they were read through a fetch tool instead, 60-day window); JetPunk famous-volcanoes stats (403); the YouGov landmark-visit toplines PDF (unreadable compressed PDF). The CanadaCasino hashtag study and the Rustic Pathways Google-search study (Everest the most-searched natural wonder in 48 states) were seen only in search snippets and are not counted. The 60-day pageview window can be swayed by news (Krakatoa, Kailash).",
+ "no_data_positions": []
+}
